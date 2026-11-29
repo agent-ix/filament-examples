@@ -50,7 +50,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/rover-deadline/Rover/brake",
+              "operation": "{\"node\":\"ix://example/rover-deadline/Rover/brake\",\"package\":\"example/rover-deadline\"}",
               "receiver": {
                 "identity": "r1",
                 "object_type": {
@@ -84,7 +84,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/rover-deadline/Rover/halt",
+              "operation": "{\"node\":\"ix://example/rover-deadline/Rover/halt\",\"package\":\"example/rover-deadline\"}",
               "receiver": {
                 "identity": "r1",
                 "object_type": {

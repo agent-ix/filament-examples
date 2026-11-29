@@ -131,7 +131,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/plant-line/Line/openValve",
+              "operation": "{\"node\":\"ix://example/plant-line/Line/openValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
                 "identity": "line1",
                 "object_type": {
@@ -246,7 +246,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/plant-line/Line/startPump",
+              "operation": "{\"node\":\"ix://example/plant-line/Line/startPump\",\"package\":\"example/plant-line\"}",
               "receiver": {
                 "identity": "line1",
                 "object_type": {
@@ -361,7 +361,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/plant-line/Line/closeValve",
+              "operation": "{\"node\":\"ix://example/plant-line/Line/closeValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
                 "identity": "line1",
                 "object_type": {
