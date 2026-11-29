@@ -40,14 +40,14 @@ expect_verdict = "unsupported: operation-not-routed"
 serves = "FR-522-AC-1, FR-301-AC-4 (unrouted verbs)"
 
 [[case]]
-id = "verb-render-not-routed"
-statement = "The render verb is accepted but this build does not route it: the outcome names the verb under unsupported_operation and exits 21."
+id = "verb-render-unknown"
+statement = "The render verb does not exist: the driver refuses it as an unknown verb on stderr with no outcome document, and exits 20."
 file = "rules/hybrid.fsl"
 command = "render requests/hybrid-at-most-eight.json"
 status = "running"
-expect_exit = 21
-expect_verdict = "unsupported: operation-not-routed"
-serves = "FR-522-AC-1, FR-301-AC-4 (unrouted verbs)"
+expect_exit = 20
+expect_verdict = "unreadable output"
+serves = "FR-002-AC-33 (render is not a verb)"
 
 [[case]]
 id = "verb-unknown-option"
