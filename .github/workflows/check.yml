@@ -21,7 +21,7 @@ on:
       fsl_revision:
         description: "Exact filament-driver commit to build when driver is source."
         required: false
-        default: 2483afe286e8b8be3cdf651c77f4fc885439e647
+        default: c33533f60c655b5885bb03bc4b1e96b73964fb56
 
 permissions:
   contents: read
