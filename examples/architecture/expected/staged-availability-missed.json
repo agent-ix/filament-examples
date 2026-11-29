@@ -211,10 +211,7 @@
                       "value": false
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
                     "identity": "checkout",
                     "object_type": {
@@ -412,10 +409,7 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
                     "identity": "checkout",
                     "object_type": {
@@ -611,10 +605,7 @@
                       "value": false
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
                     "identity": "checkout",
                     "object_type": {
@@ -674,7 +665,7 @@
               "CheckoutAvailable",
               "subject",
               {
-                "node": 33
+                "node": 39
               },
               "scheduler",
               {
