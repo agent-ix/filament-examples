@@ -34,7 +34,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 | Criterion | Cases |
 | --- | --- |
 | FR-522-AC-1, FR-301-AC-4 unrouted verbs exit 21 and name the verb | `verb-prove-not-routed`, `verb-generate-not-routed` |
-| FR-002-AC-33 `render` is an unknown verb and exits 20 | `verb-render-unknown` |
+| driver FR-002-AC-33 / FSL FR-624-AC-7: `render` is an unknown verb and exits 20 | `verb-render-unknown` |
 | FR-301-AC-3 unknown options refuse | `verb-unknown-option` |
 | FR-301-AC-6 integer-division option | `verb-integer-division-*` |
 | FR-193-AC-6 proved by a bounded solver, no solver result settles refuted without a witness | `hybrid-at-most-eight`, `hybrid-at-least-two`, `hybrid-reach-point-inconclusive` |
