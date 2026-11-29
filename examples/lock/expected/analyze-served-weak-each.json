@@ -123,7 +123,7 @@
                   "value": "2"
                 }
               ],
-              "operation": "ix://example/lock/Lock/acquire",
+              "operation": "{\"node\":\"ix://example/lock/Lock/acquire\",\"package\":\"example/lock\"}",
               "receiver": {
                 "identity": "m",
                 "object_type": {
@@ -231,7 +231,7 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/lock/Lock/release",
+              "operation": "{\"node\":\"ix://example/lock/Lock/release\",\"package\":\"example/lock\"}",
               "receiver": {
                 "identity": "m",
                 "object_type": {
