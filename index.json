@@ -20322,7 +20322,7 @@
       "request_file": "examples/rover/requests/staged-vote-probability-missed.json",
       "expected_file": "examples/rover/expected/staged-vote-probability-missed.json",
       "verdict": null,
-      "exit": 22,
+      "exit": 21,
       "ready_exit": 10,
       "engine": "probability",
       "clock": null,
