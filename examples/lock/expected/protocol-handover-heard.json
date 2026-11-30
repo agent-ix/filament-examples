@@ -21,7 +21,16 @@
             "ordinal": 0,
             "package": "example:lock/handover-heard",
             "path": [
-              "Handover"
+              "Handover",
+              {
+                "ordinal": 0,
+                "package": "example/lock",
+                "path": [
+                  "model",
+                  "object_type",
+                  "ix://example/lock/Lock"
+                ]
+              }
             ]
           },
           "ordinal": 0
@@ -60,7 +69,10 @@
             "ordinal": 0,
             "package": "example:lock/handover-heard",
             "path": [
-              "Handover"
+              "Handover",
+              {
+                "node": 0
+              }
             ]
           },
           "occurrence": {

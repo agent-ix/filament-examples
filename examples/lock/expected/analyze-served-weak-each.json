@@ -125,7 +125,7 @@
               ],
               "operation": "{\"node\":\"ix://example/lock/Lock/acquire\",\"package\":\"example/lock\"}",
               "receiver": {
-                "identity": "m",
+                "identity": "6d",
                 "object_type": {
                   "original": {
                     "node": "ix://example/lock/Lock",
@@ -233,7 +233,7 @@
               "arguments": [],
               "operation": "{\"node\":\"ix://example/lock/Lock/release\",\"package\":\"example/lock\"}",
               "receiver": {
-                "identity": "m",
+                "identity": "6d",
                 "object_type": {
                   "original": {
                     "node": "ix://example/lock/Lock",
@@ -257,7 +257,7 @@
           }
         ],
         "over_binding": {
-          "identity": "m",
+          "identity": "6d",
           "object_type": {
             "original": {
               "node": "ix://example/lock/Lock",

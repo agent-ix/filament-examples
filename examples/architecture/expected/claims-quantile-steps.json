@@ -29,10 +29,14 @@
           }
         },
         "bound": {
-          "comparison": "greater-or-equal",
-          "threshold": {
+          "comparison": "less-or-equal",
+          "level": {
             "denominator": "20",
             "numerator": "19"
+          },
+          "threshold": {
+            "denominator": "1",
+            "numerator": "5"
           },
           "type": "quantile"
         },
@@ -211,12 +215,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -410,12 +411,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -609,12 +607,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -808,12 +803,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -1007,12 +999,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -1206,12 +1195,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -1405,12 +1391,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -1604,12 +1587,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -1803,12 +1783,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -2002,12 +1979,9 @@
                       "value": true
                     }
                   ],
-                  "operation": {
-                    "node": "ix://example/architecture/Service/call",
-                    "package": "example/architecture"
-                  },
+                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -2039,12 +2013,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2072,12 +2043,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2105,12 +2073,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2138,12 +2103,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2171,12 +2133,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2204,12 +2163,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2237,12 +2193,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2270,12 +2223,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2303,12 +2253,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2336,12 +2283,9 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": {
-                  "node": "ix://example/architecture/Service/call",
-                  "package": "example/architecture"
-                },
+                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -2399,7 +2343,7 @@
               "DownSoon",
               "subject",
               {
-                "node": 32
+                "node": 37
               },
               "scheduler",
               "every",

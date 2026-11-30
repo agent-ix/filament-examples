@@ -383,6 +383,10 @@
                       "node": 22
                     },
                     "filament.op.record.project",
+                    {
+                      "node": 8
+                    },
+                    "granted",
                     "query",
                     {
                       "node": 2
@@ -472,7 +476,10 @@
             "ordinal": 0,
             "package": "example:lock/handover-hidden-choice",
             "path": [
-              "Handover"
+              "Handover",
+              {
+                "node": 0
+              }
             ]
           },
           "occurrence": {

@@ -105,9 +105,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/tank/Tank/fill",
+              "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
               "receiver": {
-                "identity": "t",
+                "identity": "74",
                 "object_type": {
                   "original": {
                     "node": "ix://example/tank/Tank",
@@ -213,9 +213,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/tank/Tank/fill",
+              "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
               "receiver": {
-                "identity": "t",
+                "identity": "74",
                 "object_type": {
                   "original": {
                     "node": "ix://example/tank/Tank",
@@ -321,9 +321,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/tank/Tank/fill",
+              "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
               "receiver": {
-                "identity": "t",
+                "identity": "74",
                 "object_type": {
                   "original": {
                     "node": "ix://example/tank/Tank",

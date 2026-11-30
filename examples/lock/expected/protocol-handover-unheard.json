@@ -356,7 +356,10 @@
             "ordinal": 0,
             "package": "example:lock/handover-unheard",
             "path": [
-              "Handover"
+              "Handover",
+              {
+                "node": 0
+              }
             ]
           },
           "occurrence": {

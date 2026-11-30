@@ -112,9 +112,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/payment-client/Payment/apply",
+              "operation": "{\"node\":\"ix://example/payment-client/Payment/apply\",\"package\":\"example/payment-client\"}",
               "receiver": {
-                "identity": "p1",
+                "identity": "7031",
                 "object_type": {
                   "original": {
                     "node": "ix://example/payment-client/Payment",
@@ -227,9 +227,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/payment-client/Payment/dropDuplicate",
+              "operation": "{\"node\":\"ix://example/payment-client/Payment/dropDuplicate\",\"package\":\"example/payment-client\"}",
               "receiver": {
-                "identity": "p1",
+                "identity": "7031",
                 "object_type": {
                   "original": {
                     "node": "ix://example/payment-client/Payment",
@@ -261,12 +261,9 @@
           "position": "2",
           "transition": {
             "arguments": [],
-            "operation": {
-              "node": "ix://example/payment-spec/Payment/charge",
-              "package": "example/payment-spec"
-            },
+            "operation": "{\"node\":\"ix://example/payment-spec/Payment/charge\",\"package\":\"example/payment-spec\"}",
             "receiver": {
-              "identity": "p1",
+              "identity": "7031",
               "object_type": {
                 "original": {
                   "node": "ix://example/payment-spec/Payment",

@@ -208,7 +208,7 @@
                   ],
                   "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                   "receiver": {
-                    "identity": "checkout",
+                    "identity": "636865636b6f7574",
                     "object_type": {
                       "original": {
                         "node": "ix://example/architecture/Service",
@@ -247,7 +247,7 @@
                 ],
                 "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
                 "receiver": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",

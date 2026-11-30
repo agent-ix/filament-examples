@@ -353,8 +353,8 @@ file = "rules/probability/claims/claims-mean-of-fraction.fsl"
 command = "analyze requests/probability/claims/claims-mean-of-fraction.json"
 engine = "probability"
 status = "running"
-expect_exit = 22
-expect_verdict = "incomplete"
+expect_exit = 0
+expect_verdict = "proved"
 serves = "Probability reference (claims)"
 
 [[case]]

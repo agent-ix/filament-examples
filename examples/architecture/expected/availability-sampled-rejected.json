@@ -7,6 +7,306 @@
     {
       "category": "violation",
       "claim_name": "CheckoutAvailable",
+      "identity": {
+        "model": "example/architecture",
+        "node_id": {
+          "ordinal": 0,
+          "package": "example:architecture/availability-sampled-rejected",
+          "path": [
+            "claim",
+            "probabilistic_claim",
+            "CheckoutAvailable",
+            "subject",
+            {
+              "ordinal": 0,
+              "package": "example/architecture",
+              "path": [
+                "model",
+                "model_root"
+              ]
+            },
+            "scheduler",
+            {
+              "ordinal": 0,
+              "package": "example:architecture/availability-sampled-rejected",
+              "path": [
+                "probabilistic",
+                "workload",
+                {
+                  "ordinal": 0,
+                  "package": "example/architecture",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/architecture/Service"
+                  ]
+                },
+                "Traffic",
+                "call*1"
+              ]
+            },
+            "reward",
+            "distributions",
+            {
+              "ordinal": 0,
+              "package": "example:architecture/availability-sampled-rejected",
+              "path": [
+                "probabilistic",
+                "random_parameter",
+                {
+                  "ordinal": 0,
+                  "package": "example/architecture",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/architecture/Service"
+                  ]
+                },
+                "call",
+                "ok",
+                "true*99,false*1"
+              ]
+            },
+            "delays",
+            "form",
+            "kind",
+            "probability",
+            "event",
+            "kind",
+            "formula",
+            "formula",
+            {
+              "ordinal": 0,
+              "package": "example:architecture/availability-sampled-rejected",
+              "path": [
+                "temporal",
+                "formula",
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "temporal",
+                    "formula",
+                    {
+                      "ordinal": 0,
+                      "package": "example:architecture/availability-sampled-rejected",
+                      "path": [
+                        "expression",
+                        "query",
+                        {
+                          "ordinal": 0,
+                          "package": "example:architecture/availability-sampled-rejected",
+                          "path": [
+                            "expression",
+                            "deref",
+                            {
+                              "ordinal": 0,
+                              "package": "example:architecture/availability-sampled-rejected",
+                              "path": [
+                                "value",
+                                "parameter",
+                                "name",
+                                {
+                                  "ordinal": 0,
+                                  "package": "example:architecture/availability-sampled-rejected",
+                                  "path": [
+                                    "scalar_type",
+                                    "text"
+                                  ]
+                                },
+                                "s",
+                                "level",
+                                {
+                                  "ordinal": 0,
+                                  "package": "example:architecture/availability-sampled-rejected",
+                                  "path": [
+                                    "scalar_type",
+                                    "integer"
+                                  ]
+                                },
+                                "0",
+                                {
+                                  "ordinal": 0,
+                                  "package": "example:architecture/availability-sampled-rejected",
+                                  "path": [
+                                    "composite_type",
+                                    "reference",
+                                    {
+                                      "ordinal": 0,
+                                      "package": "example/architecture",
+                                      "path": [
+                                        "model",
+                                        "object_type",
+                                        "ix://example/architecture/Service"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            "filament.op.model.deref",
+                            "deref",
+                            {
+                              "ordinal": 0,
+                              "package": "example/architecture",
+                              "path": [
+                                "model",
+                                "object_type",
+                                "ix://example/architecture/Service"
+                              ]
+                            },
+                            {
+                              "ordinal": 0,
+                              "package": "example/architecture",
+                              "path": [
+                                "model",
+                                "object_type",
+                                "ix://example/architecture/Service"
+                              ]
+                            }
+                          ]
+                        },
+                        "filament.op.record.project",
+                        {
+                          "ordinal": 0,
+                          "package": "example/architecture",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/architecture/Service"
+                          ]
+                        },
+                        "up",
+                        "bare",
+                        "query",
+                        {
+                          "ordinal": 0,
+                          "package": "example:architecture/availability-sampled-rejected",
+                          "path": [
+                            "scalar_type",
+                            "boolean"
+                          ]
+                        },
+                        {
+                          "ordinal": 0,
+                          "package": "example:architecture/availability-sampled-rejected",
+                          "path": [
+                            "scalar_type",
+                            "boolean"
+                          ]
+                        }
+                      ]
+                    },
+                    "filament.op.temporal.holds",
+                    "temporal_formula",
+                    {
+                      "ordinal": 0,
+                      "package": "example:architecture/availability-sampled-rejected",
+                      "path": [
+                        "scalar_type",
+                        "boolean"
+                      ]
+                    },
+                    {
+                      "ordinal": 0,
+                      "package": "example:architecture/availability-sampled-rejected",
+                      "path": [
+                        "scalar_type",
+                        "boolean"
+                      ]
+                    }
+                  ]
+                },
+                "filament.op.temporal.always",
+                "steps:0..10",
+                "temporal_formula",
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "scalar_type",
+                    "boolean"
+                  ]
+                },
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "scalar_type",
+                    "boolean"
+                  ]
+                }
+              ]
+            },
+            "bound",
+            "direction",
+            "at_least",
+            "value",
+            "rational",
+            "99/100",
+            "over",
+            {
+              "ordinal": 0,
+              "package": "example:architecture/availability-sampled-rejected",
+              "path": [
+                "value",
+                "parameter",
+                "name",
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "scalar_type",
+                    "text"
+                  ]
+                },
+                "s",
+                "level",
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "scalar_type",
+                    "integer"
+                  ]
+                },
+                "0",
+                {
+                  "ordinal": 0,
+                  "package": "example:architecture/availability-sampled-rejected",
+                  "path": [
+                    "composite_type",
+                    "reference",
+                    {
+                      "ordinal": 0,
+                      "package": "example/architecture",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/architecture/Service"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "activation",
+            "kind",
+            "origin",
+            "confidence",
+            "alpha",
+            "rational",
+            "1/100",
+            "beta",
+            "rational",
+            "1/100",
+            "indifference",
+            "rational",
+            "1/200"
+          ]
+        },
+        "ordinal": 0
+      },
       "record": {
         "backend": "en-4",
         "cause": null,
@@ -153,7 +453,7 @@
               "CheckoutAvailable",
               "subject",
               {
-                "node": 33
+                "node": 39
               },
               "scheduler",
               {

@@ -17,7 +17,7 @@
           "kind": "invariant-violated",
           "position": "3",
           "self": {
-            "identity": "t",
+            "identity": "74",
             "object_type": {
               "original": {
                 "node": "ix://example/tank/Tank",
@@ -43,7 +43,7 @@
           "kind": "invariant-violated",
           "position": "3",
           "self": {
-            "identity": "t",
+            "identity": "74",
             "object_type": {
               "original": {
                 "node": "ix://example/tank/Tank",
@@ -478,7 +478,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -505,7 +505,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -532,7 +532,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/drain\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -559,7 +559,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -984,7 +984,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1011,7 +1011,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1038,7 +1038,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1065,7 +1065,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/drain\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1490,7 +1490,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1517,7 +1517,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1544,7 +1544,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",
@@ -1571,7 +1571,7 @@
                 "arguments": [],
                 "operation": "{\"node\":\"ix://example/tank/Tank/drain\",\"package\":\"example/tank\"}",
                 "receiver": {
-                  "identity": "t",
+                  "identity": "74",
                   "object_type": {
                     "original": {
                       "node": "ix://example/tank/Tank",

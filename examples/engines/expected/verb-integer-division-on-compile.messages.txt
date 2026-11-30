@@ -1,1 +1,1 @@
-unknown compile option `--integer-division`
+unknown compile option `--integer-division`; compile accepts --clocks, --output, --limit, --example, --format

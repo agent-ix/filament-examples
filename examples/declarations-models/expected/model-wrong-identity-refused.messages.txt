@@ -1,1 +1,1 @@
-domain package intake refused `model Library`: missing_import (missing-selection): no domain package supplied for identity "other/library"
+domain package intake refused `model Library`: missing_import (missing-selection): no domain package supplied for identity "other/library"; supply it with --model other/library=<file> on fsl check or in the request's `models` member

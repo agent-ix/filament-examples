@@ -24,28 +24,316 @@
               "temporal",
               "temporal_clause",
               {
-                "node": 8
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "value",
+                  "parameter",
+                  "name",
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "scalar_type",
+                      "text"
+                    ]
+                  },
+                  "t",
+                  "level",
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "scalar_type",
+                      "integer"
+                    ]
+                  },
+                  "0",
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "composite_type",
+                      "reference",
+                      {
+                        "ordinal": 0,
+                        "package": "example/tank",
+                        "path": [
+                          "model",
+                          "object_type",
+                          "ix://example/tank/Tank"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "node": 5
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "scalar_type",
+                  "text"
+                ]
               },
               "model-steps",
               "kind",
               {
-                "node": 5
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "scalar_type",
+                  "text"
+                ]
               },
               "origin",
               {
-                "node": 13
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "temporal",
+                  "formula",
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "temporal",
+                      "formula",
+                      {
+                        "ordinal": 0,
+                        "package": "example:engines/terminal-any",
+                        "path": [
+                          "expression",
+                          "binary",
+                          {
+                            "ordinal": 0,
+                            "package": "example:engines/terminal-any",
+                            "path": [
+                              "expression",
+                              "query",
+                              {
+                                "ordinal": 0,
+                                "package": "example:engines/terminal-any",
+                                "path": [
+                                  "expression",
+                                  "deref",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example:engines/terminal-any",
+                                    "path": [
+                                      "value",
+                                      "parameter",
+                                      "name",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example:engines/terminal-any",
+                                        "path": [
+                                          "scalar_type",
+                                          "text"
+                                        ]
+                                      },
+                                      "t",
+                                      "level",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example:engines/terminal-any",
+                                        "path": [
+                                          "scalar_type",
+                                          "integer"
+                                        ]
+                                      },
+                                      "0",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example:engines/terminal-any",
+                                        "path": [
+                                          "composite_type",
+                                          "reference",
+                                          {
+                                            "ordinal": 0,
+                                            "package": "example/tank",
+                                            "path": [
+                                              "model",
+                                              "object_type",
+                                              "ix://example/tank/Tank"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  "filament.op.model.deref",
+                                  "deref",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank",
+                                    "path": [
+                                      "model",
+                                      "object_type",
+                                      "ix://example/tank/Tank"
+                                    ]
+                                  },
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank",
+                                    "path": [
+                                      "model",
+                                      "object_type",
+                                      "ix://example/tank/Tank"
+                                    ]
+                                  }
+                                ]
+                              },
+                              "filament.op.record.project",
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank",
+                                "path": [
+                                  "model",
+                                  "object_type",
+                                  "ix://example/tank/Tank"
+                                ]
+                              },
+                              "level",
+                              "bare",
+                              "query",
+                              {
+                                "ordinal": 0,
+                                "package": "example:engines/terminal-any",
+                                "path": [
+                                  "bounded_domain",
+                                  "integer_range",
+                                  "min",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example:engines/terminal-any",
+                                    "path": [
+                                      "scalar_type",
+                                      "integer"
+                                    ]
+                                  },
+                                  "0",
+                                  "max",
+                                  "3"
+                                ]
+                              },
+                              {
+                                "ordinal": 0,
+                                "package": "example:engines/terminal-any",
+                                "path": [
+                                  "bounded_domain",
+                                  "integer_range",
+                                  "min",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example:engines/terminal-any",
+                                    "path": [
+                                      "scalar_type",
+                                      "integer"
+                                    ]
+                                  },
+                                  "0",
+                                  "max",
+                                  "3"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "ordinal": 0,
+                            "package": "example:engines/terminal-any",
+                            "path": [
+                              "value",
+                              "literal",
+                              {
+                                "ordinal": 0,
+                                "package": "example:engines/terminal-any",
+                                "path": [
+                                  "scalar_type",
+                                  "integer"
+                                ]
+                              },
+                              "0"
+                            ]
+                          },
+                          "filament.op.integer.ge",
+                          "binary",
+                          {
+                            "ordinal": 0,
+                            "package": "example:engines/terminal-any",
+                            "path": [
+                              "scalar_type",
+                              "boolean"
+                            ]
+                          },
+                          {
+                            "ordinal": 0,
+                            "package": "example:engines/terminal-any",
+                            "path": [
+                              "scalar_type",
+                              "boolean"
+                            ]
+                          }
+                        ]
+                      },
+                      "filament.op.temporal.holds",
+                      "temporal_formula",
+                      {
+                        "ordinal": 0,
+                        "package": "example:engines/terminal-any",
+                        "path": [
+                          "scalar_type",
+                          "boolean"
+                        ]
+                      },
+                      {
+                        "ordinal": 0,
+                        "package": "example:engines/terminal-any",
+                        "path": [
+                          "scalar_type",
+                          "boolean"
+                        ]
+                      }
+                    ]
+                  },
+                  "filament.op.temporal.always",
+                  "temporal_formula",
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "scalar_type",
+                      "boolean"
+                    ]
+                  },
+                  {
+                    "ordinal": 0,
+                    "package": "example:engines/terminal-any",
+                    "path": [
+                      "scalar_type",
+                      "boolean"
+                    ]
+                  }
+                ]
               },
               "filament.op.temporal.clause",
               "filament.temporal.infinite-trace/v1",
               "temporal",
               {
-                "node": 2
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "scalar_type",
+                  "boolean"
+                ]
               },
               {
-                "node": 2
+                "ordinal": 0,
+                "package": "example:engines/terminal-any",
+                "path": [
+                  "scalar_type",
+                  "boolean"
+                ]
               }
             ]
           },

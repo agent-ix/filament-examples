@@ -99,9 +99,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/dial/Dial/up",
+              "operation": "{\"node\":\"ix://example/dial/Dial/up\",\"package\":\"example/dial\"}",
               "receiver": {
-                "identity": "d",
+                "identity": "64",
                 "object_type": {
                   "original": {
                     "node": "ix://example/dial/Dial",
@@ -207,9 +207,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/dial/Dial/up",
+              "operation": "{\"node\":\"ix://example/dial/Dial/up\",\"package\":\"example/dial\"}",
               "receiver": {
-                "identity": "d",
+                "identity": "64",
                 "object_type": {
                   "original": {
                     "node": "ix://example/dial/Dial",
@@ -315,9 +315,9 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "ix://example/dial/Dial/up",
+              "operation": "{\"node\":\"ix://example/dial/Dial/up\",\"package\":\"example/dial\"}",
               "receiver": {
-                "identity": "d",
+                "identity": "64",
                 "object_type": {
                   "original": {
                     "node": "ix://example/dial/Dial",

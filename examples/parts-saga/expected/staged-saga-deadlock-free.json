@@ -1026,7 +1026,10 @@
             "ordinal": 0,
             "package": "example:parts-saga/part-flow-untimed",
             "path": [
-              "PartFlow"
+              "PartFlow",
+              {
+                "node": 2
+              }
             ]
           },
           "occurrence": {

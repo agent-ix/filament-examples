@@ -20,7 +20,7 @@
         "kind": "formula",
         "loop": [],
         "over_binding": {
-          "identity": "line1",
+          "identity": "6c696e6531",
           "object_type": {
             "original": {
               "node": "ix://example/plant-line/Line",
@@ -133,7 +133,7 @@
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/openValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",
@@ -248,7 +248,7 @@
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/startPump\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",
@@ -363,7 +363,7 @@
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/closeValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",
