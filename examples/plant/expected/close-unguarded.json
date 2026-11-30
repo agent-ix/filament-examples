@@ -20,7 +20,7 @@
         "kind": "formula",
         "loop": [],
         "over_binding": {
-          "identity": "line1",
+          "identity": "6c696e6531",
           "object_type": {
             "original": {
               "node": "ix://example/plant-line/Line",
@@ -42,98 +42,13 @@
         "prefix": [
           {
             "post_state": {
-              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoicHVtcFJ1bm5pbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGxhbnQtbGluZVwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9",
-              "state": {
-                "bounds": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "control": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "memory": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "observations": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "queues": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "roles": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "semantic": {
-                  "entries": [
-                    {
-                      "key": {
-                        "type": "text",
-                        "value": "{\"node\":\"ix://example/plant-line/lines\",\"package\":\"example/plant-line\"}"
-                      },
-                      "value": {
-                        "entries": [
-                          {
-                            "key": {
-                              "identity": "line1",
-                              "object_type": {
-                                "original": {
-                                  "node": "ix://example/plant-line/Line",
-                                  "package": "example/plant-line"
-                                },
-                                "owner_effective_type": null
-                              },
-                              "type": "reference",
-                              "universe": {
-                                "ordinal": 0,
-                                "package": "example/plant-line",
-                                "path": [
-                                  "model",
-                                  "object_type",
-                                  "ix://example/plant-line/Line"
-                                ]
-                              }
-                            },
-                            "value": {
-                              "fields": [
-                                {
-                                  "name": "valveOpen",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": true
-                                  }
-                                },
-                                {
-                                  "name": "pumpRunning",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": false
-                                  }
-                                }
-                              ],
-                              "name": "{\"node\":\"ix://example/plant-line/Line\",\"package\":\"example/plant-line\"}",
-                              "type": "record"
-                            }
-                          }
-                        ],
-                        "type": "map"
-                      }
-                    }
-                  ],
-                  "type": "map"
-                },
-                "type": "simulation-state"
-              }
+              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoicHVtcFJ1bm5pbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGxhbnQtbGluZVwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
             },
             "transition": {
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/openValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",
@@ -157,98 +72,13 @@
           },
           {
             "post_state": {
-              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoicHVtcFJ1bm5pbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZVwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wbGFudC1saW5lXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0",
-              "state": {
-                "bounds": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "control": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "memory": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "observations": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "queues": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "roles": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "semantic": {
-                  "entries": [
-                    {
-                      "key": {
-                        "type": "text",
-                        "value": "{\"node\":\"ix://example/plant-line/lines\",\"package\":\"example/plant-line\"}"
-                      },
-                      "value": {
-                        "entries": [
-                          {
-                            "key": {
-                              "identity": "line1",
-                              "object_type": {
-                                "original": {
-                                  "node": "ix://example/plant-line/Line",
-                                  "package": "example/plant-line"
-                                },
-                                "owner_effective_type": null
-                              },
-                              "type": "reference",
-                              "universe": {
-                                "ordinal": 0,
-                                "package": "example/plant-line",
-                                "path": [
-                                  "model",
-                                  "object_type",
-                                  "ix://example/plant-line/Line"
-                                ]
-                              }
-                            },
-                            "value": {
-                              "fields": [
-                                {
-                                  "name": "valveOpen",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": true
-                                  }
-                                },
-                                {
-                                  "name": "pumpRunning",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": true
-                                  }
-                                }
-                              ],
-                              "name": "{\"node\":\"ix://example/plant-line/Line\",\"package\":\"example/plant-line\"}",
-                              "type": "record"
-                            }
-                          }
-                        ],
-                        "type": "map"
-                      }
-                    }
-                  ],
-                  "type": "map"
-                },
-                "type": "simulation-state"
-              }
+              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoicHVtcFJ1bm5pbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZVwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wbGFudC1saW5lXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
             },
             "transition": {
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/startPump\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",
@@ -272,98 +102,13 @@
           },
           {
             "post_state": {
-              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InB1bXBSdW5uaW5nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGxhbnQtbGluZVwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9",
-              "state": {
-                "bounds": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "control": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "memory": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "observations": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "queues": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "roles": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "semantic": {
-                  "entries": [
-                    {
-                      "key": {
-                        "type": "text",
-                        "value": "{\"node\":\"ix://example/plant-line/lines\",\"package\":\"example/plant-line\"}"
-                      },
-                      "value": {
-                        "entries": [
-                          {
-                            "key": {
-                              "identity": "line1",
-                              "object_type": {
-                                "original": {
-                                  "node": "ix://example/plant-line/Line",
-                                  "package": "example/plant-line"
-                                },
-                                "owner_effective_type": null
-                              },
-                              "type": "reference",
-                              "universe": {
-                                "ordinal": 0,
-                                "package": "example/plant-line",
-                                "path": [
-                                  "model",
-                                  "object_type",
-                                  "ix://example/plant-line/Line"
-                                ]
-                              }
-                            },
-                            "value": {
-                              "fields": [
-                                {
-                                  "name": "valveOpen",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": false
-                                  }
-                                },
-                                {
-                                  "name": "pumpRunning",
-                                  "value": {
-                                    "type": "boolean",
-                                    "value": true
-                                  }
-                                }
-                              ],
-                              "name": "{\"node\":\"ix://example/plant-line/Line\",\"package\":\"example/plant-line\"}",
-                              "type": "record"
-                            }
-                          }
-                        ],
-                        "type": "map"
-                      }
-                    }
-                  ],
-                  "type": "map"
-                },
-                "type": "simulation-state"
-              }
+              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL2xpbmVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BsYW50LWxpbmVcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibGluZTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BsYW50LWxpbmUvTGluZSIsInBhY2thZ2UiOiJleGFtcGxlL3BsYW50LWxpbmUifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGxhbnQtbGluZSIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmUiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJ2YWx2ZU9wZW4iLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InB1bXBSdW5uaW5nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wbGFudC1saW5lL0xpbmVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGxhbnQtbGluZVwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
             },
             "transition": {
               "arguments": [],
               "operation": "{\"node\":\"ix://example/plant-line/Line/closeValve\",\"package\":\"example/plant-line\"}",
               "receiver": {
-                "identity": "line1",
+                "identity": "6c696e6531",
                 "object_type": {
                   "original": {
                     "node": "ix://example/plant-line/Line",

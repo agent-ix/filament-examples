@@ -17,7 +17,7 @@
         "arm": "trap",
         "instance": {
           "key": {
-            "identity": "d",
+            "identity": "64",
             "object_type": {
               "original": {
                 "node": "ix://example/dial/Dial",
@@ -51,9 +51,57 @@
         "states": "4",
         "transitions": "10"
       },
+      "instance": {
+        "key": {
+          "identity": "64",
+          "object_type": {
+            "original": {
+              "node": "ix://example/dial/Dial",
+              "package": "example/dial"
+            },
+            "owner_effective_type": null
+          },
+          "type": "reference",
+          "universe": {
+            "ordinal": 0,
+            "package": "example/dial",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/dial/Dial"
+            ]
+          }
+        },
+        "parameter": "d",
+        "type": "instance"
+      },
       "record": {
         "backend": "en-1",
         "cause": null,
+        "instance": {
+          "key": {
+            "identity": "64",
+            "object_type": {
+              "original": {
+                "node": "ix://example/dial/Dial",
+                "package": "example/dial"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/dial",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/dial/Dial"
+              ]
+            }
+          },
+          "parameter": "d",
+          "type": "instance"
+        },
         "limits": {
           "max_automaton_states": 1048576,
           "max_states": 10000000,

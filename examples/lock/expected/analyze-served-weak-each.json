@@ -36,85 +36,7 @@
         "loop": [
           {
             "post_state": {
-              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9sb2NrL2xvY2tzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL2xvY2tcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvbG9jay9Mb2NrIiwicGFja2FnZSI6ImV4YW1wbGUvbG9jayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS9sb2NrIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL2xvY2svTG9jayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjIifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL2xvY2svTG9ja1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9sb2NrXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0",
-              "state": {
-                "bounds": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "control": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "memory": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "observations": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "queues": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "roles": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "semantic": {
-                  "entries": [
-                    {
-                      "key": {
-                        "type": "text",
-                        "value": "{\"node\":\"ix://example/lock/locks\",\"package\":\"example/lock\"}"
-                      },
-                      "value": {
-                        "entries": [
-                          {
-                            "key": {
-                              "identity": "m",
-                              "object_type": {
-                                "original": {
-                                  "node": "ix://example/lock/Lock",
-                                  "package": "example/lock"
-                                },
-                                "owner_effective_type": null
-                              },
-                              "type": "reference",
-                              "universe": {
-                                "ordinal": 0,
-                                "package": "example/lock",
-                                "path": [
-                                  "model",
-                                  "object_type",
-                                  "ix://example/lock/Lock"
-                                ]
-                              }
-                            },
-                            "value": {
-                              "fields": [
-                                {
-                                  "name": "owner",
-                                  "value": {
-                                    "type": "integer",
-                                    "value": "2"
-                                  }
-                                }
-                              ],
-                              "name": "{\"node\":\"ix://example/lock/Lock\",\"package\":\"example/lock\"}",
-                              "type": "record"
-                            }
-                          }
-                        ],
-                        "type": "map"
-                      }
-                    }
-                  ],
-                  "type": "map"
-                },
-                "type": "simulation-state"
-              }
+              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9sb2NrL2xvY2tzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL2xvY2tcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvbG9jay9Mb2NrIiwicGFja2FnZSI6ImV4YW1wbGUvbG9jayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS9sb2NrIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL2xvY2svTG9jayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjIifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL2xvY2svTG9ja1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9sb2NrXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
             },
             "transition": {
               "arguments": [
@@ -125,7 +47,7 @@
               ],
               "operation": "{\"node\":\"ix://example/lock/Lock/acquire\",\"package\":\"example/lock\"}",
               "receiver": {
-                "identity": "m",
+                "identity": "6d",
                 "object_type": {
                   "original": {
                     "node": "ix://example/lock/Lock",
@@ -149,91 +71,13 @@
           },
           {
             "post_state": {
-              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9sb2NrL2xvY2tzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL2xvY2tcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvbG9jay9Mb2NrIiwicGFja2FnZSI6ImV4YW1wbGUvbG9jayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS9sb2NrIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL2xvY2svTG9jayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL2xvY2svTG9ja1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9sb2NrXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0",
-              "state": {
-                "bounds": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "control": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "memory": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "observations": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "queues": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "roles": {
-                  "entries": [],
-                  "type": "map"
-                },
-                "semantic": {
-                  "entries": [
-                    {
-                      "key": {
-                        "type": "text",
-                        "value": "{\"node\":\"ix://example/lock/locks\",\"package\":\"example/lock\"}"
-                      },
-                      "value": {
-                        "entries": [
-                          {
-                            "key": {
-                              "identity": "m",
-                              "object_type": {
-                                "original": {
-                                  "node": "ix://example/lock/Lock",
-                                  "package": "example/lock"
-                                },
-                                "owner_effective_type": null
-                              },
-                              "type": "reference",
-                              "universe": {
-                                "ordinal": 0,
-                                "package": "example/lock",
-                                "path": [
-                                  "model",
-                                  "object_type",
-                                  "ix://example/lock/Lock"
-                                ]
-                              }
-                            },
-                            "value": {
-                              "fields": [
-                                {
-                                  "name": "owner",
-                                  "value": {
-                                    "type": "integer",
-                                    "value": "0"
-                                  }
-                                }
-                              ],
-                              "name": "{\"node\":\"ix://example/lock/Lock\",\"package\":\"example/lock\"}",
-                              "type": "record"
-                            }
-                          }
-                        ],
-                        "type": "map"
-                      }
-                    }
-                  ],
-                  "type": "map"
-                },
-                "type": "simulation-state"
-              }
+              "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9sb2NrL2xvY2tzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL2xvY2tcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoibSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvbG9jay9Mb2NrIiwicGFja2FnZSI6ImV4YW1wbGUvbG9jayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS9sb2NrIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL2xvY2svTG9jayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL2xvY2svTG9ja1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9sb2NrXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
             },
             "transition": {
               "arguments": [],
               "operation": "{\"node\":\"ix://example/lock/Lock/release\",\"package\":\"example/lock\"}",
               "receiver": {
-                "identity": "m",
+                "identity": "6d",
                 "object_type": {
                   "original": {
                     "node": "ix://example/lock/Lock",
@@ -257,7 +101,7 @@
           }
         ],
         "over_binding": {
-          "identity": "m",
+          "identity": "6d",
           "object_type": {
             "original": {
               "node": "ix://example/lock/Lock",

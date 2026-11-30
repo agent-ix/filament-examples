@@ -9,15 +9,9 @@
       "claim_name": "FirstLockIsFree",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"
@@ -64,15 +58,9 @@
       "claim_name": "FirstLockTaken",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"
@@ -119,15 +107,9 @@
       "claim_name": "SecondLockIsFree",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"
@@ -174,15 +156,9 @@
       "claim_name": "SecondLockTaken",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"
@@ -229,15 +205,9 @@
       "claim_name": "HoldsBoth",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"
@@ -284,15 +254,9 @@
       "claim_name": "BothReleased",
       "record": {
         "diagnostic": {
-          "cause": "unbounded-extent",
-          "code": "unsupported_projection",
-          "detail": {
-            "candidate": "contract-checker",
-            "kind": "operation-contract",
-            "modes": [
-              "bounded"
-            ]
-          }
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
         },
         "result": "unsupported",
         "settled_by": "disposition"

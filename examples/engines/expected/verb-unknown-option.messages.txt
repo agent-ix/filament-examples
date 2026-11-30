@@ -1,1 +1,1 @@
-unknown compile option `--bogus`
+unknown compile option `--bogus`; compile accepts --clocks, --output, --limit, --example, --format

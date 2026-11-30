@@ -7,6 +7,8 @@ use std::path::Path;
 use std::process::{Command, Output};
 use std::time::{Duration, Instant};
 
+use base64::Engine;
+use base64::engine::general_purpose::URL_SAFE_NO_PAD;
 use serde::Deserialize;
 use serde_json::{Value, json};
 
@@ -244,14 +246,24 @@ fn counterexample_levels(item: &Value) -> Checked<Vec<i64>> {
     })?;
     let mut levels = vec![0];
     for step in prefix {
-        let populations = step["post_state"]["state"]["semantic"]["entries"]
-            .as_array()
+        // A step names its state by `key` alone: the unpadded base64url
+        // of the state's canonical bytes.
+        let state: Value = step["post_state"]["key"]
+            .as_str()
+            .and_then(|key| URL_SAFE_NO_PAD.decode(key).ok())
+            .and_then(|bytes| serde_json::from_slice(&bytes).ok())
             .ok_or_else(|| {
                 Failure::new(
                     FailureCode::CounterexampleMismatch,
-                    "missing public semantic state",
+                    "missing or undecodable state key",
                 )
             })?;
+        let populations = state["semantic"]["entries"].as_array().ok_or_else(|| {
+            Failure::new(
+                FailureCode::CounterexampleMismatch,
+                "missing public semantic state",
+            )
+        })?;
         let mut found = Vec::new();
         for population in populations {
             let objects = population["value"]["entries"].as_array().ok_or_else(|| {
@@ -848,10 +860,11 @@ mod tests {
     #[test]
     fn invented_or_wrong_counterexample_levels_are_rejected() {
         let step = |level| {
-            json!({"post_state":{"state":{"semantic":{"entries":[{"value":{"entries":[{
+            let state = json!({"semantic":{"entries":[{"value":{"entries":[{
                 "key":{"identity":"meter", "object_type":{"original":{"node":"ix://eval/safety-counter/Counter"}}},
                 "value":{"fields":[{"name":"level", "value":{"type":"integer", "value":format!("{level}")}}]}
-            }]}}]}}}})
+            }]}}]}});
+            json!({"post_state":{"key":URL_SAFE_NO_PAD.encode(state.to_string())}})
         };
         let mut item = json!({"counterexample":{"kind":"formula", "trace_position":3, "over_binding":{"identity":"meter"},
             "loop":[], "prefix":[step(1),step(2),step(3)]}});
