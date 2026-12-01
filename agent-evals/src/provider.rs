@@ -1,10 +1,11 @@
 //! Thin Rust consumer of the SDK's published external-provider protocol.
 use crate::{
-    Assertion, ScenarioResult, Tools,
+    Assertion, ScenarioResult, Tools, sandbox,
     scenarios::{
         author_model, blind_help, protocol_deadlock, refusal_repair, safety_analyze, trace_monitor,
     },
 };
+use ix_trace_rs::implements;
 use serde::Deserialize;
 use serde_json::{Value, json};
 use std::collections::BTreeSet;
@@ -1908,12 +1909,13 @@ fn prepare_private_home(workspace: &Path) -> ScenarioResult<()> {
     trust_run_workspace(&home, workspace)
 }
 
+#[implements("FR-001-AC-6")]
 fn references(workspace: &Path, tools: &Tools) -> ScenarioResult<()> {
     let docs = workspace.join("docs");
     fs::create_dir_all(&docs)?;
     let shipped = docs.join("shipped");
     if !shipped.exists() {
-        std::os::unix::fs::symlink(&tools.docs, &shipped)?;
+        copy_tree(&tools.docs, &shipped)?;
     }
     let grammar = fs::canonicalize(
         std::env::var_os("FSL_NATIVE_GRAMMAR")
@@ -1921,7 +1923,36 @@ fn references(workspace: &Path, tools: &Tools) -> ScenarioResult<()> {
     )?;
     let grammar_link = docs.join("native-grammar.md");
     if !grammar_link.exists() {
-        std::os::unix::fs::symlink(grammar, &grammar_link)?;
+        fs::copy(grammar, &grammar_link)?;
+    }
+    Ok(())
+}
+
+fn copy_tree(source: &Path, destination: &Path) -> ScenarioResult<()> {
+    let source = fs::canonicalize(source)?;
+    fs::create_dir_all(destination)?;
+    for entry in fs::read_dir(&source)? {
+        let entry = entry?;
+        let path = entry.path();
+        let target = destination.join(entry.file_name());
+        let metadata = fs::symlink_metadata(&path)?;
+        if metadata.file_type().is_symlink() {
+            let resolved = fs::canonicalize(&path)?;
+            if !resolved.starts_with(&source) {
+                return Err("documentation snapshot contains a symlink outside its root".into());
+            }
+            if resolved.is_dir() {
+                copy_tree(&resolved, &target)?;
+            } else {
+                fs::copy(resolved, target)?;
+            }
+        } else if metadata.is_dir() {
+            copy_tree(&path, &target)?;
+        } else if metadata.is_file() {
+            fs::copy(path, target)?;
+        } else {
+            return Err("documentation snapshot contains a non-file entry".into());
+        }
     }
     Ok(())
 }
@@ -1995,6 +2026,7 @@ pub fn retained_evidence(
 }
 
 /// Answer one bounded request from cli-evals; scenario execution and metrics stay in the SDK.
+#[implements("FR-001-AC-6")]
 pub fn respond(input: &[u8]) -> ScenarioResult<Value> {
     if input.len() > 1_048_576 {
         return Err("provider request exceeds SDK input limit".into());
@@ -2037,6 +2069,7 @@ pub fn respond(input: &[u8]) -> ScenarioResult<Value> {
             }
             paths.extend([PathBuf::from("/usr/bin"), PathBuf::from("/bin")]);
             paths.dedup();
+            paths.insert(0, sandbox::prepare_agent_shims()?);
             let path = std::env::join_paths(paths)?;
             Ok(
                 json!({"protocol":protocol,"operation":"prepare","prompt":prompt,"environment":{"PATH":path.to_str().ok_or("nonUTF8 tool PATH")?}}),

@@ -7,6 +7,8 @@ use std::path::PathBuf;
 
 pub(crate) mod capture;
 pub mod reports;
+pub(crate) mod sandbox;
+pub use sandbox::dispatch_shim;
 
 /// A scenario preparation or independent artifact grading failure.
 pub type ScenarioResult<T> = Result<T, Box<dyn std::error::Error + Send + Sync>>;
