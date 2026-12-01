@@ -30,9 +30,17 @@ Scope: FR-001-AC-1 through FR-001-AC-15.
    environment (AC-4).
 5. Run `run` with each credential missing, then with both present and a stub
    runner that records its environment and exits 0 or 2 (AC-5).
-6. Run `assert` over every breach and pass transcript fixture (working
-   directory tracking, path aliases, tool folders), a missing transcript and
-   an unknown format (AC-6).
+6. Launch deterministic child commands through the same OS filesystem
+   namespace used for eval agents. Check that they can read the allowed sample
+   workspace, copied docs/spec modules, released tools/runtime and private
+   home, but cannot open host sentinels in evaluator/reference/source trees,
+   the operator home or another run workspace, including through shell
+   indirection. Confirm host system source trees such as `/usr/src` are not
+   present in the sandbox while standard runtime commands remain available.
+   Force namespace setup failure and verify the agent executable is not
+   started and the sample fails closed. Separately run `assert` over
+   forbidden and allowed transcript fixtures, assistant-only prose, a missing
+   transcript and an unknown format (AC-6).
 7. Run `assert` for EV-000 over a passing workspace and each failing variant
    (AC-7).
 8. Run EV-000 live for `codex` and `claude` with three repeats and `--keep`

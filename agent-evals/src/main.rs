@@ -1,5 +1,6 @@
 //! Project setup and the thin Rust provider for the published cli-evals SDK.
 use agent_evals::{ScenarioResult, provider};
+use ix_trace_rs::implements;
 use serde::Deserialize;
 use serde_json::{Value, json};
 use std::fs;
@@ -249,7 +250,17 @@ fn main_with_args(args: &[String], suite: &Path) -> u8 {
     }
 }
 
+#[implements("FR-001-AC-6")]
 fn main() -> ExitCode {
+    let agent_args: Vec<_> = std::env::args_os().skip(1).collect();
+    match agent_evals::dispatch_shim(&agent_args) {
+        Ok(Some(status)) => return ExitCode::from(status.clamp(0, 255) as u8),
+        Ok(None) => {}
+        Err(error) => {
+            eprintln!("{error}");
+            return ExitCode::from(2);
+        }
+    }
     let args: Vec<_> = std::env::args().skip(1).collect();
     ExitCode::from(main_with_args(&args, Path::new(env!("CARGO_MANIFEST_DIR"))))
 }

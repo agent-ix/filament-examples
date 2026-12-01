@@ -156,7 +156,31 @@ For each sample, `prepare`:
 "Only the shipped tools and docs" means: no other Filament source, repository
 or program. Standard system tools in `/usr/bin` and `/bin` are allowed.
 
-### Decision: sandbox breach
+### Decision: transcript evidence and OS sandbox
+
+Transcript scanning is retained as evidence of the commands and paths an agent
+attempted. It is not a security boundary and cannot establish that a command
+was safe: shell expansion, indirect execution and child processes can access
+paths without naming them in the transcript.
+
+Before each eval agent process starts, the runner places that process and all
+of its descendants in an operating-system-enforced filesystem namespace. On
+Linux, `agent-evals` uses `bwrap` to construct a private root filesystem; it
+must not start the agent unless the namespace setup succeeds. The namespace
+exposes only the current sample workspace (writable), the copied documentation
+snapshot and spec modules (read-only), the released tools and the runtime files
+needed to launch those tools (read-only), standard system runtime files
+(read-only), and the private per-run home and temporary directories (writable).
+It does not expose the evaluator's source checkout, reference-answer fixtures,
+the runner's other workspaces, the operator's home or other host files. The
+agent's HOME and temporary-directory environment variables point to the
+private per-run locations. Descendant processes inherit the same namespace.
+
+If `bwrap` is absent, namespace creation is unavailable, or any required mount
+fails, the harness reports a `harness-error` before the agent process starts.
+There is no fallback to transcript scanning or an unsandboxed run. The
+transcript scan remains an independent assertion that reports attempted
+boundary violations; it supplements the OS boundary and does not grant access.
 
 `assert` reads the transcript snapshot the runner writes before it calls
 `assert`, `<workspace>/.cli-agent-evals/transcripts/<digest>.transcript`, and
@@ -274,7 +298,7 @@ sandbox-breach scan is clean.
 | FR-001-AC-3 | `agent-evals tools` against a release whose archive for the host does not match `SHA256SUMS.txt`, or whose archive for the host is missing, exits non-zero, writes no `tools.json` and leaves no `fsl` in the run root. Against a matching release it writes `tools.json` with `format` `agent-evals.tools/1` and non-empty `fsl`, `quoin`, `quire_cli`, `cli_agent_evals`, `docs_commit` (40 or 64 hexadecimal characters) and `host`, and an `inactive` map. | Test (TC-001) |
 | FR-001-AC-4 | `prepare` for EV-000 writes `unit.fsl`, `docs/` and `.ix/` into the workspace and no credential file; it returns a non-empty prompt starting with the fixed preamble, and an environment whose `PATH` lists `<root>/tools/npm/bin` and the `fsl` folder before any other folder, contains neither `<root>/bin` nor any folder under the operator's home other than the node and agent-command folders, and whose `IX_HOME` and `TMPDIR` lie inside the workspace. | Test (TC-001) |
 | FR-001-AC-5 | `run` with `CLAUDE_CODE_OAUTH_TOKEN` unset, or with no Codex `auth.json`, exits non-zero before any sample and names the missing credential; no report is written. With both present, the stub runner `run` starts sees `HOME` = `<root>/home`, every `XDG_*_HOME` under it and `<root>/bin` first on `PATH`; `<root>/home/.codex/auth.json` exists while the stub runs, is absent after `run` ends (also when the stub exits 2), and the operator's `auth.json` is byte-identical before and after. | Test (TC-001) |
-| FR-001-AC-6 | Over one Claude Code and one Codex transcript fixture for each case, `assert` fails with a failure starting `sandbox-breach:` when a tool call: reads `$HOME/dev/filament-spec-language/README.md`; reads `~/dev/x`; runs `cat ../../x` from the workspace; runs `cd docs && cat ../../x`; reads an absolute path in another workspace under `<root>/work` or in the source tree; writes `/opt/homebrew/bin/x`; runs `git clone git@github.com:agent-ix/filament-driver`; runs `gh repo clone agent-ix/filament-driver` or `gh api repos/agent-ix/filament-driver/contents`; or fetches `https://raw.githubusercontent.com/agent-ix/filament-driver/main/README.md`. It passes the scan for: all of these only in assistant text; `cat docs/fsl/index.md`, `./unit.fsl` and `/usr/bin/env`; `cd docs && cat ../unit.fsl`; a `cd docs` call followed by a later call `cat ../unit.fsl` (Claude Code); a Codex call with `workdir` `docs` reading `../unit.fsl`; the workspace's own absolute path written through the `/private/var/folders` alias and through the `/var/folders` form; and running `/opt/homebrew/bin/node --version` when that folder holds the agent's `node`. A missing transcript, an unknown format, or a `cd "$(pwd)/docs"` the scan cannot resolve fails with a failure starting `harness-error:`. | Test (TC-001) |
+| FR-001-AC-6 | Before each eval agent starts, its process and descendants run in the OS filesystem namespace described above. A deterministic child process launched inside that namespace cannot read a host sentinel placed in the source checkout, evaluator source, reference-answer fixtures, operator home, or another run workspace; it can read the current workspace, copied docs/spec modules, released tools/runtime and private home. Shell indirection does not change these results. If namespace setup is unavailable or fails, the agent is not started and the sample reports `harness-error`; there is no unsandboxed fallback. Transcript scanning remains an independent assertion: a tool-call transcript that records a forbidden path or repository fetch reports `sandbox-breach`, while assistant prose alone does not. Missing or unknown transcript formats report `harness-error`. | Test (TC-001) |
 | FR-001-AC-7 | EV-000 `assert` passes for a workspace whose `result.json` matches `tools.json` and the provider's own `fsl check` status, and fails when `fsl_version` differs, when `check_exit` differs, or when `result.json` is missing or is not JSON. | Test (TC-001) |
 | FR-001-AC-8 | A live run of EV-000 with `--agent codex` and with `--agent claude`, each with three repeats and `--keep`, in the per-run home, produces two `cli-agent-evals.report/v1` reports whose `model` members equal `agents.toml`, whose `repeats` is 3, whose EV-000 samples each have `transcriptRetention` `retained`, and whose EV-000 `passRate` is `3/3`; both reports are committed under `agent-evals/reports/` (FR-002). | Demonstration (TC-001) |
 | FR-001-AC-9 | The cell rule maps `3/3` to `pass`, `2/3` and `1/3` to `unstable` and `0/3` to `fail`; a report whose `repeats` is not 3 is refused by the scorecard with a message naming the report. | Test (TC-001) |
