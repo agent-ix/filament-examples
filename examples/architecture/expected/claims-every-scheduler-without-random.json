@@ -9,7 +9,7 @@
       "claim_name": "NoRandomUp",
       "counterexample": {
         "binding": {
-          "identity": "636865636b6f7574",
+          "identity": "checkout",
           "object_type": {
             "original": {
               "node": "ix://example/architecture/Service",
@@ -80,7 +80,6 @@
           "type": "path-set"
         },
         "initial_state": 0,
-        "instance": null,
         "scheduler": {
           "entries": [
             {
@@ -119,7 +118,8 @@
               }
             }
           ]
-        }
+        },
+        "type": "probabilistic"
       },
       "record": {
         "backend": "en-5",
