@@ -53,34 +53,20 @@ fn command_with_bwrap(
     command
         .arg("--die-with-parent")
         .arg("--unshare-pid")
-        .arg("--ro-bind")
-        .arg("/")
+        .arg("--tmpfs")
         .arg("/");
-
-    // Replace host data locations with fresh mounts before exposing this run's
-    // private home and one workspace. The system root stays read-only.
-    for mount in [
-        "/home",
-        "/mnt",
-        "/tmp",
-        "/root",
-        "/var",
-        "/run",
-        "/opt",
-        "/srv",
-        "/media",
-        "/sys",
-        "/usr/local",
-        "/workspace",
-        "/work",
-        "/build",
-        "/data",
-    ] {
-        if Path::new(mount).exists() {
-            command.arg("--tmpfs").arg(mount);
-        }
-    }
-    command.arg("--dev").arg("/dev").arg("--proc").arg("/proc");
+    add_system_runtime(&mut command)?;
+    command
+        .arg("--tmpfs")
+        .arg("/tmp")
+        .arg("--tmpfs")
+        .arg("/var")
+        .arg("--tmpfs")
+        .arg("/run")
+        .arg("--dev")
+        .arg("/dev")
+        .arg("--proc")
+        .arg("/proc");
 
     let mut mounts = runtime.to_vec();
     mounts.push(workspace.clone());
@@ -135,6 +121,56 @@ fn command_with_bwrap(
     }
     command.arg("--").arg(agent).args(agent_args);
     Ok(command)
+}
+
+fn add_system_runtime(command: &mut Command) -> ScenarioResult<()> {
+    command.arg("--dir").arg("/usr");
+    for path in [
+        "/usr/bin",
+        "/usr/sbin",
+        "/usr/lib",
+        "/usr/lib64",
+        "/usr/share",
+    ] {
+        if Path::new(path).exists() {
+            command.arg("--ro-bind").arg(path).arg(path);
+        }
+    }
+    command.arg("--dir").arg("/etc");
+    for path in [
+        "/etc/ld.so.cache",
+        "/etc/hosts",
+        "/etc/group",
+        "/etc/passwd",
+        "/etc/nsswitch.conf",
+        "/etc/resolv.conf",
+        "/etc/ssl",
+    ] {
+        if Path::new(path).exists() {
+            command.arg("--ro-bind").arg(path).arg(path);
+        }
+    }
+    for alias in ["/bin", "/sbin", "/lib", "/lib64"] {
+        if Path::new(alias).is_symlink() {
+            let target = fs::canonicalize(alias)?;
+            if !["/usr/bin", "/usr/sbin", "/usr/lib", "/usr/lib64"]
+                .iter()
+                .any(|root| target.starts_with(root))
+            {
+                return Err(format!(
+                    "system runtime alias {alias} points outside the mounted runtime"
+                )
+                .into());
+            }
+            let target = target
+                .strip_prefix("/")
+                .map_err(|_| "system runtime alias escaped the sandbox root")?;
+            command.arg("--symlink").arg(target).arg(alias);
+        } else if Path::new(alias).exists() {
+            command.arg("--ro-bind").arg(alias).arg(alias);
+        }
+    }
+    Ok(())
 }
 
 fn sandbox_path(runtime: &[PathBuf]) -> ScenarioResult<std::ffi::OsString> {
@@ -319,10 +355,13 @@ mod tests {
         let home = run_root.join("home");
         let workspace = run_root.join("work/sample");
         let host = root.path().join("host");
+        let runtime = host.join("runtime");
         fs::create_dir_all(&home)?;
         fs::create_dir_all(&workspace)?;
-        fs::create_dir_all(&host)?;
+        fs::create_dir_all(&runtime)?;
         fs::write(workspace.join("allowed"), "workspace-visible")?;
+        fs::write(home.join("private"), "private-home-visible")?;
+        fs::write(runtime.join("tool-runtime"), "declared-runtime-visible")?;
         let mut sentinels = Vec::new();
         for path in [
             host.join("source-checkout/README.md"),
@@ -338,10 +377,17 @@ mod tests {
 
         let read_workspace = run(
             Path::new("/bin/sh"),
-            &["-c".into(), "cat allowed".into()],
+            &[
+                "-c".into(),
+                format!(
+                    "test \"$(cat allowed)\" = workspace-visible && test \"$(cat \"$HOME/private\")\" = private-home-visible && test \"$(cat '{}/tool-runtime')\" = declared-runtime-visible && test ! -e /usr/src && /usr/bin/true",
+                    runtime.display()
+                )
+                .into(),
+            ],
             &workspace,
             &home,
-            &[],
+            std::slice::from_ref(&runtime),
         )?;
         assert_eq!(read_workspace, 0);
 
