@@ -999,3 +999,30 @@ command = "compile requests/model-supplied-twice-refused.json"
 status = "running"
 expect_exit = 20
 expect_verdict = "refused: invalid_package conflicting-definition"
+
+[[case]]
+id = "qsl-2755-domain-clause-model-admitted"
+statement = "A hand-authored domain package carries an invariant that resolves its namespace-qualified variant cases when selected into a compiling unit."
+file = "rules/qsl-2755-domain-clause-model-admitted.fsl"
+command = "compile requests/qsl-2755-domain-clause-model-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "qsl-2755-imported-dimensions-admitted"
+statement = "A source package can distinguish a local unit from a model unit of the same name, type a local unit by an imported dimension, and derive a dimension from an imported base dimension."
+file = "rules/qsl-2755-imported-dimensions-admitted.fsl"
+command = "compile requests/qsl-2755-imported-dimensions-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "qsl-2755-variant-model-aliases-admitted"
+statement = "Rich model variant cases and a record value type retain package identity when the same model is selected under two aliases."
+file = "rules/qsl-2755-variant-model-aliases-admitted.fsl"
+command = "compile requests/qsl-2755-variant-model-aliases-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"

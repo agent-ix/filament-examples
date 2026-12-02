@@ -21,18 +21,18 @@ The corpus is driven by the FSL standard's declaration and model requirements, n
 - Name resolution: duplicate declarations of every kind, missing imports, forward references, alias chains and cycles, and unresolved types.
 - Declaration minimums: the smallest enumeration, record, tuple and union, and the refusal of an empty one.
 - Object declarations: identity, fields of every type kind, `extends`, populations, operations and their `modifies` frames, and the invariant, precondition and postcondition clauses that bind to them.
-- Models: source compiled against the library model, with clauses over model types, enumeration cases, model operations, reference literals, model and source types of one name, and the refusals for missing, duplicated and malformed package selections and for missing types, fields and operations. These cases exercise source-authored clauses; they do not exercise the clause text a domain package itself carries (FR-470).
+- Models: source compiled against the library model, with clauses over model types, enumeration cases, model operations, reference literals, model and source types of one name, and the refusals for missing, duplicated and malformed package selections and for missing types, fields and operations. The hand-authored model also exercises a clause carried by the domain package (FR-470).
 
-The model cases use the [library model](../library/model/library.semantic-ir.json). The model generator cannot express units, namespaces, variant types or clauses carried by a domain package (QSL-2755), so the criteria below that need them are not covered here.
+Most model cases use the [library model](../library/model/library.semantic-ir.json). The hand-authored [QSL-2755 model](model/qsl-2755.semantic-ir.json) adds a namespace-carried domain clause, imported dimensions and units, payload-bearing variants, and a record value type. The JavaScript model generator remains intentionally limited to its existing simple declarations.
 
 The source files carry requirement references. [example.toml](example.toml) lists each case and its expected exit code. [rules](rules) contains the submitted source, [requests](requests) the compile requests, and [expected](expected) the recorded outcomes.
 
 ## Not covered here
 
-- FR-470 (names in clauses a domain package carries), AC-1 to AC-10: every clause in this system is written in the source unit, so none of them tests FR-470. They wait on QSL-2755.
-- FR-154, the model intake criteria. Covered: AC-2 (a missing package and a different identity refuse as missing imports), AC-34 (no version or digest token), AC-35 (identity absent), AC-37 (one identity supplied twice). Not covered, waiting on QSL-2755 because they need hand-written or generated models the generator cannot write: AC-1, AC-3 to AC-33 (malformed nodes, identities, relationships, variants, field and parameter typing, units, constraints, dimensions, alias and clock forms), AC-36, AC-39 to AC-53 (option, rational, map, reference and value types). AC-5 and AC-47 are accounting and supplied-value criteria for areas 6 and 7; AC-38 is withdrawn.
+- FR-470 AC-1, AC-2, AC-3, AC-5, AC-6, AC-9 and AC-10 have positive domain-clause coverage in the hand-authored model. Its refusal cases (unit aliases, namespace title/membership, missing cases/types and invalid leading headers) remain covered by TC-954 rather than this corpus.
+- FR-154 model intake retains its existing AC-2, AC-34, AC-35 and AC-37 cases. The hand-authored fixture supplies positive input for FR-154-AC-11 payload variants, dimensions, units and a record value type, but the full malformed-node, relationship, identity, constraints, option, rational, map, reference, accounting and supplied-value matrices remain in the specification test cases. AC-38 is withdrawn.
 - FR-002-AC-1 (an exact import resolves a qualified type name) and FR-002-AC-5 (`foreign_reference`): they need a second package or a foreign authority; QSL-2755.
-- FR-142-AC-18 to AC-26, FR-141-AC-7 and AC-8, FR-143-AC-6 and AC-17, FR-610-AC-3 (node emission), AC-4, AC-7 and AC-9, FR-480-AC-3 to AC-5 (checked-package and wire criteria, or models with units, variants and universes): QSL-2755 or the checked-package tests. TC-187 rows U11m, U11q to U11u, U11x, U11y and U11z1 to U11z3 need imported dimensions.
+- FR-142-AC-18, AC-21 and AC-23 to AC-26 (remaining imported-unit edge and conversion vectors), plus TC-187 rows U11m, U11q to U11u, U11x, U11y and U11z1 to U11z3, remain in TC-187. FR-141-AC-7/8 and FR-143-AC-6/17 have positive model-backed corpus cases; full identity and mutation comparisons remain in TC-940, TC-942 and TC-188. FR-610 checked-package emission and wire criteria remain in their checked-package tests.
 - Accounting criteria (FR-142-AC-7, FR-143-AC-8 and AC-14): evaluator limit vectors.
 
 ## Coverage
@@ -54,11 +54,15 @@ Each line gives a requirement or acceptance criterion of the FSL specification a
 - FR-020: profile-two-aliases-of-one-definition-admitted
 - FR-044: model-range-proof-over-field
 - FR-141-AC-2: enum-declared-with-label-admitted
+- FR-141-AC-7/8: qsl-2755-variant-model-aliases-admitted (positive model variant and alias case)
 - FR-142-AC-1: unit-valid-graph-admitted
+- FR-142-AC-19/20/22: qsl-2755-imported-dimensions-admitted (imported and local unit-name disambiguation, cross-owner dimension typing/equivalence)
+- FR-142-AC-22: qsl-2755-imported-dimensions-admitted (derived dimension over imported base dimension)
 - FR-142-AC-13: unit-and-record-of-one-name-coexist, unit-duplicate-name-refused
 - FR-142-AC-15: unit-zero-scale-refused, unit-two-roots-refused, unit-cycle-of-two-refused, unit-cycle-reversed-source-order, unit-self-cycle-refused, unit-target-missing-refused, unit-target-other-dimension-refused, unit-zero-scale-on-missing-target, unit-earliest-unit-checked-first, unit-two-roots-before-self-cycle, unit-first-dimension-refused-second-not-examined
 - FR-142-AC-16: unit-derived-dimension-without-base-unit-refused, unit-derived-product-dimension-without-base-unit-refused, unit-derived-fourth-power-without-base-unit-refused, unit-dimensionless-derived-dimension-admitted, unit-derived-dimension-with-base-unit-admitted
 - FR-142-AC-17: dimension-cycle-of-two-refused, dimension-self-cycle-refused, dimension-unknown-term-refused, dimension-unknown-term-before-cycle
+- FR-143-AC-6/17: qsl-2755-variant-model-aliases-admitted (model record identity selected under two aliases)
 - FR-143-AC-9: model-record-typed-function-parameter, model-reference-of-other-type-refused
 - FR-143-AC-12: union-duplicate-member-refused
 - FR-144-AC-9: alias-of-collection-admitted
@@ -66,6 +70,8 @@ Each line gives a requirement or acceptance criterion of the FSL specification a
 - FR-146-AC-10: union-single-member-admitted
 - FR-149: model-field-wrong-type-comparison-refused
 - FR-154-AC-2: model-invariant-on-model-type-compiles
+- FR-154-AC-11: qsl-2755-variant-model-aliases-admitted (payload-bearing model variant admitted)
+- FR-470-AC-1/2/3/5/6/9/10: qsl-2755-domain-clause-model-admitted (domain invariant, operation pre/post, namespace aliases, and state-machine guard)
 - FR-154-AC-34: model-version-suffix-refused, model-digest-suffix-refused
 - FR-154-AC-35: model-identity-absent-refused
 - FR-154-AC-37: model-supplied-twice-refused
