@@ -1,0 +1,37 @@
+{
+  "category": "success",
+  "last_stage": "S2",
+  "result": {
+    "bytes": "740",
+    "kind": "parsed",
+    "path": "rules/docs-store-buffering.fsl",
+    "source": {
+      "authority": "example",
+      "identity": "grammar/docs-store-buffering"
+    },
+    "usage": [
+      {
+        "bound": "1048576",
+        "setting": "s1.input_bytes",
+        "used": "740"
+      },
+      {
+        "bound": "100000",
+        "setting": "s1.tokens",
+        "used": "289"
+      },
+      {
+        "bound": "50000",
+        "setting": "s1.nodes",
+        "used": "110"
+      },
+      {
+        "bound": "288",
+        "setting": "s1.work_units",
+        "used": "2151"
+      }
+    ]
+  },
+  "first_diagnostic": null,
+  "items": []
+}

@@ -38,6 +38,123 @@ expect_exit = 21
 expect_verdict = "unsupported: declaration-form"
 
 [[case]]
+id = "docs-fair-schedulers"
+statement = "The parser accepts a weak-fairness constraint on an every-scheduler probability claim."
+file = "rules/docs-fair-schedulers.fsl"
+command = "parse example grammar/docs-fair-schedulers rules/docs-fair-schedulers.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-discrete-delay"
+statement = "The parser accepts an exact discrete delay distribution on an operation."
+file = "rules/docs-discrete-delay.fsl"
+command = "parse example grammar/docs-discrete-delay rules/docs-discrete-delay.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-store-buffering"
+statement = "The parser accepts a two-branch store-buffering protocol under TSO."
+file = "rules/docs-store-buffering.fsl"
+command = "parse example grammar/docs-store-buffering rules/docs-store-buffering.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-refinement-history"
+statement = "The parser accepts a history field that records a concrete value before a write."
+file = "rules/docs-refinement-history.fsl"
+command = "parse example grammar/docs-refinement-history rules/docs-refinement-history.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-counted-event-window"
+statement = "The parser accepts a counted event-position window."
+file = "rules/docs-counted-event-window.fsl"
+command = "parse example grammar/docs-counted-event-window rules/docs-counted-event-window.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-counted-sample-window"
+statement = "The parser accepts a counted fixed-sample window."
+file = "rules/docs-counted-sample-window.fsl"
+command = "parse example grammar/docs-counted-sample-window rules/docs-counted-sample-window.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-timestamp-window"
+statement = "The parser accepts a duration window on a timestamped event clock."
+file = "rules/docs-timestamp-window.fsl"
+command = "parse example grammar/docs-timestamp-window rules/docs-timestamp-window.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-trace-quantile"
+statement = "The parser accepts a quantile over values in a trace window."
+file = "rules/docs-trace-quantile.fsl"
+command = "parse example grammar/docs-trace-quantile rules/docs-trace-quantile.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-temporal-requirement"
+statement = "The parser accepts a protocol that requires a temporal rule."
+file = "rules/docs-temporal-requirement.fsl"
+command = "parse example grammar/docs-temporal-requirement rules/docs-temporal-requirement.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-operation-body"
+statement = "The parser accepts a Boolean body for an operation."
+file = "rules/docs-operation-body.fsl"
+command = "parse example grammar/docs-operation-body rules/docs-operation-body.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-conformance-refinement-steps"
+statement = "The parser accepts a refinement that maps concrete protocol steps to abstract steps."
+file = "rules/docs-conformance-refinement-steps.fsl"
+command = "parse example grammar/docs-conformance-refinement-steps rules/docs-conformance-refinement-steps.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-conformance-refinement-hidden-control"
+statement = "The parser accepts a refinement that maps a concrete step to an abstract node."
+file = "rules/docs-conformance-refinement-hidden-control.fsl"
+command = "parse example grammar/docs-conformance-refinement-hidden-control rules/docs-conformance-refinement-hidden-control.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
+id = "docs-compensation-template"
+statement = "The parser accepts a compensation template with an activation trigger, retry relation and recovery predicate."
+file = "rules/docs-compensation-template.fsl"
+command = "parse example grammar/docs-compensation-template rules/docs-compensation-template.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "parses"
+
+[[case]]
 id = "synthesis-objective"
 statement = "A synthesis declaration admits an objective before satisfies."
 file = "rules/synthesis-objective.fsl"

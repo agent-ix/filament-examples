@@ -1,0 +1,5 @@
+language "ix:native" edition "1-draft";
+profile t = "filament.temporal.fixed-sample.false-extension/v1";
+temporal StopsInFourSamples using t over (r: Rover::Rover) clock "samples" on origin {
+  eventually[0,4] holds(r.stopped)
+}

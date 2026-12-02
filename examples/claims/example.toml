@@ -1741,7 +1741,7 @@ serves = "FR-520 (analyze item naming)"
 
 [[case]]
 id = "model-possible-trap-cyclic"
-statement = "No state of the dial has n above 3, so the possible claim is refuted. The dial can return to 0, so the state graph has a cycle; the four states are explored and the claim settles closed-scope with no deadline."
+statement = "The possible claim is refuted over a dial that can return to 0. Its request has no deadline, and exploration of the four states ends on its own."
 file = "rules/dial.fsl"
 command = "analyze requests/model-possible-trap-cyclic.json"
 engine = "model-checking"

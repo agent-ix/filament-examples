@@ -1,0 +1,37 @@
+{
+  "category": "success",
+  "last_stage": "S2",
+  "result": {
+    "bytes": "100",
+    "kind": "parsed",
+    "path": "rules/docs-discrete-delay.fsl",
+    "source": {
+      "authority": "example",
+      "identity": "grammar/docs-discrete-delay"
+    },
+    "usage": [
+      {
+        "bound": "1048576",
+        "setting": "s1.input_bytes",
+        "used": "100"
+      },
+      {
+        "bound": "100000",
+        "setting": "s1.tokens",
+        "used": "41"
+      },
+      {
+        "bound": "50000",
+        "setting": "s1.nodes",
+        "used": "16"
+      },
+      {
+        "bound": "288",
+        "setting": "s1.work_units",
+        "used": "490"
+      }
+    ]
+  },
+  "first_diagnostic": null,
+  "items": []
+}

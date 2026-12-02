@@ -16,7 +16,7 @@ The table lists each system with the number of cases that run today and the numb
 
 | System | Family | Running | Staged |
 | --- | --- | --- | --- |
-| [grammar](examples/grammar) | Language | 202 | 0 |
+| [grammar](examples/grammar) | Language | 215 | 0 |
 | [types-checking](examples/types-checking) | Language | 204 | 0 |
 | [operations-arithmetic](examples/operations-arithmetic) | Language | 312 | 0 |
 | [declarations-models](examples/declarations-models) | Language | 119 | 2 |

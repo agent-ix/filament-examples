@@ -1,0 +1,11 @@
+language "ix:native" edition "1-draft";
+temporal LineClosed using t over (job: Parts::Job) clock "line-clock" on origin {
+  eventually[0, 120] holds(job.part > 0)
+}
+
+protocol PartFlow using p over (job: Parts::Job) on origin {
+  role Planning on Parts::PlanningService;
+  requires temporal LineClosed;
+  run sequence Main {}
+  finish Over as (closing: Parts::ClosureView) { closing.complete };
+}

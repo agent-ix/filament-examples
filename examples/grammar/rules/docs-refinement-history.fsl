@@ -1,0 +1,7 @@
+language "ix:native" edition "1-draft";
+refinement RegisterHistory using inf abstract Spec concrete Impl {
+  population Spec::regs from Impl::regs;
+  object Spec::Register from Impl::Register { prev = self.last; value = self.value; }
+  history Impl::Register.last: Int[0, 1] = 0 { on Impl::Register::write: pre(self.value); }
+  step Impl::Register::write -> Spec::Register::write(self, x);
+}
