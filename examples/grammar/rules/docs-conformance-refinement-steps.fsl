@@ -1,0 +1,7 @@
+language "ix:native" edition "1-draft";
+refinement R using i abstract Spec concrete Impl {
+  population Spec::jobs from Impl::jobs;
+  object Spec::Job from Impl::Job { status = self.status; }
+  step Impl::MachiningStation::process -> Spec::Job::advance(self);
+  step Impl::PartFlow::Done -> stutter;
+}

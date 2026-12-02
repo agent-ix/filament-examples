@@ -1,0 +1,17 @@
+language "ix:native" edition "1-draft";
+protocol StoreBuffering using p over (m: M::Memory) on origin {
+  role left on M::Memory;
+  role right on M::Memory;
+  run parallel Both memory tso {
+    branch lhs sequence Lhs {
+      attempt WriteX by left on M::Memory::storeX contracts [StoreX] as (a: Boolean) { true };
+      fence Barrier ordering seq_cst;
+      attempt ReadY by left on M::Memory::loadY contracts [LoadY] as (b: Boolean) { true };
+    }
+    branch rhs sequence Rhs {
+      attempt WriteY by right on M::Memory::storeY contracts [StoreY] as (c: Boolean) { true };
+      attempt ReadX by right on M::Memory::loadX contracts [LoadX] as (d: Boolean) { true };
+    }
+  } join all [lhs, rhs];
+  finish Done as (e: Boolean) { e };
+}

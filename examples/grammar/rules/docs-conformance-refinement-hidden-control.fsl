@@ -1,0 +1,7 @@
+language "ix:native" edition "1-draft";
+refinement R using i abstract Spec::Twice concrete Impl {
+  population Spec::payments from Impl::payments;
+  object Spec::Payment from Impl::Payment { total = self.total; }
+  step Impl::Payment::charge -> node Spec::Twice::a1(true);
+  step Impl::Payment::refund -> stutter;
+}

@@ -1,0 +1,6 @@
+language "ix:native" edition "1-draft";
+profile inf = "filament.temporal.infinite-trace/v1";
+
+probabilistic FairlyUp using inf on Arch over (s: Arch::Service) under every scheduler fair weak Arch::Service::call on origin {
+  probability >= 0.9 [ eventually holds(s.up) ]
+}

@@ -1,0 +1,3 @@
+language "ix:native" edition "1-draft";
+
+delay Link::Message::send ~ discrete { 1 ms: 1, 2 ms: 1 };
