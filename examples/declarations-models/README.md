@@ -21,18 +21,18 @@ The corpus is driven by the FSL standard's declaration and model requirements, n
 - Name resolution: duplicate declarations of every kind, missing imports, forward references, alias chains and cycles, and unresolved types.
 - Declaration minimums: the smallest enumeration, record, tuple and union, and the refusal of an empty one.
 - Object declarations: identity, fields of every type kind, `extends`, populations, operations and their `modifies` frames, and the invariant, precondition and postcondition clauses that bind to them.
-- Models: source compiled against the library model, with clauses over model types, enumeration cases, model operations, reference literals, model and source types of one name, and the refusals for missing, duplicated and malformed package selections and for missing types, fields and operations. These cases exercise source-authored clauses; they do not exercise the clause text a domain package itself carries (FR-470).
+- Models: source compiled against the library and hand-authored models, with clauses over model types, variants and record values, imported dimensions and units, and refusals for malformed package selections and dangling model references. FR-470's domain-carried clauses are represented by an explicitly staged model case.
 
-The model cases use the [library model](../library/model/library.semantic-ir.json). The model generator cannot express units, namespaces, variant types or clauses carried by a domain package (QSL-2755), so the criteria below that need them are not covered here.
+Most model cases use the [library model](../library/model/library.semantic-ir.json). The hand-authored [QSL-2755 models](model) add imported dimensions and units, rich variant names, record values, and different root units. Separate model fixtures preserve the current FR-470 namespace/clauses and payload-bearing variant intake refusals as staged cases. The JavaScript model generator remains intentionally limited to its existing simple declarations.
 
 The source files carry requirement references. [example.toml](example.toml) lists each case and its expected exit code. [rules](rules) contains the submitted source, [requests](requests) the compile requests, and [expected](expected) the recorded outcomes.
 
 ## Not covered here
 
-- FR-470 (names in clauses a domain package carries), AC-1 to AC-10: every clause in this system is written in the source unit, so none of them tests FR-470. They wait on QSL-2755.
-- FR-154, the model intake criteria. Covered: AC-2 (a missing package and a different identity refuse as missing imports), AC-34 (no version or digest token), AC-35 (identity absent), AC-37 (one identity supplied twice). Not covered, waiting on QSL-2755 because they need hand-written or generated models the generator cannot write: AC-1, AC-3 to AC-33 (malformed nodes, identities, relationships, variants, field and parameter typing, units, constraints, dimensions, alias and clock forms), AC-36, AC-39 to AC-53 (option, rational, map, reference and value types). AC-5 and AC-47 are accounting and supplied-value criteria for areas 6 and 7; AC-38 is withdrawn.
+- FR-470 AC-1..10 use `qsl-2755-domain-clause-model-admitted` as a staged positive package: the selected model is currently refused by the Semantic IR schema because namespace constructs may not carry `members`, before FSL can bind the domain clauses. The case expects `invalid_model_binding/malformed-declaration` now and exit 0 once intake admits that model shape. TC-954 retains the specific refusal vectors.
+- FR-154 model-intake detail is asserted by the running FSpec cases mapped below. This corpus adds focused compilations/refusals for the selected forms and records unsupported namespace clauses and payload variants as staged. FR-154-AC-5 (normalization budget) and AC-47 (supplied runtime values) are accounted for by areas 6/7, and AC-38 is withdrawn. The current FR-154 has no AC-15 row; the nearby reference in AC-13 is to FR-208-AC-15.
 - FR-002-AC-1 (an exact import resolves a qualified type name) and FR-002-AC-5 (`foreign_reference`): they need a second package or a foreign authority; QSL-2755.
-- FR-142-AC-18 to AC-26, FR-141-AC-7 and AC-8, FR-143-AC-6 and AC-17, FR-610-AC-3 (node emission), AC-4, AC-7 and AC-9, FR-480-AC-3 to AC-5 (checked-package and wire criteria, or models with units, variants and universes): QSL-2755 or the checked-package tests. TC-187 rows U11m, U11q to U11u, U11x, U11y and U11z1 to U11z3 need imported dimensions.
+- The complete quantity result and charge vectors, including TC-187 rows U11m, U11q to U11u, U11x, U11y and U11z1 to U11z3, remain in TC-187. These corpus cases compile representative model-backed expressions and declarations; they do not replace those value-level vectors. FR-141-AC-7/8 and FR-143-AC-6/17 have focused model-backed cases; full identity and mutation comparisons remain in TC-940, TC-942 and TC-188. FR-610 checked-package emission and wire criteria remain in their checked-package tests.
 - Accounting criteria (FR-142-AC-7, FR-143-AC-8 and AC-14): evaluator limit vectors.
 
 ## Coverage
@@ -54,21 +54,74 @@ Each line gives a requirement or acceptance criterion of the FSL specification a
 - FR-020: profile-two-aliases-of-one-definition-admitted
 - FR-044: model-range-proof-over-field
 - FR-141-AC-2: enum-declared-with-label-admitted
+- FR-141-AC-7/8: qsl-2755-variant-model-aliases-admitted (model variant members, including non-identifier names, selected under aliases)
 - FR-142-AC-1: unit-valid-graph-admitted
+- FR-142-AC-18/19/20/22: qsl-2755-imported-dimensions-admitted (unit by imported dimension, local/imported same-name units, cross-owner composition and equivalence)
+- FR-142-AC-21: qsl-2755-dimension-distinct-refused (incompatible imported dimensions without an equivalence)
+- FR-142-AC-23/25: qsl-2755-equivalent-conversion-admitted (equivalent-unit conversion type and non-affine unary minus type)
+- FR-142-AC-24: qsl-2755-equivalence-no-root-refused (equivalence cannot refer to a missing root unit)
+- FR-142-AC-26: qsl-2755-different-root-conversion-admitted (equivalent dimensions with different package root units)
 - FR-142-AC-13: unit-and-record-of-one-name-coexist, unit-duplicate-name-refused
 - FR-142-AC-15: unit-zero-scale-refused, unit-two-roots-refused, unit-cycle-of-two-refused, unit-cycle-reversed-source-order, unit-self-cycle-refused, unit-target-missing-refused, unit-target-other-dimension-refused, unit-zero-scale-on-missing-target, unit-earliest-unit-checked-first, unit-two-roots-before-self-cycle, unit-first-dimension-refused-second-not-examined
 - FR-142-AC-16: unit-derived-dimension-without-base-unit-refused, unit-derived-product-dimension-without-base-unit-refused, unit-derived-fourth-power-without-base-unit-refused, unit-dimensionless-derived-dimension-admitted, unit-derived-dimension-with-base-unit-admitted
 - FR-142-AC-17: dimension-cycle-of-two-refused, dimension-self-cycle-refused, dimension-unknown-term-refused, dimension-unknown-term-before-cycle
+- FR-143-AC-6/17: qsl-2755-record-value-aliases-admitted (record value identity selected under two aliases and compared)
 - FR-143-AC-9: model-record-typed-function-parameter, model-reference-of-other-type-refused
 - FR-143-AC-12: union-duplicate-member-refused
 - FR-144-AC-9: alias-of-collection-admitted
 - FR-146-AC-7: function-nonrecursive-needs-no-measure, function-call-to-record-refused
 - FR-146-AC-10: union-single-member-admitted
 - FR-149: model-field-wrong-type-comparison-refused
-- FR-154-AC-2: model-invariant-on-model-type-compiles
-- FR-154-AC-34: model-version-suffix-refused, model-digest-suffix-refused
-- FR-154-AC-35: model-identity-absent-refused
-- FR-154-AC-37: model-supplied-twice-refused
+- FR-154-AC-1: TC-234 I01 (artifact extraction/lift, model root identity, declaration count, keys and origins)
+- FR-154-AC-2: TC-234 I02; model-not-supplied-refused, model-wrong-identity-refused (package-selection outcomes)
+- FR-154-AC-3: TC-234 I03; qsl-2755-dangling-model-reference-refused (dangling type reference, `missing-name`)
+- FR-154-AC-4: TC-234 I07 (version is ignored; declaration keys and effective views remain equal)
+- FR-154-AC-6: TC-234 I04 (retitle preserves keys; artifact id changes only its type/member keys)
+- FR-154-AC-7: TC-234 I08 (unknown kind/meaning refuses with node identity and origin)
+- FR-154-AC-8: TC-234 I09 (valid/invalid artifact ids and the `FR-204` distinction)
+- FR-154-AC-9: TC-280 `tc_280_the_document_carries_fr_095_identity_forms` (type, field, operation, parameter and global relationship identities)
+- FR-154-AC-10: TC-280 `relationship_document_cases` and declaration-origin cases (malformation order, end refs, duplicate ids and multiplicity)
+- FR-154-AC-11: TC-235 variant-type cases and TC-939 typed field/parameter/result cases; qsl-2755-variant-model-aliases-admitted and qsl-2755-payload-variant-staged (current payload refusal: `unknown_required_feature`)
+- FR-154-AC-12: TC-235 M30-M32 (clause, state, transition and step identity forms, wrong owners and collisions)
+- FR-154-AC-13: TC-234 I25/I27 and TC-235 M33/M34 (tuple/variant identity collision, field/operation/parameter collision suppression and distinct-owner identities)
+- FR-154-AC-14: TC-280 `parameter_name_cases` (invalid names/identity, repeated identities and suppression order)
+- FR-154-AC-16: TC-280 `tc_280_an_operation_redefines_only_through_operation_redefines`
+- FR-154-AC-17: TC-234 I11/I12 (supported native and unit references; invalid field, parameter and result references)
+- FR-154-AC-18: TC-234 I13 (admitted plain Clock field and ordered refusal checks for prohibited Clock members)
+- FR-154-AC-19: TC-234 I14 (dimension/unit identities, declaration counts, roots, targets and malformed definitions)
+- FR-154-AC-20: TC-235 M35 (field, operation and parameter identities; absent, invalid and mismatched names)
+- FR-154-AC-21: TC-234 I15 (Bytes, Duration and JsonObject fields, parameter and result native types)
+- FR-154-AC-22: TC-234 I16 (case-sensitive supported native names and malformed native references)
+- FR-154-AC-23: TC-234 I18 (Clock parameter, result, alias target and alias-typed field)
+- FR-154-AC-24: TC-234 I19 (unit references as field, parameter, result, alias, sequence item and map value)
+- FR-154-AC-25: TC-234 I20 (resolved, missing and unsupported union payloads); TC-235 M24-M29; TC-1361 CP-01..CP-08 (payload/clock interactions)
+- FR-154-AC-26: TC-234 I21 (Clock field multiplicities produce sequence, set, bag and ordered-set forms)
+- FR-154-AC-27: TC-234 I21 (Clock sequence/map item and alias forms)
+- FR-154-AC-28: TC-234 I22 (unit-bound initial values, absent optional value and operation update)
+- FR-154-AC-29: TC-234 I23 (malformed unit-bound operands, inverted bounds and alias/member behavior)
+- FR-154-AC-30: TC-234 I10 and TC-945 composed-document extraction cases
+- FR-154-AC-31: TC-234 I24 (bounded unit alias across calls, lets, assignments, collections and operators)
+- FR-154-AC-32: TC-386 FO-05 (authored field/supertype array order is retained)
+- FR-154-AC-33: TC-234 I25 (tuple positions, order, gaps, duplicates and invalid references)
+- FR-154-AC-34: model-version-suffix-refused, model-digest-suffix-refused; TC-234 I28
+- FR-154-AC-35: model-identity-absent-refused; TC-234 I29
+- FR-154-AC-36: TC-234 I30 (model-root identity; no lock, digest or version)
+- FR-154-AC-37: model-supplied-twice-refused; TC-234 I31 (duplicate supplied document and missing selection)
+- FR-154-AC-39: TC-234 I32 (option types over native, unit, record and alias targets in fields, parameters, results and collections)
+- FR-154-AC-40: TC-234 I33 option nesting, alias, Clock, namespace, presence and incompatible-reference cases
+- FR-154-AC-41: TC-234 I33 malformed inner forms, extra members and refusal ordering
+- FR-154-AC-42: TC-981 RV-01 (bounded/unbounded Rational, aliases and accepted bound encodings)
+- FR-154-AC-43: TC-981 RV-02 (individual Rational constraint, appliesTo and operand refusals)
+- FR-154-AC-44: TC-981 RV-04 (paired Rational defects report the first criterion-ordered refusal)
+- FR-154-AC-45: TC-981 RV-05 (constraints on fields, parameters, aliases and other value types)
+- FR-154-AC-46: TC-981 RV-06 (Rational unit acceptance and malformed unit/scalar refusals)
+- FR-154-AC-48: TC-234 I35 and package-map-types cases (supported map key/value types and bounded/unbounded forms)
+- FR-154-AC-49: TC-234 I36 and package-map-types cases (ineligible keys, malformed members and bound refusals)
+- FR-154-AC-50: TC-1481 NT-01..NT-04 (named map type references and refusal of rendered type text)
+- FR-154-AC-51: TC-2048 native-target value types and their type-specific refusals
+- FR-154-AC-52: TC-2054 required/optional operation parameter presence and invalid optional encodings
+- FR-154-AC-53: TC-234 I37 ClockRef reference fields, optional/collection forms and invalid clock-reference/map-key cases
+- FR-470-AC-1..10: qsl-2755-domain-clause-model-admitted (staged namespace-owned invariant, operation pre/postconditions, alias resolution, and state-machine guard; current schema refusal is recorded in the case)
 - FR-339: enum-empty-refused, tuple-empty-refused, record-empty-refused, model-clause-header-in-clause-refused, enum-single-member-admitted, record-single-field-admitted, tuple-single-component-admitted, union-single-member-admitted
 - FR-480-AC-1: model-reference-literal-unquoted-refused
 - FR-480-AC-2: model-reference-literal-types-as-reference, model-reference-literal-unknown-type-refused

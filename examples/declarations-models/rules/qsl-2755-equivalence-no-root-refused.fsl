@@ -1,0 +1,6 @@
+// FSpec FR-142-AC-24
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model R = "test/orders";
+model Z = "test/no-root";
+dimension R::Time ~ Z::Time by rational(1, 1) R::s = rational(1, 1) Z::s;

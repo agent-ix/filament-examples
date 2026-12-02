@@ -1,0 +1,8 @@
+// FSpec FR-142-AC-23, FR-142-AC-25
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model R = "test/orders";
+model F = "test/flow";
+dimension R::Time ~ F::Time by rational(1, 1) R::s = rational(1000, 1) F::ms;
+function convertToMillis using v(q: Quantity<R::s>): Quantity<F::ms> pure { convert<Quantity<F::ms>>(q) }
+function negateMillis using v(q: Quantity<F::ms>): Quantity<F::ms> pure { -q }

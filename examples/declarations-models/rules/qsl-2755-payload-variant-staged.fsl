@@ -1,0 +1,5 @@
+// FSpec FR-154-AC-11
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model M = "test/orders";
+function isCard using v(payment: M::PaymentMethod): Boolean pure { payment = M::PaymentMethod::Card("card") }

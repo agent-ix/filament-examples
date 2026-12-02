@@ -1,0 +1,26 @@
+{
+  "format": "native-compile/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "authority": "example",
+          "document": "model",
+          "file": "../model/qsl-2755-fr470-staged.semantic-ir.json",
+          "formal_revision": 1,
+          "identity": "example:declarations-models/qsl-2755-model"
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "authority": "example",
+        "document": "qsl-2755-domain-clause-model-admitted",
+        "file": "../rules/qsl-2755-domain-clause-model-admitted.fsl",
+        "formal_revision": 1,
+        "identity": "example:declarations-models/qsl-2755-domain-clause-model-admitted"
+      }
+    }
+  }
+}

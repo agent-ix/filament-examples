@@ -1,0 +1,121 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://test/clock/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "test/clock",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "test/clock",
+        "name": "variant_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "enumeration",
+        "members": {
+          "variants": "required"
+        },
+        "meaning": "filament.meaning.model.variant-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://test/clock/Mode",
+      "displayName": "Mode",
+      "kind": {
+        "module": "test/clock",
+        "name": "variant_type"
+      },
+      "roles": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/clock/spec",
+          "path": "clock/Mode.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "variants": [
+        {
+          "identity": "ix://test/clock/variant/Mode-Ready",
+          "name": "Ready",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/flow/spec",
+              "path": "flow/Mode.md",
+              "startLine": 2,
+              "startColumn": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "identity": "ix://test/clock/dimension/Time",
+      "name": "Time",
+      "base": true,
+      "terms": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/clock/spec",
+          "path": "clock/Time.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    }
+  ],
+  "units": [
+    {
+      "identity": "ix://test/clock/unit/ms",
+      "name": "ms",
+      "dimension": "ix://test/clock/dimension/Time",
+      "scale": "1",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/clock/spec",
+          "path": "clock/ms.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
+    {
+      "identity": "ix://test/clock/unit/s",
+      "name": "s",
+      "dimension": "ix://test/clock/dimension/Time",
+      "target": "ix://test/clock/unit/ms",
+      "scale": "1000",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/clock/spec",
+          "path": "clock/s.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    }
+  ]
+}

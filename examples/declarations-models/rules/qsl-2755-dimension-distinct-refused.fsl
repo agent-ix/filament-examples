@@ -1,0 +1,6 @@
+// FSpec FR-142-AC-21
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model R = "test/orders";
+model F = "test/flow";
+function addUnlikeUnits using v(left: Quantity<R::s>, right: Quantity<F::s>): Quantity<R::s> pure { left + right }

@@ -1,0 +1,7 @@
+// FSpec FR-470-AC-1, FR-470-AC-2, FR-470-AC-9
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model M = "test/orders";
+model Shop = "test/orders";
+invariant DomainClauseUsesItsNamespace using v on M::Order at current { self.status = M::OrderStatus::Draft or self.status = M::OrderStatus::Placed }
+invariant AliasSelectsSameCase using v on Shop::Order at current { self.status = Shop::OrderStatus::Draft or self.status = Shop::OrderStatus::Placed }
