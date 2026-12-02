@@ -22,11 +22,13 @@
         "over_binding": {
           "identity": "6c696e6531",
           "object_type": {
-            "original": {
-              "node": "ix://example/plant-line/Line",
-              "package": "example/plant-line"
-            },
-            "owner_effective_type": null
+            "ordinal": 0,
+            "package": "example/plant-line",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/plant-line/Line"
+            ]
           },
           "type": "reference",
           "universe": {
@@ -46,15 +48,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/plant-line/Line/openValve\",\"package\":\"example/plant-line\"}",
+              "operation": "ix://example/plant-line/Line/openValve",
               "receiver": {
                 "identity": "6c696e6531",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/plant-line/Line",
-                    "package": "example/plant-line"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/plant-line",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/plant-line/Line"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -76,15 +80,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/plant-line/Line/startPump\",\"package\":\"example/plant-line\"}",
+              "operation": "ix://example/plant-line/Line/startPump",
               "receiver": {
                 "identity": "6c696e6531",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/plant-line/Line",
-                    "package": "example/plant-line"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/plant-line",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/plant-line/Line"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -106,15 +112,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/plant-line/Line/closeValve\",\"package\":\"example/plant-line\"}",
+              "operation": "ix://example/plant-line/Line/closeValve",
               "receiver": {
                 "identity": "6c696e6531",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/plant-line/Line",
-                    "package": "example/plant-line"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/plant-line",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/plant-line/Line"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
