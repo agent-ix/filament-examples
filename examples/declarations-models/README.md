@@ -79,13 +79,13 @@ Each line gives a requirement or acceptance criterion of the FSL specification a
 - FR-154-AC-6: TC-234 I04 (retitle preserves keys; artifact id changes only its type/member keys)
 - FR-154-AC-7: TC-234 I08 (unknown kind/meaning refuses with node identity and origin)
 - FR-154-AC-8: TC-234 I09 (valid/invalid artifact ids and the `FR-204` distinction)
-- FR-154-AC-9: TC-280 identity-form case (type, field, operation, parameter and global relationship identities)
-- FR-154-AC-10: TC-280 relationship-document and origin cases (malformation order, end refs, duplicate ids and multiplicity)
+- FR-154-AC-9: TC-280 `tc_280_the_document_carries_fr_095_identity_forms` (type, field, operation, parameter and global relationship identities)
+- FR-154-AC-10: TC-280 `relationship_document_cases` and declaration-origin cases (malformation order, end refs, duplicate ids and multiplicity)
 - FR-154-AC-11: TC-235 variant-type cases and TC-939 typed field/parameter/result cases; qsl-2755-variant-model-aliases-admitted and qsl-2755-payload-variant-staged (current payload refusal: `unknown_required_feature`)
 - FR-154-AC-12: TC-235 M30-M32 (clause, state, transition and step identity forms, wrong owners and collisions)
-- FR-154-AC-13: TC-234 I27 and TC-235 M33/M34 (variant identity collision, member collision suppression and distinct-owner identities)
-- FR-154-AC-14: TC-280 parameter-name and parameter-identity cases
-- FR-154-AC-16: TC-280 operation-redefinition cases
+- FR-154-AC-13: TC-234 I25/I27 and TC-235 M33/M34 (tuple/variant identity collision, field/operation/parameter collision suppression and distinct-owner identities)
+- FR-154-AC-14: TC-280 `parameter_name_cases` (invalid names/identity, repeated identities and suppression order)
+- FR-154-AC-16: TC-280 `tc_280_an_operation_redefines_only_through_operation_redefines`
 - FR-154-AC-17: TC-234 I11/I12 (supported native and unit references; invalid field, parameter and result references)
 - FR-154-AC-18: TC-234 I13 (admitted plain Clock field and ordered refusal checks for prohibited Clock members)
 - FR-154-AC-19: TC-234 I14 (dimension/unit identities, declaration counts, roots, targets and malformed definitions)
