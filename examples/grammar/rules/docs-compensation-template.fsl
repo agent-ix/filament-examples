@@ -1,10 +1,18 @@
 language "ix:native" edition "1-draft";
-compensate FreeMachine for Main::Machined as (forward: Parts::EffectView)
-  by Machining on Parts::MachiningStation::release using t clock "line-clock" {
-  activate first (trigger: Parts::TriggerView) when { trigger.scrapped } {}
-  within [0, 60];
-  attempts 2 of Parts::AttemptView;
-  retry (older: Parts::AttemptView, newer: Parts::AttemptView) { newer.previous = older.id };
-  commit Main::Done;
-  recover (recovery: Parts::RecoveryView) { recovery.complete };
+profile p = "filament.protocol.finite-global/v1";
+profile t = "filament.temporal.timestamped-event.finite-window/v1";
+
+protocol PartFlow using p over (job: Parts::Job) on origin {
+  role Machining on Parts::MachiningStation;
+  compensate FreeMachine for Main::Machined as (forward: Parts::EffectView)
+    by Machining on Parts::MachiningStation::release using t clock "line-clock" {
+    activate first (trigger: Parts::TriggerView) when { trigger.scrapped } {}
+    within [0, 60];
+    attempts 2 of Parts::AttemptView;
+    retry (older: Parts::AttemptView, newer: Parts::AttemptView) { newer.previous = older.id };
+    commit Main::Done;
+    recover (recovery: Parts::RecoveryView) { recovery.complete };
+  }
+  run sequence Main {}
+  finish Over as (closing: Parts::ClosureView) { closing.complete };
 }
