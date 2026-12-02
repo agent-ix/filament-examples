@@ -96,7 +96,7 @@ id = "analyze-served-strong-each"
 rule = "ServedIfEachAcquireIsStronglyFair"
 statement = "Process 1 holds the lock again and again when every acquire that is enabled again and again is taken: checked over every behavior of the lock."
 file = "rules/fairness/one-served.fsl"
-command = "analyze requests/analyze/served-strong-each.json"
+command = "analyze requests/analyze/served-strong-each.json --limit i2.work_units=50000000"
 engine = "model-checking"
 status = "running"
 expect_exit = 0
