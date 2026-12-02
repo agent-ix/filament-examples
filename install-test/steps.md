@@ -89,7 +89,7 @@ The five Cargo overrides turn off link-time optimization, use 16 code-generation
 `FSL_REVISION` is the driver release revision. At release time it must be the frozen release-candidate commit: the full 40-character SHA that the driver `RELEASE.md` calls `DRIVER_SHA`, never a branch name.
 
 ```bash step=driver-source
-FSL_REVISION=158bc4735167e75347afbfa883e03c1013d45f2d
+FSL_REVISION=50f2e724990177d32095b6c61222756a725eb0f9
 CARGO_INCREMENTAL=0 CARGO_PROFILE_RELEASE_DEBUG=0 CARGO_PROFILE_RELEASE_INCREMENTAL=false \
   CARGO_PROFILE_RELEASE_LTO=off CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 \
   cargo install --git https://github.com/agent-ix/filament-driver --rev "$FSL_REVISION" --locked fsl-cli

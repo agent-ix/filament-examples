@@ -324,7 +324,7 @@ serves = "Probability reference (claims)"
 [[case]]
 id = "claims-every-scheduler-without-random"
 rule = ""
-statement = "The model declares no random choice, so the scheduler picks each call argument: a service that is up stays up through 10 steps with probability 0 under the scheduler that always passes false, and the claim of 0.99 is refuted with a replayed counterexample."
+statement = "The model declares no random choice, so the scheduler picks each call argument: a service that is up fails to stay up for one step under the scheduler that passes false, refuting the 0.99 claim with a replayed counterexample."
 file = "rules/probability/claims/claims-every-scheduler-without-random.fsl"
 command = "analyze requests/probability/claims/claims-every-scheduler-without-random.json --limit accounting.work_units=2000000"
 engine = "probability"

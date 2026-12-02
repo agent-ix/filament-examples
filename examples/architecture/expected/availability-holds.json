@@ -747,13 +747,15 @@
           "entries": [
             {
               "binding": {
-                "identity": "checkout",
+                "identity": "636865636b6f7574",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/architecture/Service",
-                    "package": "example/architecture"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/architecture",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/architecture/Service"
+                  ]
                 },
                 "type": "reference",
                 "universe": {

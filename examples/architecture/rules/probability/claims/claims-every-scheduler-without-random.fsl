@@ -7,8 +7,8 @@ model Arch = "example/architecture";
 // A service is up after a call exactly when the call succeeded.
 post UpFollowsCall using v on Arch::Service::call { self.up = ok }
 
-// No random line: every call argument belongs to the scheduler. The scheduler that always passes
-// false makes the service fail at once, so the probability under every scheduler is 0.
+// No random line: every call argument belongs to the scheduler. The all-false scheduler makes the
+// service fail on the next call, refuting the 0.99 claim that holds under every scheduler.
 probabilistic NoRandomUp using ev on Arch over (s: Arch::Service) under every scheduler on origin {
-  probability >= 0.99 [ always[0,10] holds(s.up) ]
+  probability >= 0.99 [ always[0,1] holds(s.up) ]
 }
