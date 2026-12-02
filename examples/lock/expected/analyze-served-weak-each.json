@@ -45,15 +45,17 @@
                   "value": "2"
                 }
               ],
-              "operation": "{\"node\":\"ix://example/lock/Lock/acquire\",\"package\":\"example/lock\"}",
+              "operation": "ix://example/lock/Lock/acquire",
               "receiver": {
                 "identity": "6d",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/lock/Lock",
-                    "package": "example/lock"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/lock",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/lock/Lock"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -75,15 +77,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/lock/Lock/release\",\"package\":\"example/lock\"}",
+              "operation": "ix://example/lock/Lock/release",
               "receiver": {
                 "identity": "6d",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/lock/Lock",
-                    "package": "example/lock"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/lock",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/lock/Lock"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -103,11 +107,13 @@
         "over_binding": {
           "identity": "6d",
           "object_type": {
-            "original": {
-              "node": "ix://example/lock/Lock",
-              "package": "example/lock"
-            },
-            "owner_effective_type": null
+            "ordinal": 0,
+            "package": "example/lock",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/lock/Lock"
+            ]
           },
           "type": "reference",
           "universe": {
