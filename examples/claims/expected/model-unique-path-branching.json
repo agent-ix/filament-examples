@@ -22,15 +22,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/dial/Dial/skip\",\"package\":\"example/dial\"}",
+              "operation": "ix://example/dial/Dial/skip",
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/dial/Dial",
-                    "package": "example/dial"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -53,15 +55,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/dial/Dial/up\",\"package\":\"example/dial\"}",
+              "operation": "ix://example/dial/Dial/up",
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/dial/Dial",
-                    "package": "example/dial"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -83,11 +87,13 @@
           "key": {
             "identity": "64",
             "object_type": {
-              "original": {
-                "node": "ix://example/dial/Dial",
-                "package": "example/dial"
-              },
-              "owner_effective_type": null
+              "ordinal": 0,
+              "package": "example/dial",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/dial/Dial"
+              ]
             },
             "type": "reference",
             "universe": {
@@ -110,15 +116,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/dial/Dial/up\",\"package\":\"example/dial\"}",
+              "operation": "ix://example/dial/Dial/up",
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/dial/Dial",
-                    "package": "example/dial"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -141,15 +149,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/dial/Dial/skip\",\"package\":\"example/dial\"}",
+              "operation": "ix://example/dial/Dial/skip",
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/dial/Dial",
-                    "package": "example/dial"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -183,11 +193,13 @@
         "key": {
           "identity": "64",
           "object_type": {
-            "original": {
-              "node": "ix://example/dial/Dial",
-              "package": "example/dial"
-            },
-            "owner_effective_type": null
+            "ordinal": 0,
+            "package": "example/dial",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/dial/Dial"
+            ]
           },
           "type": "reference",
           "universe": {
@@ -210,11 +222,13 @@
           "key": {
             "identity": "64",
             "object_type": {
-              "original": {
-                "node": "ix://example/dial/Dial",
-                "package": "example/dial"
-              },
-              "owner_effective_type": null
+              "ordinal": 0,
+              "package": "example/dial",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/dial/Dial"
+              ]
             },
             "type": "reference",
             "universe": {

@@ -19,11 +19,13 @@
           "self": {
             "identity": "74",
             "object_type": {
-              "original": {
-                "node": "ix://example/tank/Tank",
-                "package": "example/tank"
-              },
-              "owner_effective_type": null
+              "ordinal": 0,
+              "package": "example/tank",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/tank/Tank"
+              ]
             },
             "type": "reference",
             "universe": {
@@ -368,15 +370,17 @@
             {
               "transition": {
                 "arguments": [],
-                "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
+                "operation": "ix://example/tank/Tank/fill",
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/tank/Tank",
-                      "package": "example/tank"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/tank",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/tank/Tank"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
@@ -395,15 +399,17 @@
             {
               "transition": {
                 "arguments": [],
-                "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
+                "operation": "ix://example/tank/Tank/fill",
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/tank/Tank",
-                      "package": "example/tank"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/tank",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/tank/Tank"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
@@ -422,15 +428,17 @@
             {
               "transition": {
                 "arguments": [],
-                "operation": "{\"node\":\"ix://example/tank/Tank/fill\",\"package\":\"example/tank\"}",
+                "operation": "ix://example/tank/Tank/fill",
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/tank/Tank",
-                      "package": "example/tank"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/tank",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/tank/Tank"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
