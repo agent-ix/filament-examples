@@ -1,0 +1,37 @@
+{
+  "category": "success",
+  "last_stage": "S2",
+  "result": {
+    "bytes": "270",
+    "kind": "parsed",
+    "path": "rules/docs-trace-quantile.fsl",
+    "source": {
+      "authority": "example",
+      "identity": "grammar/docs-trace-quantile"
+    },
+    "usage": [
+      {
+        "bound": "1048576",
+        "setting": "s1.input_bytes",
+        "used": "270"
+      },
+      {
+        "bound": "100000",
+        "setting": "s1.tokens",
+        "used": "86"
+      },
+      {
+        "bound": "50000",
+        "setting": "s1.nodes",
+        "used": "57"
+      },
+      {
+        "bound": "288",
+        "setting": "s1.work_units",
+        "used": "1188"
+      }
+    ]
+  },
+  "first_diagnostic": null,
+  "items": []
+}
