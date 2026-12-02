@@ -108,7 +108,7 @@ id = "analyze-served-weak-each"
 rule = "ServedIfEachAcquireIsWeaklyFair"
 statement = "Weak fairness on each acquire is not enough: process 2 can take every turn, and the counterexample shows how."
 file = "rules/fairness/one-served.fsl"
-command = "analyze requests/analyze/served-weak-each.json"
+command = "analyze requests/analyze/served-weak-each.json --limit i2.work_units=50000000"
 engine = "model-checking"
 status = "running"
 expect_exit = 10
