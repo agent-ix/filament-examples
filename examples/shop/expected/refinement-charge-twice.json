@@ -27,15 +27,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/payment-client/Payment/apply\",\"package\":\"example/payment-client\"}",
+              "operation": "ix://example/payment-client/Payment/apply",
               "receiver": {
                 "identity": "7031",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/payment-client/Payment",
-                    "package": "example/payment-client"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/payment-client",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/payment-client/Payment"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -57,15 +59,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/payment-client/Payment/dropDuplicate\",\"package\":\"example/payment-client\"}",
+              "operation": "ix://example/payment-client/Payment/dropDuplicate",
               "receiver": {
                 "identity": "7031",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/payment-client/Payment",
-                    "package": "example/payment-client"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/payment-client",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/payment-client/Payment"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -91,15 +95,17 @@
           "position": "2",
           "transition": {
             "arguments": [],
-            "operation": "{\"node\":\"ix://example/payment-spec/Payment/charge\",\"package\":\"example/payment-spec\"}",
+            "operation": "ix://example/payment-spec/Payment/charge",
             "receiver": {
               "identity": "7031",
               "object_type": {
-                "original": {
-                  "node": "ix://example/payment-spec/Payment",
-                  "package": "example/payment-spec"
-                },
-                "owner_effective_type": null
+                "ordinal": 0,
+                "package": "example/payment-spec",
+                "path": [
+                  "model",
+                  "object_type",
+                  "ix://example/payment-spec/Payment"
+                ]
               },
               "type": "reference",
               "universe": {
@@ -409,6 +415,8 @@
             "ordinal": 0,
             "package": "example:shop/client-charges-twice",
             "path": [
+              "relation",
+              "refinement",
               "DuplicateChargesAgain"
             ]
           },

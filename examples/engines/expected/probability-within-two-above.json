@@ -9,13 +9,15 @@
       "claim_name": "HeadsWithinTwoAbove",
       "counterexample": {
         "binding": {
-          "identity": "c",
+          "identity": "63",
           "object_type": {
-            "original": {
-              "node": "ix://example/coin/Coin",
-              "package": "example/coin"
-            },
-            "owner_effective_type": null
+            "ordinal": 0,
+            "package": "example/coin",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/coin/Coin"
+            ]
           },
           "type": "reference",
           "universe": {
@@ -56,15 +58,17 @@
                       "value": false
                     }
                   ],
-                  "operation": "{\"node\":\"ix://example/coin/Coin/flip\",\"package\":\"example/coin\"}",
+                  "operation": "ix://example/coin/Coin/flip",
                   "receiver": {
                     "identity": "63",
                     "object_type": {
-                      "original": {
-                        "node": "ix://example/coin/Coin",
-                        "package": "example/coin"
-                      },
-                      "owner_effective_type": null
+                      "ordinal": 0,
+                      "package": "example/coin",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/coin/Coin"
+                      ]
                     },
                     "type": "reference",
                     "universe": {
@@ -97,15 +101,17 @@
                       "value": false
                     }
                   ],
-                  "operation": "{\"node\":\"ix://example/coin/Coin/flip\",\"package\":\"example/coin\"}",
+                  "operation": "ix://example/coin/Coin/flip",
                   "receiver": {
                     "identity": "63",
                     "object_type": {
-                      "original": {
-                        "node": "ix://example/coin/Coin",
-                        "package": "example/coin"
-                      },
-                      "owner_effective_type": null
+                      "ordinal": 0,
+                      "package": "example/coin",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/coin/Coin"
+                      ]
                     },
                     "type": "reference",
                     "universe": {
@@ -126,20 +132,23 @@
           "type": "path-set"
         },
         "initial_state": 0,
+        "instance": null,
         "scheduler": {
           "entries": [
             {
               "choice": {
                 "arguments": [],
-                "operation": "{\"node\":\"ix://example/coin/Coin/flip\",\"package\":\"example/coin\"}",
+                "operation": "ix://example/coin/Coin/flip",
                 "receiver": {
                   "identity": "63",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/coin/Coin",
-                      "package": "example/coin"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/coin",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/coin/Coin"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
@@ -161,15 +170,17 @@
             {
               "choice": {
                 "arguments": [],
-                "operation": "{\"node\":\"ix://example/coin/Coin/flip\",\"package\":\"example/coin\"}",
+                "operation": "ix://example/coin/Coin/flip",
                 "receiver": {
                   "identity": "63",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/coin/Coin",
-                      "package": "example/coin"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/coin",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/coin/Coin"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
@@ -189,8 +200,7 @@
               }
             }
           ]
-        },
-        "type": "probabilistic"
+        }
       },
       "record": {
         "backend": "en-5",

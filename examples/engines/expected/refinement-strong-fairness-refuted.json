@@ -27,15 +27,17 @@
             },
             "transition": {
               "arguments": [],
-              "operation": "{\"node\":\"ix://example/tank/Tank/drain\",\"package\":\"example/tank\"}",
+              "operation": "ix://example/tank/Tank/drain",
               "receiver": {
                 "identity": "74",
                 "object_type": {
-                  "original": {
-                    "node": "ix://example/tank/Tank",
-                    "package": "example/tank"
-                  },
-                  "owner_effective_type": null
+                  "ordinal": 0,
+                  "package": "example/tank",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/tank/Tank"
+                  ]
                 },
                 "type": "reference",
                 "universe": {
@@ -61,15 +63,17 @@
           "position": "1",
           "transition": {
             "arguments": [],
-            "operation": "{\"node\":\"ix://example/tank-spec/Tank/drain\",\"package\":\"example/tank-spec\"}",
+            "operation": "ix://example/tank-spec/Tank/drain",
             "receiver": {
               "identity": "74",
               "object_type": {
-                "original": {
-                  "node": "ix://example/tank-spec/Tank",
-                  "package": "example/tank-spec"
-                },
-                "owner_effective_type": null
+                "ordinal": 0,
+                "package": "example/tank-spec",
+                "path": [
+                  "model",
+                  "object_type",
+                  "ix://example/tank-spec/Tank"
+                ]
               },
               "type": "reference",
               "universe": {
@@ -290,6 +294,8 @@
             "ordinal": 0,
             "package": "example:engines/refine-strong",
             "path": [
+              "relation",
+              "refinement",
               "TankRefinesSpec"
             ]
           },

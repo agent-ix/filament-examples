@@ -9,13 +9,15 @@
       "claim_name": "NoRandomUp",
       "counterexample": {
         "binding": {
-          "identity": "checkout",
+          "identity": "636865636b6f7574",
           "object_type": {
-            "original": {
-              "node": "ix://example/architecture/Service",
-              "package": "example/architecture"
-            },
-            "owner_effective_type": null
+            "ordinal": 0,
+            "package": "example/architecture",
+            "path": [
+              "model",
+              "object_type",
+              "ix://example/architecture/Service"
+            ]
           },
           "type": "reference",
           "universe": {
@@ -51,15 +53,17 @@
                       "value": false
                     }
                   ],
-                  "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
+                  "operation": "ix://example/architecture/Service/call",
                   "receiver": {
                     "identity": "636865636b6f7574",
                     "object_type": {
-                      "original": {
-                        "node": "ix://example/architecture/Service",
-                        "package": "example/architecture"
-                      },
-                      "owner_effective_type": null
+                      "ordinal": 0,
+                      "package": "example/architecture",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/architecture/Service"
+                      ]
                     },
                     "type": "reference",
                     "universe": {
@@ -80,6 +84,7 @@
           "type": "path-set"
         },
         "initial_state": 0,
+        "instance": null,
         "scheduler": {
           "entries": [
             {
@@ -90,15 +95,17 @@
                     "value": false
                   }
                 ],
-                "operation": "{\"node\":\"ix://example/architecture/Service/call\",\"package\":\"example/architecture\"}",
+                "operation": "ix://example/architecture/Service/call",
                 "receiver": {
                   "identity": "636865636b6f7574",
                   "object_type": {
-                    "original": {
-                      "node": "ix://example/architecture/Service",
-                      "package": "example/architecture"
-                    },
-                    "owner_effective_type": null
+                    "ordinal": 0,
+                    "package": "example/architecture",
+                    "path": [
+                      "model",
+                      "object_type",
+                      "ix://example/architecture/Service"
+                    ]
                   },
                   "type": "reference",
                   "universe": {
@@ -118,8 +125,7 @@
               }
             }
           ]
-        },
-        "type": "probabilistic"
+        }
       },
       "record": {
         "backend": "en-5",
