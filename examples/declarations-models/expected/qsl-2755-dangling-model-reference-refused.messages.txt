@@ -1,0 +1,1 @@
+domain package intake refused `model M`: missing_declaration (missing-name): TypeDefinition.fields[0].typeRef (/types/1/fields/0/typeRef) on ix://test/orders/Order/status: "ix://test/orders/Absent" names no declaration of this domain package

@@ -1002,16 +1002,20 @@ expect_verdict = "refused: invalid_package conflicting-definition"
 
 [[case]]
 id = "qsl-2755-domain-clause-model-admitted"
-statement = "A hand-authored domain package carries an invariant that resolves its namespace-qualified variant cases when selected into a compiling unit."
+statement = "A hand-authored package carries namespace, invariant, operation pre/postcondition, and state-machine guard clauses; current intake refuses this model shape before binding the clauses, so the expected ready result is a checked package."
 file = "rules/qsl-2755-domain-clause-model-admitted.fsl"
 command = "compile requests/qsl-2755-domain-clause-model-admitted.json"
-status = "running"
-expect_exit = 0
-expect_verdict = "holds"
+status = "staged"
+expect_exit = 20
+expect_verdict = "refused: invalid_model_binding malformed-declaration"
+ready_exit = 0
+waits_on = "QSL-2755"
+why = "The current semantic-ir schema rejects members on a namespace construct before FSL can bind the domain-carried clauses."
+needs = "The model intake path must admit namespace-owned members and their clauses so FR-470 AC-1..10 can reach clause binding."
 
 [[case]]
 id = "qsl-2755-imported-dimensions-admitted"
-statement = "A source package can distinguish a local unit from a model unit of the same name, type a local unit by an imported dimension, and derive a dimension from an imported base dimension."
+statement = "A source package distinguishes local and imported units with the same name, types units by imported dimensions, composes dimensions from different owners, and admits a positive cross-owner dimension equivalence."
 file = "rules/qsl-2755-imported-dimensions-admitted.fsl"
 command = "compile requests/qsl-2755-imported-dimensions-admitted.json"
 status = "running"
@@ -1020,9 +1024,76 @@ expect_verdict = "holds"
 
 [[case]]
 id = "qsl-2755-variant-model-aliases-admitted"
-statement = "Rich model variant cases and a record value type retain package identity when the same model is selected under two aliases."
+statement = "Rich model variant cases retain package identity when the same model is selected under two aliases, including variant names that are not identifiers."
 file = "rules/qsl-2755-variant-model-aliases-admitted.fsl"
 command = "compile requests/qsl-2755-variant-model-aliases-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "qsl-2755-record-value-aliases-admitted"
+statement = "A record value type supplied by a hand-authored model has the same identity when selected under two aliases, and a source equality over both names compiles."
+file = "rules/qsl-2755-record-value-aliases-admitted.fsl"
+command = "compile requests/qsl-2755-record-value-aliases-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "qsl-2755-dangling-model-reference-refused"
+statement = "A hand-authored model field whose typeRef names no declaration is refused during intake as a missing declaration."
+file = "rules/qsl-2755-dangling-reference-refused.fsl"
+command = "compile requests/qsl-2755-dangling-reference-refused.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: missing_declaration missing-name"
+
+[[case]]
+id = "qsl-2755-payload-variant-staged"
+statement = "A hand-authored payload-bearing variant reaches model intake; the current checker lacks a type-environment entry for its payload case, and the ready result is a checked package."
+file = "rules/qsl-2755-payload-variant-staged.fsl"
+command = "compile requests/qsl-2755-payload-variant-staged.json"
+status = "staged"
+expect_exit = 21
+expect_verdict = "unsupported: unknown_required_feature"
+ready_exit = 0
+waits_on = "QSL-2755"
+why = "The current model checker reports unknown_required_feature for the payload-bearing model variant."
+needs = "Model intake and the type environment must carry payload-bearing variant cases through checking."
+
+[[case]]
+id = "qsl-2755-dimension-distinct-refused"
+statement = "Without an equivalence, quantities using roots from two imported owners are not interchangeable."
+file = "rules/qsl-2755-dimension-distinct-refused.fsl"
+command = "compile requests/qsl-2755-dimension-distinct-refused.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: ill_typed type-mismatch"
+
+[[case]]
+id = "qsl-2755-equivalent-conversion-admitted"
+statement = "A cross-owner dimension equivalence admits a quantity conversion, and unary minus preserves a non-affine quantity's unit type."
+file = "rules/qsl-2755-equivalent-conversion-admitted.fsl"
+command = "compile requests/qsl-2755-equivalent-conversion-admitted.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "qsl-2755-equivalence-no-root-refused"
+statement = "A dimension equivalence cannot anchor an imported base dimension whose package has no root unit."
+file = "rules/qsl-2755-equivalence-no-root-refused.fsl"
+command = "compile requests/qsl-2755-equivalence-no-root-refused.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: missing_declaration missing-name"
+
+[[case]]
+id = "qsl-2755-different-root-conversion-admitted"
+statement = "A cross-owner equivalence retains the ratio between differently chosen root units and admits conversion to the imported millisecond unit."
+file = "rules/qsl-2755-different-root-conversion-admitted.fsl"
+command = "compile requests/qsl-2755-different-root-conversion-admitted.json"
 status = "running"
 expect_exit = 0
 expect_verdict = "holds"

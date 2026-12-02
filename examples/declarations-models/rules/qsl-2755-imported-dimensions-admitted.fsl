@@ -1,11 +1,13 @@
-// FSpec FR-142-AC-19, FR-142-AC-20, FR-142-AC-22
+// FSpec FR-142-AC-18 to FR-142-AC-22
 language "ix:native" edition "1-draft";
 profile v = "filament.model.complete/v1";
 model R = "test/orders";
 model F = "test/flow";
 dimension Time;
-unit s : Time = 1;
-unit ms : Time = 1/1000 * s;
-unit tick : R::Rate = 1/2 * R::us;
+unit s : Time = rational(1, 1);
+unit ms : Time = rational(1, 1000) * s;
+dimension R::Time ~ F::Time by rational(1, 1) R::s = rational(1, 1) F::s;
+unit tick : R::Rate = rational(1, 2) * R::us;
 dimension Speed = R::Time ^ -1 * F::Time;
-dimension R::Time ~ F::Time by 1 R::s = 1 F::s;
+function localUnit using v(d: Quantity<ms>): Boolean pure { true }
+function importedUnit using v(d: Quantity<R::ms>): Boolean pure { true }

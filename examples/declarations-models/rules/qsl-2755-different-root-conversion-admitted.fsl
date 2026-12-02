@@ -1,0 +1,7 @@
+// FSpec FR-142-AC-26
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model R = "test/orders";
+model G = "test/clock";
+dimension R::Time ~ G::Time by rational(1, 1) R::s = rational(1, 1) G::s;
+function convertToClockMillis using v(q: Quantity<R::s>): Quantity<G::ms> pure { convert<Quantity<G::ms>>(q) }

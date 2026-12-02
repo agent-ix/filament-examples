@@ -19,7 +19,7 @@ The table lists each system with the number of cases that run today and the numb
 | [grammar](examples/grammar) | Language | 202 | 0 |
 | [types-checking](examples/types-checking) | Language | 204 | 0 |
 | [operations-arithmetic](examples/operations-arithmetic) | Language | 312 | 0 |
-| [declarations-models](examples/declarations-models) | Language | 111 | 0 |
+| [declarations-models](examples/declarations-models) | Language | 119 | 2 |
 | [claims](examples/claims) | Language | 157 | 2 |
 | [docs-captures](examples/docs-captures) | Language | 7 | 0 |
 | [docs-values](examples/docs-values) | Language | 15 | 0 |

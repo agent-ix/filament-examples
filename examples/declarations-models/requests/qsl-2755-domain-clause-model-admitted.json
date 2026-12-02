@@ -7,7 +7,7 @@
         "source": {
           "authority": "example",
           "document": "model",
-          "file": "../model/qsl-2755.semantic-ir.json",
+          "file": "../model/qsl-2755-fr470-staged.semantic-ir.json",
           "formal_revision": 1,
           "identity": "example:declarations-models/qsl-2755-model"
         }

@@ -1,7 +1,7 @@
-// FSpec FR-141-AC-7, FR-141-AC-8, FR-143-AC-6, FR-143-AC-17
+// FSpec FR-141-AC-7, FR-141-AC-8
 language "ix:native" edition "1-draft";
 profile v = "filament.model.complete/v1";
 model M = "test/orders";
 model N = "test/orders";
-function same using v(left: M::Money, right: N::Money): Boolean pure { left = right }
+function same using v(left: M::OrderStatus, right: N::OrderStatus): Boolean pure { left = right }
 invariant AliasIndependentVariant using v on M::Order at current { self.status = N::OrderStatus::Draft }

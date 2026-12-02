@@ -1,0 +1,329 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://test/orders/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "test/orders",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "test/orders",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "test/orders",
+        "name": "variant_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "enumeration",
+        "members": {
+          "variants": "required"
+        },
+        "meaning": "filament.meaning.model.variant-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "test/orders",
+        "name": "record_value_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {
+          "fields": "optional"
+        },
+        "meaning": "filament.meaning.model.record-value-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://test/orders/OrderStatus",
+      "displayName": "OrderStatus",
+      "kind": {
+        "module": "test/orders",
+        "name": "variant_type"
+      },
+      "roles": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/OrderStatus.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "variants": [
+        {
+          "identity": "ix://test/orders/variant/OrderStatus-Draft",
+          "name": "Draft",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/OrderStatus.md",
+              "startLine": 2,
+              "startColumn": 1
+            }
+          }
+        },
+        {
+          "identity": "ix://test/orders/variant/OrderStatus-Placed",
+          "name": "Placed",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/OrderStatus.md",
+              "startLine": 3,
+              "startColumn": 1
+            }
+          }
+        },
+        {
+          "identity": "ix://test/orders/variant/OrderStatus-Gold-Plus",
+          "name": "Gold Plus",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/OrderStatus.md",
+              "startLine": 4,
+              "startColumn": 1
+            }
+          }
+        },
+        {
+          "identity": "ix://test/orders/variant/OrderStatus-2x",
+          "name": "2x",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/OrderStatus.md",
+              "startLine": 5,
+              "startColumn": 1
+            }
+          }
+        },
+        {
+          "identity": "ix://test/orders/variant/OrderStatus-Caf",
+          "name": "Café",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/OrderStatus.md",
+              "startLine": 6,
+              "startColumn": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://test/orders/Order",
+      "displayName": "Order",
+      "kind": {
+        "module": "test/orders",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/Order.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://test/orders/Order/status",
+          "name": "status",
+          "typeRef": "ix://test/orders/OrderStatus",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/Order.md",
+              "startLine": 2,
+              "startColumn": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://test/orders/Money",
+      "displayName": "Money",
+      "kind": {
+        "module": "test/orders",
+        "name": "record_value_type"
+      },
+      "roles": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/Money.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "fields": [
+        {
+          "identity": "ix://test/orders/Money/amount",
+          "name": "amount",
+          "typeRef": "ix://filament/native/Integer",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": false
+          },
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/orders/spec",
+              "path": "orders/Money.md",
+              "startLine": 2,
+              "startColumn": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "identity": "ix://test/orders/dimension/Rate",
+      "name": "Rate",
+      "base": true,
+      "terms": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/Rate.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
+    {
+      "identity": "ix://test/orders/dimension/Length",
+      "name": "Length",
+      "base": true,
+      "terms": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/Length.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
+    {
+      "identity": "ix://test/orders/dimension/Time",
+      "name": "Time",
+      "base": true,
+      "terms": [],
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/Time.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    }
+  ],
+  "units": [
+    {
+      "identity": "ix://test/orders/unit/us",
+      "name": "us",
+      "dimension": "ix://test/orders/dimension/Rate",
+      "scale": "1",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/us.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
+    {
+      "identity": "ix://test/orders/unit/ms",
+      "name": "ms",
+      "dimension": "ix://test/orders/dimension/Rate",
+      "target": "ix://test/orders/unit/us",
+      "scale": "1/1000",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/ms.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
+    {
+      "identity": "ix://test/orders/unit/s",
+      "name": "s",
+      "dimension": "ix://test/orders/dimension/Time",
+      "scale": "1",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/orders/spec",
+          "path": "orders/s.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    }
+  ]
+}

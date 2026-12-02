@@ -1,0 +1,36 @@
+{
+  "format": "native-compile/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "authority": "example",
+          "document": "model",
+          "file": "../model/qsl-2755.semantic-ir.json",
+          "formal_revision": 1,
+          "identity": "example:declarations-models/qsl-2755"
+        }
+      },
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "authority": "example",
+          "document": "model",
+          "file": "../model/qsl-2755-no-root.semantic-ir.json",
+          "formal_revision": 1,
+          "identity": "example:declarations-models/no-root"
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "authority": "example",
+        "document": "qsl-2755-equivalence-no-root-refused",
+        "file": "../rules/qsl-2755-equivalence-no-root-refused.fsl",
+        "formal_revision": 1,
+        "identity": "example:declarations-models/qsl-2755-equivalence-no-root-refused"
+      }
+    }
+  }
+}

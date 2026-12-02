@@ -1,22 +1,72 @@
 {
   "contractVersion": "2.0.0",
-  "canonicalization": { "algorithm": "rfc8785-v1" },
-  "source": { "identity": "ix://test/flow/spec", "version": "1.0.0", "dialect": "spec-bundle" },
-  "package": { "identity": "test/flow", "version": "1.0.0", "mappingVersions": [], "profileVersions": [] },
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://test/flow/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "test/flow",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
   "occurrences": [],
   "extensions": [],
-  "constructs": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "test/flow",
+        "name": "variant_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "enumeration",
+        "members": {
+          "variants": "required"
+        },
+        "meaning": "filament.meaning.model.variant-type/v1"
+      }
+    }
+  ],
   "types": [
     {
-      "identity": "ix://test/flow/Integer",
-      "displayName": "Integer",
-      "kind": "scalar",
-      "scalar": "integer",
+      "identity": "ix://test/flow/Mode",
+      "displayName": "Mode",
+      "kind": {
+        "module": "test/flow",
+        "name": "variant_type"
+      },
       "roles": [],
-      "origin": { "source": { "sourceIdentity": "ix://test/flow/spec", "path": "flow/Integer.md", "startLine": 1, "startColumn": 1 } },
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/flow/spec",
+          "path": "flow/Mode.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      },
       "constraints": [],
       "extensions": [],
-      "unknownPolicy": "reject"
+      "unknownPolicy": "reject",
+      "variants": [
+        {
+          "identity": "ix://test/flow/variant/Mode-Ready",
+          "name": "Ready",
+          "origin": {
+            "source": {
+              "sourceIdentity": "ix://test/flow/spec",
+              "path": "flow/Mode.md",
+              "startLine": 2,
+              "startColumn": 1
+            }
+          }
+        }
+      ]
     }
   ],
   "dimensions": [
@@ -25,17 +75,47 @@
       "name": "Time",
       "base": true,
       "terms": [],
-      "origin": { "source": { "sourceIdentity": "ix://test/flow/spec", "path": "flow/Time.md", "startLine": 1, "startColumn": 1 } }
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/flow/spec",
+          "path": "flow/Time.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
     }
   ],
   "units": [
+    {
+      "identity": "ix://test/flow/unit/ms",
+      "name": "ms",
+      "dimension": "ix://test/flow/dimension/Time",
+      "target": "ix://test/flow/unit/s",
+      "scale": "1/1000",
+      "offset": "0",
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/flow/spec",
+          "path": "flow/ms.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
+    },
     {
       "identity": "ix://test/flow/unit/s",
       "name": "s",
       "dimension": "ix://test/flow/dimension/Time",
       "scale": "1",
       "offset": "0",
-      "origin": { "source": { "sourceIdentity": "ix://test/flow/spec", "path": "flow/s.md", "startLine": 1, "startColumn": 1 } }
+      "origin": {
+        "source": {
+          "sourceIdentity": "ix://test/flow/spec",
+          "path": "flow/s.md",
+          "startLine": 1,
+          "startColumn": 1
+        }
+      }
     }
   ]
 }

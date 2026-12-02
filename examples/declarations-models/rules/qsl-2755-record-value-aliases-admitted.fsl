@@ -1,0 +1,6 @@
+// FSpec FR-143-AC-6, FR-143-AC-17
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model M = "test/orders";
+model N = "test/orders";
+function sameMoney using v(left: M::Money, right: N::Money): Boolean pure { left = right }

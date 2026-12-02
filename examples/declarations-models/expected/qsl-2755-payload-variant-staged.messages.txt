@@ -1,0 +1,2 @@
+the domain package of `model M` declares `ix://test/orders/variant/PaymentMethod-Card`, which no type environment entry represents yet
+no declaration is named `M::PaymentMethod`
