@@ -1,5 +1,5 @@
 language "ix:native" edition "1-draft";
 profile t = "filament.temporal.timestamped-event.finite-window/v1";
 temporal ResponseLatency using t over (e: M::Event) clock "events" on origin {
-  quantile 0.95 of (e.latency where holds(e is Response)) over past[0, 300 s] <= 5 ms
+  quantile 0.95 of e.latency where holds(e.response) over past[0, 300 s] <= 5 ms
 }
