@@ -242,7 +242,7 @@
       "clauses": [
         {
           "identity": "ix://test/orders/Order/StatusKnown",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "StatusKnown",
           "text": "self.status = OrderManagement::OrderStatus::Draft or self.status = OrderManagement::OrderStatus::Placed",
           "origin": {
@@ -256,7 +256,7 @@
         },
         {
           "identity": "ix://test/orders/Order/PreStatus",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "PreStatus",
           "text": "self.status = OrderManagement::OrderStatus::Draft",
           "origin": {
@@ -270,7 +270,7 @@
         },
         {
           "identity": "ix://test/orders/Order/PostStatus",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "PostStatus",
           "text": "self.status = OrderManagement::OrderStatus::Placed",
           "origin": {
@@ -448,7 +448,7 @@
       "clauses": [
         {
           "identity": "ix://test/orders/Audit/NonNegative",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "NonNegative",
           "text": "self.entries >= 0",
           "origin": {
@@ -510,7 +510,7 @@
       "clauses": [
         {
           "identity": "ix://test/orders/Invoice/OwnNamespace",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "OwnNamespace",
           "text": "self.status = Billing::OrderStatus::Draft",
           "origin": {
@@ -590,7 +590,7 @@
       "clauses": [
         {
           "identity": "ix://test/orders/Fulfilment/GuardOpen",
-          "language": "quire",
+          "language": "filament",
           "clauseId": "GuardOpen",
           "text": "self.status = OrderManagement::OrderStatus::Draft",
           "origin": {
