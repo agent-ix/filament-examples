@@ -22,13 +22,11 @@
         "over_binding": {
           "identity": "7231",
           "object_type": {
-            "ordinal": 0,
-            "package": "example/rover-deadline",
-            "path": [
-              "model",
-              "object_type",
-              "ix://example/rover-deadline/Rover"
-            ]
+            "original": {
+              "node": "ix://example/rover-deadline/Rover",
+              "package": "example/rover-deadline"
+            },
+            "owner_effective_type": null
           },
           "type": "reference",
           "universe": {
@@ -56,13 +54,11 @@
               "receiver": {
                 "identity": "7231",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/rover-deadline",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/rover-deadline/Rover"
-                  ]
+                  "original": {
+                    "node": "ix://example/rover-deadline/Rover",
+                    "package": "example/rover-deadline"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -92,13 +88,11 @@
               "receiver": {
                 "identity": "7231",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/rover-deadline",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/rover-deadline/Rover"
-                  ]
+                  "original": {
+                    "node": "ix://example/rover-deadline/Rover",
+                    "package": "example/rover-deadline"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
