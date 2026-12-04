@@ -5,6 +5,23 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_certificate_bytes": 1073741824,
+          "max_certificate_edges": 16777216,
+          "max_check_work": 100000,
+          "max_symbolic_states": 1048576,
+          "max_symbolic_transitions": 16777216,
+          "max_zone_bytes": 1073741824
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
