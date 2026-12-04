@@ -5,6 +5,10 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "disposition"
+      },
       "category": "refusal",
       "claim_name": "NoSuchClaim",
       "record": {

@@ -19,13 +19,11 @@
           "self": {
             "identity": "74",
             "object_type": {
-              "ordinal": 0,
-              "package": "example/tank",
-              "path": [
-                "model",
-                "object_type",
-                "ix://example/tank/Tank"
-              ]
+              "original": {
+                "node": "ix://example/tank/Tank",
+                "package": "example/tank"
+              },
+              "owner_effective_type": null
             },
             "type": "reference",
             "universe": {
@@ -374,13 +372,11 @@
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "ordinal": 0,
-                    "package": "example/tank",
-                    "path": [
-                      "model",
-                      "object_type",
-                      "ix://example/tank/Tank"
-                    ]
+                    "original": {
+                      "node": "ix://example/tank/Tank",
+                      "package": "example/tank"
+                    },
+                    "owner_effective_type": null
                   },
                   "type": "reference",
                   "universe": {
@@ -403,13 +399,11 @@
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "ordinal": 0,
-                    "package": "example/tank",
-                    "path": [
-                      "model",
-                      "object_type",
-                      "ix://example/tank/Tank"
-                    ]
+                    "original": {
+                      "node": "ix://example/tank/Tank",
+                      "package": "example/tank"
+                    },
+                    "owner_effective_type": null
                   },
                   "type": "reference",
                   "universe": {
@@ -432,13 +426,11 @@
                 "receiver": {
                   "identity": "74",
                   "object_type": {
-                    "ordinal": 0,
-                    "package": "example/tank",
-                    "path": [
-                      "model",
-                      "object_type",
-                      "ix://example/tank/Tank"
-                    ]
+                    "original": {
+                      "node": "ix://example/tank/Tank",
+                      "package": "example/tank"
+                    },
+                    "owner_effective_type": null
                   },
                   "type": "reference",
                   "universe": {

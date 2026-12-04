@@ -5,6 +5,18 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_solver_steps": 1000000,
+          "max_solver_time": 60
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -131,7 +143,10 @@
           "classification": "bounded"
         },
         "kind": "temporal-satisfaction",
-        "request_index": 0
+        "request_index": 0,
+        "requirements": [
+          "hybrid-dynamics"
+        ]
       },
       "request_index": 0
     }

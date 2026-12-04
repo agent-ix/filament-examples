@@ -5,6 +5,17 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_demand_points": 1048576
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "category": "violation",
       "claim_name": "OverEdf",
       "counterexample": {

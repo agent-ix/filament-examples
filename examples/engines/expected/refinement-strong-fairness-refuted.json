@@ -5,6 +5,21 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -31,13 +46,11 @@
               "receiver": {
                 "identity": "74",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/tank",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/tank/Tank"
-                  ]
+                  "original": {
+                    "node": "ix://example/tank/Tank",
+                    "package": "example/tank"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -67,13 +80,11 @@
             "receiver": {
               "identity": "74",
               "object_type": {
-                "ordinal": 0,
-                "package": "example/tank-spec",
-                "path": [
-                  "model",
-                  "object_type",
-                  "ix://example/tank-spec/Tank"
-                ]
+                "original": {
+                  "node": "ix://example/tank-spec/Tank",
+                  "package": "example/tank-spec"
+                },
+                "owner_effective_type": null
               },
               "type": "reference",
               "universe": {

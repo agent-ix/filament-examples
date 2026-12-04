@@ -5,6 +5,14 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "category": "unsupported",
       "claim_name": "ComesUp",
       "record": {

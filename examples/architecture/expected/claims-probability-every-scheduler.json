@@ -5,6 +5,25 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_certificate_bytes": 1073741824,
+          "max_policy_iterations": 10000,
+          "max_precision_bits": 4096,
+          "max_rational_bits": 65536,
+          "max_states": 10000000,
+          "max_transitions": 100000000,
+          "max_working_bytes": 1073741824
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "category": "success",
       "certificate": {
         "accepted": true,
@@ -711,7 +730,7 @@
           "entries": [
             {
               "binding": {
-                "identity": "checkout",
+                "identity": "636865636b6f7574",
                 "object_type": {
                   "original": {
                     "node": "ix://example/architecture/Service",
