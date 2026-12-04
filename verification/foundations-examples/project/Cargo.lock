@@ -65,6 +65,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "filament-canonical"
+version = "0.3.3"
+source = "git+https://github.com/agent-ix/filament-canonical?tag=filament-canonical-v0.3.3#e30d9c2ae1f1168940bb25f731b8ee55bb1e896d"
+dependencies = [
+ "filament-canonical-derive",
+ "ryu-js",
+ "serde",
+ "serde_json",
+ "sha2",
+ "thiserror",
+]
+
+[[package]]
+name = "filament-canonical-derive"
+version = "0.3.0"
+source = "git+https://github.com/agent-ix/filament-canonical?tag=filament-canonical-v0.3.3#e30d9c2ae1f1168940bb25f731b8ee55bb1e896d"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn",
+]
+
+[[package]]
 name = "filament-checked"
 version = "0.1.0"
 source = "git+https://github.com/agent-ix/filament-eval?branch=main#63d365201424de3964c5cead12eecf3879ecc22b"
@@ -123,13 +146,13 @@ source = "git+https://github.com/agent-ix/filament-walk?branch=main#ab0c37a0a88c
 name = "foundations-examples"
 version = "0.0.0"
 dependencies = [
+ "filament-canonical",
  "filament-checked",
  "filament-eval",
  "filament-exact",
  "filament-semantic-value",
  "filament-walk",
  "ix-cli-kit",
- "quire-canonical",
  "serde",
  "serde_json",
 ]
@@ -223,7 +246,6 @@ dependencies = [
  "quire-canonical-derive",
  "ryu-js",
  "serde",
- "serde_json",
  "sha2",
  "thiserror",
 ]
