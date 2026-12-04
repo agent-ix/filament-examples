@@ -16,7 +16,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Cases
 
-- `verb-*` run the verbs a build accepts but does not route (`prove`, `generate`), the name `render`, which is not a verb, an option a verb does not have, and the `--integer-division` option of `check`.
+- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; `generate` settles it internal-failure and generates no artifact until QSL-4203 is fixed.
 - `hybrid-*` analyze a radio that harvests, transmits and idles in a six-second cycle. Each bound is tested on both sides of the value the charge reaches (8 and 2). One case shows that an equality the flowpipe cannot prove stays inconclusive. Three more declare a hybrid model that is refused or admitted: a clock-like rate of 1, the rate `2 - 1`, and an initial mode that does not exist.
 - `timed-*` analyze a rover that brakes and halts in 50 to 100 ms each. The deadline is tested at 199, 200 and 201 ms, and the earliest stop at 99 and 150 ms.
 - `probability-*` analyze a fair coin that starts as tails. Each bound is tested on both sides of the exact value 1/2 and 3/4, with `>=` and `<=`; the atom and always claims now settle exact outcomes. One case shows that a strict `>` has no spelling.
@@ -27,13 +27,15 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Staged
 
+- `verb-generate-hybrid-at-most-eight` waits on QSL-4203 (contract lowering marks a temporal clause unsupported, so generate settles internal-failure, exit 30).
 - `composition-tank-bounds` waits on QSL-2739 (composition unsupported), `planning-tank-goal` and `synthesis-tank-controller` wait on QSL-1978 (the planning and synthesis item kinds are refused).
 
 ## Coverage
 
 | Criterion | Cases |
 | --- | --- |
-| FR-522-AC-1, FR-301-AC-4 unrouted verbs exit 21 and name the verb | `verb-prove-not-routed`, `verb-generate-not-routed` |
+| FR-833-AC-1 a prove request settles a holding claim proved, exit 0 | `verb-prove-hybrid-at-most-eight` |
+| FR-834-AC-1 a generate request generates an artifact (staged: internal-failure, exit 30) | `verb-generate-hybrid-at-most-eight` (staged) |
 | driver FR-002-AC-33 / FSL FR-624-AC-7: `render` is an unknown verb and exits 20 | `verb-render-unknown` |
 | FR-301-AC-3 unknown options refuse | `verb-unknown-option` |
 | FR-301-AC-6 integer-division option | `verb-integer-division-*` |

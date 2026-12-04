@@ -1,0 +1,22 @@
+{
+  "format": "native-generate/1",
+  "request": {
+    "models": [],
+    "program": {
+      "source": {
+        "file": "../rules/hybrid.fsl",
+        "authority": "example",
+        "identity": "example:engines/hybrid",
+        "document": "hybrid",
+        "formal_revision": 1
+      }
+    },
+    "items": [
+      {
+        "claim": "AtMostEight",
+        "kind": "temporal-satisfaction",
+        "target": "runtime-monitor"
+      }
+    ]
+  }
+}
