@@ -17,7 +17,7 @@ Two tests carry the ids of the first two criteria, so the test matrix shows the 
 
 ## What the recordings leave out
 
-The outputs were recorded with `quire` 0.45.0 and `quoin` 0.30.1. They differ from a terminal in two ways:
+The outputs were recorded with `quire` 0.54.3 and `quoin` 0.39.4. They differ from a terminal in two ways:
 
 - `quire` prints the full path of each file in its findings. The recordings show the path from the project folder.
 - `quire` prints notices about the installed modules on standard error before its result. Steps marked `stderr=hide` or `stderr=findings` leave them out.

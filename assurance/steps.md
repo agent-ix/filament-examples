@@ -2,7 +2,7 @@
 
 These are the commands of the Assurance guides on the docs site. The test runs every fenced block marked `step=<id>`, in order, in one shell, in a fresh copy of [project](project), and compares the output of each step with [expected](expected). Run it with `make assurance-test`.
 
-The project is a small shop service with one stakeholder requirement, one functional requirement with two acceptance criteria, a measurement plan, and two unit tests. The steps need `quire` and `quoin` from npm (`@agent-ix/quire-cli`, `@agent-ix/quoin`), Node.js 22.18 or later, and git. Steps marked `stderr=hide` keep the command's standard output: `quire` also prints warnings about the installed module set on standard error, with paths that differ on every machine.
+The project is a small shop service with one stakeholder requirement, one functional requirement with two acceptance criteria, the design element that realizes it, a measurement plan, and two unit tests. The steps need `quire` and `quoin` from npm (`@agent-ix/quire-cli`, `@agent-ix/quoin`), Node.js 22.18 or later, and git. Steps marked `stderr=hide` keep the command's standard output: `quire` also prints warnings about the installed module set on standard error, with paths that differ on every machine.
 
 ## Install the tools and the spec modules
 
@@ -57,6 +57,12 @@ node --test --test-reporter=dot
 quire matrix
 ```
 
+With both criteria tagged and the requirement realized by a design element, `--strict` passes.
+
+```bash step=matrix-strict stderr=hide
+quire matrix --strict
+```
+
 ```bash step=trace-id-after stderr=hide
 quire trace --id FR-001 --prefix
 ```
@@ -84,7 +90,7 @@ cat results/junit.xml
 ```
 
 ```bash step=evidence-record
-quoin evidence record --suite SUITE-001 --tool 'node --test' --adapter junit --results results/junit.xml --timestamp 2026-11-14T12:00:00Z
+quoin evidence record --suite SUITE-001 --tool "node $(node -p process.versions.node)" --adapter junit --results results/junit.xml --timestamp 2026-11-14T12:00:00Z
 ```
 
 ```bash step=inspect-mocks
@@ -111,7 +117,7 @@ node --test --test-reporter=junit --test-reporter-destination=results/node-faili
 
 ```bash step=evidence-record-failing
 node tools/junit-trace.mjs results/node-failing.xml results/junit-failing.xml
-quoin evidence record --suite SUITE-001 --tool 'node --test' --adapter junit --results results/junit-failing.xml --timestamp 2026-11-14T13:00:00Z
+quoin evidence record --suite SUITE-001 --tool "node $(node -p process.versions.node)" --adapter junit --results results/junit-failing.xml --timestamp 2026-11-14T13:00:00Z
 ```
 
 ```bash step=evidence-audit-failing

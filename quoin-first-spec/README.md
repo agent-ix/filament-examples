@@ -42,4 +42,4 @@ quire matrix --scope .
 
 The matrix reads the trace tags in the test files, and nothing runs. The tests run with pytest (`pip install pytest`, then `pytest` in `project/`, with `staged/tests/test_used_link.py` copied into `project/tests/`).
 
-`make test` runs `quoin-first-spec.test.mjs`. It runs each step of `steps.md` that is not marked `manual` in a copy of `project/` or `module/` and compares what it prints with `expected/`. It skips itself when `quoin` or `quire` is not installed, or is older than Quoin 0.30.1 or Quire 0.45.0, the releases the outputs were recorded with. `RECORD=1 node --test quoin-first-spec/quoin-first-spec.test.mjs` records them again.
+`make test` runs `quoin-first-spec.test.mjs`. It runs each step of `steps.md` that is not marked `manual` in a copy of `project/` or `module/` and compares what it prints with `expected/`. It skips itself when `quoin` or `quire` is not installed, or is older than Quoin 0.39.4 or Quire 0.54.3, the releases the outputs were recorded with. `RECORD=1 node --test quoin-first-spec/quoin-first-spec.test.mjs` records them again.

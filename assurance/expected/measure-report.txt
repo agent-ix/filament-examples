@@ -4,7 +4,7 @@
 
 | Metric | Plan | Stage | Current |
 | --- | --- | --- | --- |
-| refund_test_pass_rate | MP-001 (spec/assurance/MP-001-refund-test-pass-rate.md) | baseline | 1 fraction |
+| refund_test_pass_rate | MP-001 (spec/assurance/MP-001-refund-test-pass-rate.md) | baseline | 1 fraction <!-- ix-figure: {"artifact":"./spec/evidence/measurements/refund-pass-rate-2026-11-14.json","field":"/observations/0/value","population":null,"unit":"fraction"} --> |
 
 ## Current evidence
 

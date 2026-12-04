@@ -1,3 +1,4 @@
 receipt for refund-limit revision 1
   outcome: valid
   unit-tests: valid
+    proof integrity: not checked (not_configured)

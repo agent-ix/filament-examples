@@ -9,6 +9,7 @@ You can check the requirements, read the test matrix, record test runs and a rev
 - [project](project): the repository the steps start from.
   - `spec/stakeholder/StR-001-refunds-never-overpay.md`: the stakeholder requirement.
   - `spec/functional/FR-001-refund-limit.md`: the functional requirement and its two acceptance criteria.
+  - `spec/design/refund-policy.md`: the part that realizes `FR-001`, so the matrix has a design element for it.
   - `spec/evidence/suites.md`: the test suite the evidence names.
   - `spec/assurance/MP-001-refund-test-pass-rate.md`: a measurement plan.
   - `src/refund.mjs` and `tests/refund.test.ts`: the code and the test of the first criterion. `fixtures/refund-refused.ts` is the test of the second criterion, which a step copies into `tests/`; `fixtures/refund-broken.mjs` is a change that breaks the rule.
