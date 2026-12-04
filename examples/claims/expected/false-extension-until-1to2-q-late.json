@@ -60,6 +60,45 @@
               },
               {
                 "sample": "1"
+              }
+            ],
+            "trace": "observed",
+            "trace_position": 0
+          },
+          "kind": "violated",
+          "position": 0
+        },
+        "truth": false
+      },
+      "format": "filament.monitor-event/1",
+      "position": 1,
+      "record": 1,
+      "settled": false
+    },
+    {
+      "basis": "closed-scope",
+      "category": "violation",
+      "clause": "PUntil1To2Q",
+      "disposition": {
+        "category": "violation",
+        "stage": "evaluate",
+        "temporal": {
+          "counterexample": {
+            "fairness": [],
+            "initial_state": null,
+            "interval": {
+              "lower": "1",
+              "upper": "2"
+            },
+            "kind": "formula",
+            "loop": [],
+            "over_binding": null,
+            "prefix": [
+              {
+                "sample": "0"
+              },
+              {
+                "sample": "1"
               },
               {
                 "sample": "2"
@@ -136,7 +175,6 @@
       }
     ],
     "format": "filament.monitor-summary/1",
-    "ledger": null,
     "records": 5,
     "refused": 0
   }

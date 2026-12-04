@@ -5,6 +5,14 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -35,7 +43,59 @@
       },
       "obligations": [
         {
-          "basis": "recording",
+          "basis": "observed",
+          "obligation": {
+            "kind": "channel-premise",
+            "node": "Ask"
+          },
+          "verdict": "satisfied"
+        },
+        {
+          "basis": "observed",
+          "obligation": {
+            "instance": "w-1",
+            "kind": "enabledness",
+            "node": "Handover::Done"
+          },
+          "verdict": "satisfied",
+          "witness": [
+            1
+          ]
+        },
+        {
+          "basis": "observed",
+          "obligation": {
+            "instance": "w-1",
+            "kind": "constraint",
+            "node": "Handover::Done"
+          },
+          "verdict": "satisfied",
+          "witness": [
+            1
+          ]
+        },
+        {
+          "basis": "observed",
+          "cause": "missing",
+          "obligation": {
+            "instance": "w-1",
+            "kind": "causal-order",
+            "node": "Handover::Main::Asked -> Handover::Main::Heard"
+          },
+          "verdict": "violated"
+        },
+        {
+          "basis": "observed",
+          "cause": "missing",
+          "obligation": {
+            "instance": "w-1",
+            "kind": "constraint",
+            "node": "Handover::Main::Asked"
+          },
+          "verdict": "violated"
+        },
+        {
+          "basis": "observed",
           "cause": "unexpected",
           "obligation": {
             "instance": "w-1",
@@ -48,47 +108,7 @@
           ]
         },
         {
-          "basis": "recording",
-          "obligation": {
-            "instance": "w-1",
-            "kind": "enabledness",
-            "node": "Handover::Done"
-          },
-          "verdict": "satisfied",
-          "witness": [
-            1
-          ]
-        },
-        {
-          "basis": "recording",
-          "cause": "missing",
-          "obligation": {
-            "instance": "w-1",
-            "kind": "causal-edge",
-            "node": "Handover::Main::Asked -> Handover::Main::Heard"
-          },
-          "verdict": "violated"
-        },
-        {
-          "basis": "recording",
-          "obligation": {
-            "kind": "channel-premise",
-            "node": "Ask"
-          },
-          "verdict": "satisfied"
-        },
-        {
-          "basis": "recording",
-          "cause": "missing",
-          "obligation": {
-            "instance": "w-1",
-            "kind": "constraint",
-            "node": "Handover::Main::Asked"
-          },
-          "verdict": "violated"
-        },
-        {
-          "basis": "recording",
+          "basis": "observed",
           "obligation": {
             "instance": "w-1",
             "kind": "constraint",
@@ -100,19 +120,7 @@
           ]
         },
         {
-          "basis": "recording",
-          "obligation": {
-            "instance": "w-1",
-            "kind": "constraint",
-            "node": "Handover::Done"
-          },
-          "verdict": "satisfied",
-          "witness": [
-            1
-          ]
-        },
-        {
-          "basis": "recording",
+          "basis": "observed",
           "obligation": {
             "instance": "w-1",
             "kind": "closure"
@@ -143,7 +151,59 @@
         },
         "obligations": [
           {
-            "basis": "recording",
+            "basis": "observed",
+            "obligation": {
+              "kind": "channel-premise",
+              "node": "Ask"
+            },
+            "verdict": "satisfied"
+          },
+          {
+            "basis": "observed",
+            "obligation": {
+              "instance": "w-1",
+              "kind": "enabledness",
+              "node": "Handover::Done"
+            },
+            "verdict": "satisfied",
+            "witness": [
+              1
+            ]
+          },
+          {
+            "basis": "observed",
+            "obligation": {
+              "instance": "w-1",
+              "kind": "constraint",
+              "node": "Handover::Done"
+            },
+            "verdict": "satisfied",
+            "witness": [
+              1
+            ]
+          },
+          {
+            "basis": "observed",
+            "cause": "missing",
+            "obligation": {
+              "instance": "w-1",
+              "kind": "causal-order",
+              "node": "Handover::Main::Asked -> Handover::Main::Heard"
+            },
+            "verdict": "violated"
+          },
+          {
+            "basis": "observed",
+            "cause": "missing",
+            "obligation": {
+              "instance": "w-1",
+              "kind": "constraint",
+              "node": "Handover::Main::Asked"
+            },
+            "verdict": "violated"
+          },
+          {
+            "basis": "observed",
             "cause": "unexpected",
             "obligation": {
               "instance": "w-1",
@@ -156,47 +216,7 @@
             ]
           },
           {
-            "basis": "recording",
-            "obligation": {
-              "instance": "w-1",
-              "kind": "enabledness",
-              "node": "Handover::Done"
-            },
-            "verdict": "satisfied",
-            "witness": [
-              1
-            ]
-          },
-          {
-            "basis": "recording",
-            "cause": "missing",
-            "obligation": {
-              "instance": "w-1",
-              "kind": "causal-edge",
-              "node": "Handover::Main::Asked -> Handover::Main::Heard"
-            },
-            "verdict": "violated"
-          },
-          {
-            "basis": "recording",
-            "obligation": {
-              "kind": "channel-premise",
-              "node": "Ask"
-            },
-            "verdict": "satisfied"
-          },
-          {
-            "basis": "recording",
-            "cause": "missing",
-            "obligation": {
-              "instance": "w-1",
-              "kind": "constraint",
-              "node": "Handover::Main::Asked"
-            },
-            "verdict": "violated"
-          },
-          {
-            "basis": "recording",
+            "basis": "observed",
             "obligation": {
               "instance": "w-1",
               "kind": "constraint",
@@ -208,19 +228,7 @@
             ]
           },
           {
-            "basis": "recording",
-            "obligation": {
-              "instance": "w-1",
-              "kind": "constraint",
-              "node": "Handover::Done"
-            },
-            "verdict": "satisfied",
-            "witness": [
-              1
-            ]
-          },
-          {
-            "basis": "recording",
+            "basis": "observed",
             "obligation": {
               "instance": "w-1",
               "kind": "closure"
