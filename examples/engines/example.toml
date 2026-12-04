@@ -1,5 +1,5 @@
 name = "engines"
-summary = "Analysis engines and CLI verbs: hybrid, timed, probability, schedulability, deadlock, simulation and the verbs a build does not route."
+summary = "Analysis engines and CLI verbs: hybrid, timed, probability, schedulability, deadlock, simulation and the command-line verbs around them."
 
 [[case]]
 id = "request-replay-entry"
@@ -20,24 +20,29 @@ expect_exit = 0
 expect_verdict = "holds"
 
 [[case]]
-id = "verb-prove-not-routed"
-statement = "The prove verb is accepted but this build does not route it: the outcome names the verb under unsupported_operation and exits 21."
+id = "verb-prove-hybrid-at-most-eight"
+rule = "AtMostEight"
+statement = "The prove verb reads a native-prove/1 request for the radio claim charge <= 8, settles it proved by the bounded hybrid solver and exits 0."
 file = "rules/hybrid.fsl"
-command = "prove requests/hybrid-at-most-eight.json"
+command = "prove requests/hybrid-prove-at-most-eight.json"
 status = "running"
-expect_exit = 21
-expect_verdict = "unsupported: operation-not-routed"
-serves = "FR-522-AC-1, FR-301-AC-4 (unrouted verbs)"
+expect_exit = 0
+expect_verdict = "proved"
+serves = "FR-833-AC-1"
 
 [[case]]
-id = "verb-generate-not-routed"
-statement = "The generate verb is accepted but this build does not route it: the outcome names the verb under unsupported_operation and exits 21."
+id = "verb-generate-hybrid-at-most-eight"
+rule = "AtMostEight"
+statement = "The generate verb reads a native-generate/1 request for a runtime-monitor of the radio claim charge <= 8, but contract lowering marks the temporal clause unsupported, so the item settles internal-failure, no artifact is generated and the exit is 30."
 file = "rules/hybrid.fsl"
-command = "generate requests/hybrid-at-most-eight.json"
-status = "running"
-expect_exit = 21
-expect_verdict = "unsupported: operation-not-routed"
-serves = "FR-522-AC-1, FR-301-AC-4 (unrouted verbs)"
+command = "generate requests/hybrid-generate-at-most-eight.json"
+status = "staged"
+expect_exit = 30
+ready_exit = 0
+waits_on = "QSL-4203"
+why = "generate settles the item internal-failure (runtime_invariant/established-invariant-broken: CG refused the strict checked package item before FR-290 negotiation)"
+needs = "contract lowering of a temporal clause so generate can negotiate and emit a runtime monitor"
+serves = "FR-834-AC-1"
 
 [[case]]
 id = "verb-render-unknown"

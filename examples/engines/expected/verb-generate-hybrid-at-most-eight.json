@@ -1,0 +1,35 @@
+{
+  "category": "internal-failure",
+  "last_stage": null,
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "artifacts": [],
+      "category": "internal-failure",
+      "diagnostics": [
+        {
+          "cause": "established-invariant-broken",
+          "code": "runtime_invariant",
+          "details": null,
+          "locus": null,
+          "message": "CG refused the strict checked package item before FR-290 negotiation"
+        }
+      ],
+      "record": {
+        "diagnostic": {
+          "cause": "established-invariant-broken",
+          "code": "runtime_invariant",
+          "details": null,
+          "locus": null,
+          "message": "CG refused the strict checked package item before FR-290 negotiation"
+        },
+        "settled_by": "disposition"
+      },
+      "request_index": 0,
+      "required": true,
+      "result": "internal-failure",
+      "target": "runtime-monitor"
+    }
+  ]
+}
