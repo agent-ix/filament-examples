@@ -5,6 +5,21 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "category": "success",
       "certificate": {
         "accepted": true,

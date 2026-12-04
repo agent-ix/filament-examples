@@ -5,6 +5,20 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_cycle_steps": 16777216,
+          "max_draws": 67108864,
+          "max_samples": 16777216
+        },
+        "request_index": 0,
+        "seed": "0",
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "category": "success",
       "claim_name": "Availability",
       "identity": {
@@ -328,7 +342,7 @@
             "tests": [
               {
                 "binding": {
-                  "identity": "checkout",
+                  "identity": "636865636b6f7574",
                   "object_type": {
                     "original": {
                       "node": "ix://example/architecture/Service",
@@ -548,7 +562,7 @@
           "tests": [
             {
               "binding": {
-                "identity": "checkout",
+                "identity": "636865636b6f7574",
                 "object_type": {
                   "original": {
                     "node": "ix://example/architecture/Service",

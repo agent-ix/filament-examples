@@ -86,7 +86,6 @@
       }
     ],
     "format": "filament.monitor-summary/1",
-    "ledger": null,
     "records": 3,
     "refused": 0
   }

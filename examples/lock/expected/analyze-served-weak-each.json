@@ -5,6 +5,71 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        },
+        "warnings": [
+          {
+            "code": "fairness.strong-would-exclude",
+            "constraint": {
+              "granularity": "each",
+              "kind": "strong",
+              "operation": {
+                "declaring_type": {
+                  "original": {
+                    "node": "ix://example/lock/Lock",
+                    "package": "example/lock"
+                  },
+                  "owner_effective_type": null
+                },
+                "name": "acquire"
+              }
+            },
+            "identity": {
+              "arguments": [
+                {
+                  "type": "integer",
+                  "value": "1"
+                }
+              ],
+              "operation": "ix://example/lock/Lock/acquire",
+              "receiver": {
+                "identity": "6d",
+                "object_type": {
+                  "original": {
+                    "node": "ix://example/lock/Lock",
+                    "package": "example/lock"
+                  },
+                  "owner_effective_type": null
+                },
+                "type": "reference",
+                "universe": {
+                  "ordinal": 0,
+                  "package": "example/lock",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/lock/Lock"
+                  ]
+                }
+              },
+              "type": "transition"
+            },
+            "position": 0
+          }
+        ]
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -49,13 +114,11 @@
               "receiver": {
                 "identity": "6d",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/lock",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/lock/Lock"
-                  ]
+                  "original": {
+                    "node": "ix://example/lock/Lock",
+                    "package": "example/lock"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -81,13 +144,11 @@
               "receiver": {
                 "identity": "6d",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/lock",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/lock/Lock"
-                  ]
+                  "original": {
+                    "node": "ix://example/lock/Lock",
+                    "package": "example/lock"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -107,13 +168,11 @@
         "over_binding": {
           "identity": "6d",
           "object_type": {
-            "ordinal": 0,
-            "package": "example/lock",
-            "path": [
-              "model",
-              "object_type",
-              "ix://example/lock/Lock"
-            ]
+            "original": {
+              "node": "ix://example/lock/Lock",
+              "package": "example/lock"
+            },
+            "owner_effective_type": null
           },
           "type": "reference",
           "universe": {

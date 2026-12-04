@@ -5,6 +5,22 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000,
+          "retained_bytes": 4294967296
+        },
+        "method": "exploration",
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -26,13 +42,11 @@
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/dial",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/dial/Dial"
-                  ]
+                  "original": {
+                    "node": "ix://example/dial/Dial",
+                    "package": "example/dial"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -59,13 +73,11 @@
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/dial",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/dial/Dial"
-                  ]
+                  "original": {
+                    "node": "ix://example/dial/Dial",
+                    "package": "example/dial"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -87,13 +99,11 @@
           "key": {
             "identity": "64",
             "object_type": {
-              "ordinal": 0,
-              "package": "example/dial",
-              "path": [
-                "model",
-                "object_type",
-                "ix://example/dial/Dial"
-              ]
+              "original": {
+                "node": "ix://example/dial/Dial",
+                "package": "example/dial"
+              },
+              "owner_effective_type": null
             },
             "type": "reference",
             "universe": {
@@ -120,13 +130,11 @@
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/dial",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/dial/Dial"
-                  ]
+                  "original": {
+                    "node": "ix://example/dial/Dial",
+                    "package": "example/dial"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -153,13 +161,11 @@
               "receiver": {
                 "identity": "64",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/dial",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/dial/Dial"
-                  ]
+                  "original": {
+                    "node": "ix://example/dial/Dial",
+                    "package": "example/dial"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -193,13 +199,11 @@
         "key": {
           "identity": "64",
           "object_type": {
-            "ordinal": 0,
-            "package": "example/dial",
-            "path": [
-              "model",
-              "object_type",
-              "ix://example/dial/Dial"
-            ]
+            "original": {
+              "node": "ix://example/dial/Dial",
+              "package": "example/dial"
+            },
+            "owner_effective_type": null
           },
           "type": "reference",
           "universe": {
@@ -222,13 +226,11 @@
           "key": {
             "identity": "64",
             "object_type": {
-              "ordinal": 0,
-              "package": "example/dial",
-              "path": [
-                "model",
-                "object_type",
-                "ix://example/dial/Dial"
-              ]
+              "original": {
+                "node": "ix://example/dial/Dial",
+                "package": "example/dial"
+              },
+              "owner_effective_type": null
             },
             "type": "reference",
             "universe": {

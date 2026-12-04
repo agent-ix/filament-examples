@@ -5,6 +5,20 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_symbolic_states": 1048576,
+          "max_symbolic_transitions": 16777216,
+          "max_zone_bytes": 1073741824
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -22,13 +36,11 @@
         "over_binding": {
           "identity": "7231",
           "object_type": {
-            "ordinal": 0,
-            "package": "example/rover-deadline",
-            "path": [
-              "model",
-              "object_type",
-              "ix://example/rover-deadline/Rover"
-            ]
+            "original": {
+              "node": "ix://example/rover-deadline/Rover",
+              "package": "example/rover-deadline"
+            },
+            "owner_effective_type": null
           },
           "type": "reference",
           "universe": {
@@ -56,13 +68,11 @@
               "receiver": {
                 "identity": "7231",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/rover-deadline",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/rover-deadline/Rover"
-                  ]
+                  "original": {
+                    "node": "ix://example/rover-deadline/Rover",
+                    "package": "example/rover-deadline"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {
@@ -92,13 +102,11 @@
               "receiver": {
                 "identity": "7231",
                 "object_type": {
-                  "ordinal": 0,
-                  "package": "example/rover-deadline",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/rover-deadline/Rover"
-                  ]
+                  "original": {
+                    "node": "ix://example/rover-deadline/Rover",
+                    "package": "example/rover-deadline"
+                  },
+                  "owner_effective_type": null
                 },
                 "type": "reference",
                 "universe": {

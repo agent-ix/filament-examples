@@ -5,6 +5,10 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "FirstLockIsFree",
       "record": {
@@ -54,6 +58,10 @@
       "request_index": 0
     },
     {
+      "accounting": {
+        "request_index": 1,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "FirstLockTaken",
       "record": {
@@ -103,6 +111,10 @@
       "request_index": 1
     },
     {
+      "accounting": {
+        "request_index": 2,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "SecondLockIsFree",
       "record": {
@@ -152,6 +164,10 @@
       "request_index": 2
     },
     {
+      "accounting": {
+        "request_index": 3,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "SecondLockTaken",
       "record": {
@@ -201,6 +217,10 @@
       "request_index": 3
     },
     {
+      "accounting": {
+        "request_index": 4,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "HoldsBoth",
       "record": {
@@ -250,6 +270,10 @@
       "request_index": 4
     },
     {
+      "accounting": {
+        "request_index": 5,
+        "settled_by": "disposition"
+      },
       "category": "unsupported",
       "claim_name": "BothReleased",
       "record": {
@@ -299,6 +323,21 @@
       "request_index": 5
     },
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 6,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
