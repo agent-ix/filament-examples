@@ -46,13 +46,11 @@
               "ordinal": 0
             },
             "object_type": {
-              "package": "example/shop-outcomes",
-              "path": [
-                "model",
-                "object_type",
-                "ix://example/shop-outcomes/Order"
-              ],
-              "ordinal": 0
+              "owner_effective_type": null,
+              "original": {
+                "package": "example/shop-outcomes",
+                "node": "ix://example/shop-outcomes/Order"
+              }
             },
             "identity": "746172676574"
           }

@@ -1,6 +1,12 @@
 {
   "format": "native-analyze/1",
   "request": {
+    "invocation": {
+      "authority": "example",
+      "identity": "example:lock/handover-heard-run",
+      "revision_namespace": "example",
+      "revision": "1"
+    },
     "models": [
       {
         "format": "semantic-ir/2.0.0",
