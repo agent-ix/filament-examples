@@ -1,4 +1,4 @@
-use quire_canonical::{read, sha256, to_vec, FixedShape, Limits, Writer};
+use filament_canonical::{read, sha256, to_vec, FixedShape, Limits, Writer};
 
 #[derive(serde::Serialize, FixedShape)]
 struct Example {
