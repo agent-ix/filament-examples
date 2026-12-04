@@ -4,9 +4,9 @@ version = "0.0.0"
 edition = "2021"
 publish = false
 
-# The shared libraries below the Filament compiler, by git on `main`. Cargo.lock
-# records the commit each one resolved to. filament-semantic-value names
-# filament-exact and filament-canonical the same way, so each is built once.
+# filament-canonical is taken by git at a pinned revision (the `rev` on its line
+# below); the other shared libraries below the Filament compiler are taken by git
+# on `main`. Cargo.lock records the commit each one resolved to.
 [dependencies]
 filament-exact = { git = "https://github.com/agent-ix/filament-exact", branch = "main" }
 filament-walk = { git = "https://github.com/agent-ix/filament-walk", branch = "main" }
