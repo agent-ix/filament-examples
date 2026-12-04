@@ -4,7 +4,27 @@
   "frontmatter_schema": {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "additionalProperties": true,
+    "dependentRequired": {
+      "software_safety_class": [
+        "software_safety_class_assigned_by",
+        "software_safety_class_rationale"
+      ],
+      "software_safety_class_assigned_by": [
+        "software_safety_class"
+      ],
+      "software_safety_class_rationale": [
+        "software_safety_class"
+      ]
+    },
     "properties": {
+      "criticality": {
+        "description": "Human-assigned criticality; optional, never defaulted",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "id": {
         "pattern": "^[A-Z]{2,4}-[0-9]+$",
         "type": "string"
@@ -34,6 +54,24 @@
           "type": "object"
         },
         "type": "array"
+      },
+      "software_safety_class": {
+        "description": "Human-assigned software safety class; optional, never defaulted; ordered lowest to highest rigour",
+        "enum": [
+          "class-1",
+          "class-2",
+          "class-3"
+        ]
+      },
+      "software_safety_class_assigned_by": {
+        "description": "Person who assigned the software safety class",
+        "minLength": 1,
+        "type": "string"
+      },
+      "software_safety_class_rationale": {
+        "description": "That person's reason for the class",
+        "minLength": 1,
+        "type": "string"
       },
       "title": {
         "minLength": 1,
@@ -200,6 +238,12 @@
         "*"
       ],
       "verb": "satisfies"
+    },
+    {
+      "targets": [
+        "*"
+      ],
+      "verb": "soup_requirement_for"
     },
     {
       "category": "traceability",

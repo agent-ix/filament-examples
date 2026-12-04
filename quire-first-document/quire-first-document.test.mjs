@@ -16,7 +16,7 @@ const HERE = resolve(dirname(fileURLToPath(import.meta.url)));
 const REPO = resolve(HERE, "..");
 
 // The releases the outputs in expected/ were recorded with.
-export const RECORDED_WITH = { quoin: "0.30.1", quire: "0.45.0" };
+export const RECORDED_WITH = { quoin: "0.39.4", quire: "0.54.3" };
 const LEFT_OUT = ["install", "modules", "get-project"];
 
 const versionOf = (cmd) => {

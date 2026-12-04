@@ -20,8 +20,8 @@
     }
   ],
   "engine": {
-    "cli": "0.45.0",
-    "engine": "0.60.0",
+    "cli": "0.54.3",
+    "engine": "0.64.1",
     "capabilities": [
       "action_guidance.structured",
       "assurance_export.v1",

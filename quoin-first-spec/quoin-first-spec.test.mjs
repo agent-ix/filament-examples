@@ -15,7 +15,7 @@ const HERE = resolve(dirname(fileURLToPath(import.meta.url)));
 const RECORD = process.env.RECORD === "1";
 
 // The releases the outputs in expected/ were recorded with.
-export const RECORDED_WITH = { quoin: "0.30.1", quire: "0.45.0" };
+export const RECORDED_WITH = { quoin: "0.39.4", quire: "0.54.3" };
 
 const versionOf = (cmd) => {
   const r = spawnSync(cmd, ["--version"], { encoding: "utf8" });
@@ -88,9 +88,9 @@ test("the staged files exist", () => {
 });
 
 test("the version check names the versions", () => {
-  assert.equal(skipReason({ quoin: [0, 30, 1], quire: [0, 45, 0] }), "");
-  assert.equal(skipReason({ quoin: [0, 29, 4], quire: [0, 38, 3] }), "quoin 0.29.4 and quire 0.38.3 older than the recorded quoin 0.30.1 and quire 0.45.0");
-  assert.equal(skipReason({ quoin: null, quire: [0, 45, 0] }), "quoin not installed");
+  assert.equal(skipReason({ quoin: [0, 39, 4], quire: [0, 54, 3] }), "");
+  assert.equal(skipReason({ quoin: [0, 38, 4], quire: [0, 53, 3] }), "quoin 0.38.4 and quire 0.53.3 older than the recorded quoin 0.39.4 and quire 0.54.3");
+  assert.equal(skipReason({ quoin: null, quire: [0, 54, 3] }), "quoin not installed");
 });
 
 test(`the steps print the recorded output (recorded with quoin ${RECORDED_WITH.quoin}, quire ${RECORDED_WITH.quire})`, { skip: skip || false }, () => {
