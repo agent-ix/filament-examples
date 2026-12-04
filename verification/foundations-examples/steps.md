@@ -2,7 +2,7 @@
 
 These are the programs of the foundation libraries pages of the Verification documentation. The test runs every fenced block marked `step=<id>`, in order, in one shell, in a fresh copy of [project](project), and compares the output of each step with [expected](expected). Run it with `make foundations-examples-test`.
 
-The project depends on filament-exact, filament-walk, filament-semantic-value, filament-eval, filament-checked (a package of the filament-eval repository) and ix-cli-kit by git on `main`, and on filament-canonical at a pinned revision, and `Cargo.lock` records the commit of each. The `js` folder of the project installs `@agent-ix/quire` 0.0.9 from the public npm registry. The steps need Rust (`cargo`), Node.js, and network access to github.com, crates.io and registry.npmjs.org.
+The project depends on filament-exact, filament-walk, filament-semantic-value, filament-eval, filament-checked (a package of the filament-eval repository) and ix-cli-kit by git on `main`, and on filament-canonical at a tag, and `Cargo.lock` records the commit of each. The `js` folder of the project installs `@agent-ix/quire` 0.0.9 from the public npm registry. The steps need Rust (`cargo`), Node.js, and network access to github.com, crates.io and registry.npmjs.org.
 
 ## Exact arithmetic and the four outcomes
 
