@@ -5,6 +5,18 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_states": 4096,
+          "max_transitions": 262144
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -64,6 +76,10 @@
         },
         "kind": "realizability",
         "memory": [],
+        "options": {
+          "environment": "[]",
+          "role_knowledge": "[]"
+        },
         "request_index": 0,
         "temporal": {
           "fairness": [],

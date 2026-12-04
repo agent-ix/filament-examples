@@ -1,12 +1,36 @@
 {
-  "replay_outcome": {
+  "category": "success",
+  "last_stage": "S8",
+  "result": {
+    "kind": "replayed",
     "results": [
       {
         "arm": "input",
         "category": "success",
+        "charges": {
+          "decimal_digits": "0",
+          "integer_bits": "0",
+          "normalized_scalars": "0",
+          "result_units": "0",
+          "scale_expansion": "0",
+          "text_input_bytes": "0",
+          "text_scalars": "0",
+          "unit_edges": "0",
+          "value_occurrences": "0",
+          "work_units": "1"
+        },
+        "disagreement": {
+          "cause": "verdicts",
+          "proved": "violation",
+          "replayed": "success"
+        },
+        "record": null,
+        "resolved_regions": [],
         "settlement": "inconclusive",
         "value": true
       }
     ]
-  }
+  },
+  "first_diagnostic": null,
+  "items": []
 }
