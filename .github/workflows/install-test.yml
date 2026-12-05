@@ -28,6 +28,7 @@ permissions:
 jobs:
   install:
     if: inputs.lane == 'install-matrix'
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
