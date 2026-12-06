@@ -1,2 +1,2 @@
-{"observation":{"sample":{"saved":{"boolean":true},"invoiced":{"boolean":false}}},"stamp":0}
+{"observation":{"sample":{"order":{"integer":"4711"},"invoice_order":{"integer":"0"},"saved":{"boolean":true},"invoiced":{"boolean":false}}},"stamp":0}
 {"progress":{"watermark":0,"completeness":{"complete":{"through":0}},"scope":"open","execution":"open"}}
