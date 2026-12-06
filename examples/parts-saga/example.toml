@@ -172,6 +172,48 @@ expect_verdict = "checked: lossy channel"
 serves = "Protocols reference (roles and channels)"
 
 [[case]]
+id = "events-invoice-within-five-minutes"
+rule = "InvoiceWithinFiveMinutes"
+statement = "A saved order is invoiced within five minutes in its scoped event trace; an invoice for another order does not match."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-within-five-minutes.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "success"
+serves = "Learn: Events across services (observed holding trace)"
+
+[[case]]
+id = "events-invoice-no-delivery"
+rule = "InvoiceWithinFiveMinutes"
+statement = "A saved order with no invoice by the five-minute deadline violates the delivery requirement."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-no-delivery.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 10
+expect_verdict = "violation"
+serves = "Learn: Events across services (missed-invoice trace)"
+
+[[case]]
+id = "events-invoice-wrong-order"
+rule = "InvoiceWithinFiveMinutes"
+statement = "An invoice for a different order must not satisfy the five-minute deadline for the saved order."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-wrong-order.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "staged"
+expect_exit = 0
+ready_exit = 10
+waits_on = "PLAT-1743"
+why = "The current temporal formula settles on any invoice event, so an invoice for order 4712 falsely satisfies the saved order 4711 deadline."
+needs = "correlate the invoice event with the saved-order trigger"
+serves = "Event delivery (staged wrong-order trace; not linked from the landing card)"
+
+[[case]]
 id = "channels-object-payload"
 rule = ""
 statement = "The payload of a channel is a message type, and an object type is refused."

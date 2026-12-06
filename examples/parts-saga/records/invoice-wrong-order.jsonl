@@ -1,0 +1,4 @@
+{"observation":{"sample":{"order":{"integer":"4711"},"invoice_order":{"integer":"0"},"saved":{"boolean":true},"invoiced":{"boolean":false}}},"stamp":0}
+{"observation":{"sample":{"order":{"integer":"4711"},"invoice_order":{"integer":"4712"},"saved":{"boolean":false},"invoiced":{"boolean":true}}},"stamp":299000}
+{"progress":{"watermark":300001,"completeness":{"complete":{"through":300001}},"scope":"closed","execution":"closed"}}
+{"end":true}

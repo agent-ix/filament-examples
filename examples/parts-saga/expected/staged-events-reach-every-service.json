@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "basis": "unsettled",
+      "category": "pending",
+      "clause": "InvoiceWithinFiveMinutes",
+      "disposition": {
+        "category": "pending",
+        "stage": "evaluate",
+        "temporal": {
+          "deadline": 300000,
+          "kind": "pending-window",
+          "position": 0
+        }
+      },
+      "format": "filament.monitor-event/1",
+      "position": 0,
+      "record": 0,
+      "settled": false
+    }
+  ],
+  "summary": {
+    "clauses": [
+      {
+        "basis": "unsettled",
+        "category": "pending",
+        "clause": "InvoiceWithinFiveMinutes",
+        "disposition": {
+          "category": "pending",
+          "stage": "evaluate",
+          "temporal": {
+            "deadline": 300000,
+            "kind": "pending-window",
+            "position": 0
+          }
+        },
+        "settled": false,
+        "settlement": {
+          "step": "2",
+          "trigger": "finish"
+        }
+      }
+    ],
+    "format": "filament.monitor-summary/1",
+    "ledger": {
+      "entries": [
+        {
+          "binding": {
+            "clause": "{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"each\",\"trigger\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"e\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"1\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},\"guard\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"e\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"1\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]},\"saved\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]},\"invoiced\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]},\"order\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"2147483647\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"2147483647\"]}]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"Delivery\"]},\"invoice_order\",\"query\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"2147483647\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"2147483647\"]}]},\"filament.op.integer.eq\",\"binary\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.boolean.and\",\"binary\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.eventually\",\"steps:0..300000\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:parts-saga/events-invoice-within-five-minutes\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+            "clock": "plant-ms",
+            "occurrence": 0,
+            "package": "example:parts-saga/events-invoice-within-five-minutes",
+            "profile": "filament.temporal.timestamped-event.finite-window/v1"
+          },
+          "completeness": {
+            "complete": {
+              "through": 0
+            }
+          },
+          "covered": [
+            {
+              "fingerprint": "sha256:bc374ada244353b5c74d2cf0e4ba9a0a59d067509b7423ec4fe33a7f4bcaa46c",
+              "identity": "13:record-sample1:0",
+              "stamp": 0
+            }
+          ],
+          "execution": "open",
+          "scope": "open",
+          "watermark": 0
+        }
+      ],
+      "format": "filament.progress-ledger/1"
+    },
+    "records": 2,
+    "refused": 0
+  }
+}

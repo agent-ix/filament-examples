@@ -27,7 +27,7 @@ The table lists each system with the number of cases that run today and the numb
 | [engines](examples/engines) | Language | 49 | 4 |
 | [shop](examples/shop) | Shop | 163 | 2 |
 | [architecture](examples/architecture) | Enterprise | 52 | 2 |
-| [parts-saga](examples/parts-saga) | Distributed | 30 | 2 |
+| [parts-saga](examples/parts-saga) | Distributed | 32 | 3 |
 | [cell](examples/cell) | Safety | 15 | 0 |
 | [rover](examples/rover) | Safety | 76 | 3 |
 | [run-inputs](examples/run-inputs) | Language | 32 | 0 |
