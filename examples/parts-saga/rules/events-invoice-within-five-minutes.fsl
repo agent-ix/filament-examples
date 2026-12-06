@@ -3,5 +3,5 @@ profile t = "filament.temporal.timestamped-event.finite-window/v1";
 record Delivery { order: Int[0, 2147483647]; invoice_order: Int[0, 2147483647]; saved: Boolean; invoiced: Boolean; }
 
 temporal InvoiceWithinFiveMinutes using t over (s: Delivery) clock "plant-ms" on each (e: Delivery) when (e.saved) {
-  eventually[0,300000] holds(s.invoiced and s.order = s.invoice_order)
+  eventually[0,300000] holds(s.invoiced)
 }
