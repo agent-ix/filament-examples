@@ -178,8 +178,8 @@
           }
         },
         "extent": {
-          "classification": "unbounded",
-          "finite_bound_available": false
+          "bounds": [],
+          "classification": "bounded"
         },
         "kind": "schedulability",
         "request_index": 0
@@ -365,8 +365,8 @@
           }
         },
         "extent": {
-          "classification": "unbounded",
-          "finite_bound_available": false
+          "bounds": [],
+          "classification": "bounded"
         },
         "kind": "schedulability",
         "request_index": 1

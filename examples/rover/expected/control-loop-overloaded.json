@@ -1,0 +1,446 @@
+{
+  "category": "violation",
+  "last_stage": "S7",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "limits": {
+          "max_demand_points": 1048576
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "category": "violation",
+      "claim_name": "ControlFp",
+      "counterexample": {
+        "backend": "en-7",
+        "counterexample": {
+          "analysis": "fixed-priority",
+          "claim": "ControlFp",
+          "miss": {
+            "bound": {
+              "denominator": "1",
+              "numerator": "50",
+              "type": "rational"
+            },
+            "iterates": [
+              {
+                "denominator": "1",
+                "numerator": "15",
+                "type": "rational"
+              },
+              {
+                "denominator": "1",
+                "numerator": "31",
+                "type": "rational"
+              },
+              {
+                "denominator": "1",
+                "numerator": "47",
+                "type": "rational"
+              },
+              {
+                "denominator": "1",
+                "numerator": "61",
+                "type": "rational"
+              }
+            ],
+            "job": "0",
+            "kind": "response",
+            "response": {
+              "denominator": "1",
+              "numerator": "61",
+              "type": "rational"
+            },
+            "task": "planner"
+          },
+          "type": "schedulability-miss",
+          "unit": "ms"
+        },
+        "request_index": 0
+      },
+      "record": {
+        "backend": "en-7",
+        "cause": null,
+        "result": "refuted",
+        "settled_by": "result"
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-7"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example:rover/control-loop-overloaded",
+            "path": [
+              "claim",
+              "schedulability",
+              "kind",
+              "schedulable",
+              "policy",
+              "fixed-priority",
+              "task",
+              "bound",
+              "tasks",
+              "task",
+              "name",
+              "fusion",
+              "arrival",
+              "periodic",
+              "period",
+              "10/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "10/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "2/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "1",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              },
+              "task",
+              "name",
+              "planner",
+              "arrival",
+              "periodic",
+              "period",
+              "50/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "50/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "15/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "3",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              },
+              "task",
+              "name",
+              "stopMonitor",
+              "arrival",
+              "periodic",
+              "period",
+              "20/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "20/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "12/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "2",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              }
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "bounds": [],
+          "classification": "bounded"
+        },
+        "kind": "schedulability",
+        "request_index": 0
+      },
+      "request_index": 0
+    },
+    {
+      "accounting": {
+        "limits": {
+          "max_demand_points": 1048576
+        },
+        "request_index": 1,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "category": "violation",
+      "claim_name": "StopMonitorFast",
+      "counterexample": {
+        "backend": "en-7",
+        "counterexample": {
+          "analysis": "fixed-priority",
+          "claim": "StopMonitorFast",
+          "miss": {
+            "bound": {
+              "denominator": "1",
+              "numerator": "10",
+              "type": "rational"
+            },
+            "iterates": [
+              {
+                "denominator": "1",
+                "numerator": "12",
+                "type": "rational"
+              }
+            ],
+            "job": "0",
+            "kind": "response",
+            "response": {
+              "denominator": "1",
+              "numerator": "12",
+              "type": "rational"
+            },
+            "task": "stopMonitor"
+          },
+          "type": "schedulability-miss",
+          "unit": "ms"
+        },
+        "request_index": 1
+      },
+      "record": {
+        "backend": "en-7",
+        "cause": null,
+        "result": "refuted",
+        "settled_by": "result"
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-7"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example:rover/control-loop-overloaded",
+            "path": [
+              "claim",
+              "schedulability",
+              "kind",
+              "response",
+              "policy",
+              "fixed-priority",
+              "task",
+              "stopMonitor",
+              "bound",
+              "10/1",
+              {
+                "node": 5
+              },
+              "tasks",
+              "task",
+              "name",
+              "fusion",
+              "arrival",
+              "periodic",
+              "period",
+              "10/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "10/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "2/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "1",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              },
+              "task",
+              "name",
+              "planner",
+              "arrival",
+              "periodic",
+              "period",
+              "50/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "50/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "15/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "3",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              },
+              "task",
+              "name",
+              "stopMonitor",
+              "arrival",
+              "periodic",
+              "period",
+              "20/1",
+              {
+                "node": 5
+              },
+              "deadline",
+              "20/1",
+              {
+                "node": 5
+              },
+              "bcet",
+              "0/1",
+              {
+                "node": 5
+              },
+              "wcet",
+              "12/1",
+              {
+                "node": 5
+              },
+              "wcet_hi",
+              "criticality",
+              "lo",
+              "priority",
+              "2",
+              "jitter",
+              "0/1",
+              {
+                "node": 5
+              },
+              "blocking",
+              "0/1",
+              {
+                "node": 5
+              }
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "bounds": [],
+          "classification": "bounded"
+        },
+        "kind": "schedulability",
+        "request_index": 1
+      },
+      "request_index": 1
+    }
+  ]
+}
