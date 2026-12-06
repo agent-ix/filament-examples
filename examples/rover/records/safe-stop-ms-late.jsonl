@@ -1,0 +1,6 @@
+{"observation":{"sample":{"lidarOk":{"boolean":false},"stopped":{"boolean":false}}},"stamp":0}
+{"observation":{"sample":{"lidarOk":{"boolean":false},"stopped":{"boolean":false}}},"stamp":100}
+{"observation":{"sample":{"lidarOk":{"boolean":false},"stopped":{"boolean":false}}},"stamp":200}
+{"observation":{"sample":{"lidarOk":{"boolean":false},"stopped":{"boolean":true}}},"stamp":201}
+{"progress":{"watermark":201,"completeness":{"complete":{"through":201}},"scope":"closed","execution":"closed"}}
+{"end":true}

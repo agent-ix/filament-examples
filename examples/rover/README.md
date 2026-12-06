@@ -133,3 +133,13 @@ These cases are staged until the language supports them.
 The step rule also runs on a live feed: `staged-safe-stop-monitor` watches a feed in which the rover stops in time and stays pending, since a rule that must hold always is never settled by a finite feed, and `safe-stop-monitor-late` watches a feed in which the rover is still driving three steps after the lidar was lost, a violation.
 
 `example.toml` records the exact reason and ticket for each.
+
+## Check a 200 ms deadline and the control tasks
+
+The [control-loop timing tutorial](../../tutorials/control-loop-timing/steps.md) checks one lidar-loss episode using the record model in [safe-stop-ms.fsl](rules/safe-stop-ms.fsl). The `rover-ms` clock role is configured with timestamp unit `ms`. The paired traces differ only in whether the rover is stopped at 200 ms: stopping exactly there holds, while first stopping at 201 ms violates the deadline.
+
+The same readings run through the native incremental monitor. A producer test keeps its input open and waits for the monitor's pending event before sending the rest. This exercises the real CLI stream, using reproducible test inputs.
+
+The existing control task set proves `ControlFp` and `StopMonitorFast`. Increasing only the stop monitor's worst-case execution time from 3 ms to 12 ms refutes both claims. The analysis depends on the declared scheduling assumptions and execution bounds.
+
+From the repository root, run `make tutorial-control-loop-timing-test FSL=/absolute/path/to/fsl`. It checks six recorded cases for drift and runs the exact trace, monitor, scheduling and live-producer assertions. The steps record the tool versions used. [Read the tutorial](https://docs.agent-ix.ai/fsl/learn/control-loop-timing/).

@@ -1,0 +1,38 @@
+{
+  "format": "native-monitor/1",
+  "request": {
+    "models": [],
+    "program": {
+      "source": {
+        "file": "../rules/safe-stop-ms.fsl",
+        "authority": "example",
+        "identity": "example:rover/safe-stop-ms",
+        "document": "safestopms",
+        "formal_revision": 1
+      }
+    },
+    "clocks": {
+      "rover-ms": {
+        "kind": "timestamped_event",
+        "timestamp_unit": "ms"
+      }
+    },
+    "clauses": [
+      {
+        "name": "SafeStopWithin200ms"
+      }
+    ],
+    "trace": {
+      "kind": "timestamped",
+      "lower_boundary": "authoritative-origin",
+      "binding": {
+        "profile": "filament.temporal.timestamped-event.finite-window/v1",
+        "clock": "rover-ms",
+        "parameters": {
+          "kind": "timestamped_event",
+          "timestamp_unit": "ms"
+        }
+      }
+    }
+  }
+}
