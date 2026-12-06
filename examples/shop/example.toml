@@ -268,6 +268,20 @@ expect_verdict = "violated"
 serves = "Landing card U3"
 
 [[case]]
+id = "staged-two-people-event-log"
+rule = "TwoPeople"
+statement = "The second approver of a refund is a different person; today this check runs on a snapshot, not an event log."
+file = "rules/orders.fsl"
+command = "monitor requests/two-people-ok.json --input ../rover/records/safe-stop-late-feed.jsonl"
+status = "staged"
+expect_exit = 20
+ready_exit = 0
+waits_on = "PLAT-1739"
+why = "The monitor route rejects the snapshot request with exit 20 because it reads native-monitor/1, not native-run/1; no runnable case evaluates a separation-of-duties event log or reports a telemetry gap as incomplete."
+needs = "evaluate the separation-of-duties rule over a recorded event log and return incomplete for a telemetry gap"
+serves = "Learn: trace evidence (staged until event-log evaluation runs)"
+
+[[case]]
 id = "refund-small"
 rule = "RefundApproval"
 statement = "Refunds over $500 need a second approver."

@@ -69,13 +69,16 @@ serves = "Learn L6 (knowledge of roles)"
 [[case]]
 id = "staged-saga-compensation"
 rule = ""
-statement = "A job finishes within 120 seconds, and scrapping a part releases its machine."
+statement = "The timed protocol and compensation step compile; this case does not execute a deadline or compensation end to end."
 file = "rules/part-flow.fsl"
 command = "compile requests/staged-saga-compensation.json"
-status = "running"
+status = "staged"
 expect_exit = 0
-expect_verdict = "holds"
-serves = "Learn L6; landing tab Choreographies; cards U4, U7"
+ready_exit = 10
+waits_on = "PLAT-1738"
+why = "Today the driver compiles the timed protocol but has no runnable end-to-end case showing a missed deadline and the compensation result."
+needs = "execute a timed process through a deadline miss and publish its compensation outcome"
+serves = "Learn: process steps (staged until end-to-end execution runs)"
 
 [[case]]
 id = "staged-saga-deadlock-free"
@@ -84,11 +87,11 @@ statement = "Every job ends assembled, scrapped or given up."
 file = "rules/part-flow-untimed.fsl"
 command = "analyze requests/analyze/saga-deadlock-free.json"
 status = "staged"
-expect_exit = 10
+expect_exit = 20
 ready_exit = 0
-waits_on = "QSL-2761"
-why = "With part and attempt fields declared PartId and Count the unbounded-extent refusal is gone: PartFlow analysis explores and refutes deadlock-freedom, the thread blocked at Main/Reserved (cause constraint); the case expects proved."
-needs = "deadlock-freedom analysis of the saga protocol"
+waits_on = "PLAT-1738"
+why = "The current request is refused because selected-function replay needs a caller-selected invocation DocumentRef (exit 20); the protocol deadlock analysis does not run."
+needs = "provide the invocation binding and record the protocol deadlock-freedom result"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
 [[case]]

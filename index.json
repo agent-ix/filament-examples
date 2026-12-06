@@ -12690,20 +12690,20 @@
     {
       "system": "lock",
       "case": "staged-two-locks-deadlock",
-      "status": "running",
+      "status": "staged",
       "rule": null,
       "statement": "Two processes that take two locks in opposite orders can reach a state where neither can move.",
       "rule_file": "examples/lock/rules/model-subjects/two-locks.fsl",
       "data_files": [],
       "request_file": "examples/lock/requests/staged-two-locks-deadlock.json",
       "expected_file": "examples/lock/expected/staged-two-locks-deadlock.json",
-      "verdict": "six unsupported operation-contract items; derived deadlock-freedom refuted",
+      "verdict": null,
       "exit": 21,
-      "ready_exit": null,
+      "ready_exit": 0,
       "engine": "model-checking",
       "clock": null,
-      "waits_on": null,
-      "needs": null
+      "waits_on": "PLAT-1740",
+      "needs": "analyze a finite lock population and return the deadlocking schedule"
     },
     {
       "system": "lock",
@@ -18708,20 +18708,20 @@
     {
       "system": "parts-saga",
       "case": "staged-saga-compensation",
-      "status": "running",
+      "status": "staged",
       "rule": null,
-      "statement": "A job finishes within 120 seconds, and scrapping a part releases its machine.",
+      "statement": "The timed protocol and compensation step compile; this case does not execute a deadline or compensation end to end.",
       "rule_file": "examples/parts-saga/rules/part-flow.fsl",
       "data_files": [],
       "request_file": "examples/parts-saga/requests/staged-saga-compensation.json",
       "expected_file": "examples/parts-saga/expected/staged-saga-compensation.json",
-      "verdict": "holds",
+      "verdict": null,
       "exit": 0,
-      "ready_exit": null,
+      "ready_exit": 10,
       "engine": null,
       "clock": null,
-      "waits_on": null,
-      "needs": null
+      "waits_on": "PLAT-1738",
+      "needs": "execute a timed process through a deadline miss and publish its compensation outcome"
     },
     {
       "system": "parts-saga",
@@ -18734,12 +18734,12 @@
       "request_file": "examples/parts-saga/requests/analyze/saga-deadlock-free.json",
       "expected_file": "examples/parts-saga/expected/staged-saga-deadlock-free.json",
       "verdict": null,
-      "exit": 10,
+      "exit": 20,
       "ready_exit": 0,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-2761",
-      "needs": "deadlock-freedom analysis of the saga protocol"
+      "waits_on": "PLAT-1738",
+      "needs": "provide the invocation binding and record the protocol deadlock-freedom result"
     },
     {
       "system": "parts-saga",
@@ -21824,6 +21824,26 @@
       "clock": null,
       "waits_on": null,
       "needs": null
+    },
+    {
+      "system": "shop",
+      "case": "staged-two-people-event-log",
+      "status": "staged",
+      "rule": "TwoPeople",
+      "statement": "The second approver of a refund is a different person; today this check runs on a snapshot, not an event log.",
+      "rule_file": "examples/shop/rules/orders.fsl",
+      "data_files": [
+        "examples/shop/data/two-approvers.json"
+      ],
+      "request_file": "examples/shop/requests/two-people-ok.json",
+      "expected_file": "examples/shop/expected/staged-two-people-event-log.json",
+      "verdict": null,
+      "exit": 20,
+      "ready_exit": 0,
+      "engine": null,
+      "clock": null,
+      "waits_on": "PLAT-1739",
+      "needs": "evaluate the separation-of-duties rule over a recorded event log and return incomplete for a telemetry gap"
     },
     {
       "system": "shop",

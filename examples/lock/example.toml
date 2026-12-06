@@ -122,9 +122,12 @@ statement = "Two processes that take two locks in opposite orders can reach a st
 file = "rules/model-subjects/two-locks.fsl"
 command = "analyze requests/staged-two-locks-deadlock.json"
 engine = "model-checking"
-status = "running"
+status = "staged"
 expect_exit = 21
-expect_verdict = "six unsupported operation-contract items; derived deadlock-freedom refuted"
+ready_exit = 0
+waits_on = "PLAT-1740"
+why = "Analyze reports requires-bound for six operation-contract items over the unbounded lock population (exit 21); the derived deadlock check does produce a counterexample, but the overall result remains unsupported."
+needs = "analyze a finite lock population and return the deadlocking schedule"
 serves = "Model checking reference (model subjects)"
 
 [[case]]

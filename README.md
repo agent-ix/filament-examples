@@ -25,13 +25,13 @@ The table lists each system with the number of cases that run today and the numb
 | [docs-values](examples/docs-values) | Language | 15 | 0 |
 | [language-values](examples/language-values) | Language | 44 | 0 |
 | [engines](examples/engines) | Language | 49 | 4 |
-| [shop](examples/shop) | Shop | 160 | 1 |
+| [shop](examples/shop) | Shop | 160 | 2 |
 | [architecture](examples/architecture) | Enterprise | 52 | 2 |
-| [parts-saga](examples/parts-saga) | Distributed | 31 | 1 |
+| [parts-saga](examples/parts-saga) | Distributed | 30 | 2 |
 | [cell](examples/cell) | Safety | 15 | 0 |
 | [rover](examples/rover) | Safety | 69 | 4 |
 | [run-inputs](examples/run-inputs) | Language | 32 | 0 |
-| [lock](examples/lock) | Safety | 26 | 0 |
+| [lock](examples/lock) | Safety | 25 | 1 |
 | [plant](examples/plant) | Safety | 8 | 0 |
 | [library](examples/library) | Shop | 6 | 0 |
 

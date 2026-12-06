@@ -1,0 +1,2 @@
+run: success (exit 0) at stage execution
+item 0: tested (success) clause ServingThroughout

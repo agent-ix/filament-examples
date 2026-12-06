@@ -4,14 +4,22 @@ include config.mk
 NODE ?= node
 RUN = $(FSL_EXAMPLES)
 
-.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test
+.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
 	$(NODE) tools/steps.mjs run tutorials/write-a-model/steps.md --host --copy .
 tutorial-business-rules-test:
 	$(NODE) tools/steps.mjs run tutorials/business-rules/steps.md --host --copy examples/shop
+tutorial-process-steps-test:
+	$(NODE) tools/steps.mjs run tutorials/process-steps/steps.md --host --copy examples/parts-saga --expected tutorials/process-steps/expected
+tutorial-trace-evidence-test:
+	$(NODE) tools/steps.mjs run tutorials/trace-evidence/steps.md --host --copy examples/rover --expected tutorials/trace-evidence/expected
+tutorial-check-a-design-test:
+	$(NODE) tools/steps.mjs run tutorials/check-a-design/steps.md --host --copy examples/architecture --expected tutorials/check-a-design/expected
+tutorial-check-a-rollout-plan-test:
+	$(NODE) tools/steps.mjs run tutorials/check-a-rollout-plan/steps.md --host --copy examples/architecture --expected tutorials/check-a-rollout-plan/expected
 
 .PHONY: tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-interlocks-drift tutorial-pump-and-valve-drift
 tutorial-interlocks-test: tutorial-interlocks-drift
