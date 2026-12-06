@@ -125,8 +125,8 @@ engine = "model-checking"
 status = "staged"
 expect_exit = 21
 ready_exit = 0
-waits_on = "QSL-4278"
-why = "The current analyze route reports requires-bound for the unbounded lock population, so this case does not claim a checked interleaving or deadlock counterexample."
+waits_on = "PLAT-1740"
+why = "Analyze reports requires-bound for six operation-contract items over the unbounded lock population (exit 21); the derived deadlock check does produce a counterexample, but the overall result remains unsupported."
 needs = "analyze a finite lock population and return the deadlocking schedule"
 serves = "Model checking reference (model subjects)"
 
