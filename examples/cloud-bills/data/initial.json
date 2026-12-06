@@ -9,8 +9,8 @@
   },
   "observation": "current",
   "anchor": {
-    "kind": "handler",
-    "name": "initial"
+    "kind": "initialization",
+    "name": "start"
   },
   "populations": [
     {

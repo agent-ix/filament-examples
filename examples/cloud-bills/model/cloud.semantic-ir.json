@@ -251,8 +251,8 @@
           "name": "scale",
           "params": [
             {
-              "identity": "ix://example/cloud-bills/Cluster/scale/count",
-              "name": "count",
+              "identity": "ix://example/cloud-bills/Cluster/scale/n",
+              "name": "n",
               "typeRef": "ix://example/cloud-bills/ReplicaCount",
               "presence": "required",
               "nullable": false,
@@ -265,10 +265,10 @@
               },
               "origin": {
                 "generated": {
-                  "generatorIdentity": "ix://example/cloud-bills/Cluster/scale/count",
+                  "generatorIdentity": "ix://example/cloud-bills/Cluster/scale/n",
                   "generatorVersion": "1.0.0",
                   "inputIdentities": [
-                    "ix://example/cloud-bills/Cluster/scale/count"
+                    "ix://example/cloud-bills/Cluster/scale/n"
                   ]
                 }
               }
