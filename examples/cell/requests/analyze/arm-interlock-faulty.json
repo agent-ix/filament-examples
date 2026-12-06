@@ -1,0 +1,36 @@
+{
+  "format": "native-analyze/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../../model/cell-interlock.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cell/interlock-model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../../rules/model-checking/arm-interlock-faulty.fsl",
+        "authority": "example",
+        "identity": "example:cell/arm-interlock-faulty",
+        "document": "arm-interlock-faulty",
+        "formal_revision": 1
+      }
+    },
+    "documents": [
+      {
+        "file": "../../data/interlock-idle.json"
+      }
+    ],
+    "items": [
+      {
+        "claim": "ArmOutsideWhileCycling"
+      }
+    ]
+  }
+}

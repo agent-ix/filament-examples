@@ -12,7 +12,7 @@ command = "run requests/pump-open-valve.json"
 status = "running"
 expect_exit = 0
 expect_verdict = "holds"
-serves = "Landing card: pump and valve logic; tutorial: industrial interlocks"
+serves = "Landing card: pump and valve logic; tutorial: pump and valve"
 
 [[case]]
 id = "pump-closed-valve"
@@ -23,7 +23,7 @@ command = "run requests/pump-closed-valve.json"
 status = "running"
 expect_exit = 10
 expect_verdict = "violated"
-serves = "Landing card: pump and valve logic; tutorial: industrial interlocks"
+serves = "Landing card: pump and valve logic; tutorial: pump and valve"
 
 [[case]]
 id = "pump-off-valve-closed"
@@ -79,7 +79,7 @@ engine = "model-checking"
 status = "running"
 expect_exit = 0
 expect_verdict = "holds"
-serves = "Landing card: pump and valve logic; tutorial: industrial interlocks"
+serves = "Landing card: pump and valve logic; tutorial: pump and valve"
 
 [[case]]
 id = "close-unguarded"
@@ -91,4 +91,4 @@ engine = "model-checking"
 status = "running"
 expect_exit = 10
 expect_verdict = "violated"
-serves = "Landing card: pump and valve logic; tutorial: industrial interlocks"
+serves = "Landing card: pump and valve logic; tutorial: pump and valve"

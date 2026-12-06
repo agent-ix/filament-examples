@@ -5,7 +5,7 @@ NODE ?= node
 RUN = $(FSL_EXAMPLES)
 
 .PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
@@ -20,6 +20,16 @@ tutorial-check-a-design-test:
 	$(NODE) tools/steps.mjs run tutorials/check-a-design/steps.md --host --copy examples/architecture --expected tutorials/check-a-design/expected
 tutorial-check-a-rollout-plan-test:
 	$(NODE) tools/steps.mjs run tutorials/check-a-rollout-plan/steps.md --host --copy examples/architecture --expected tutorials/check-a-rollout-plan/expected
+
+.PHONY: tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-interlocks-drift tutorial-pump-and-valve-drift
+tutorial-interlocks-test: tutorial-interlocks-drift
+	$(NODE) tools/steps.mjs run tutorials/interlocks/steps.md --host --copy examples/cell
+tutorial-pump-and-valve-test: tutorial-pump-and-valve-drift
+	$(NODE) tools/steps.mjs run tutorials/pump-and-valve/steps.md --host --copy examples/plant
+tutorial-interlocks-drift:
+	@$(RUN) check examples/cell --case cell/arm-interlock --case cell/arm-interlock-faulty
+tutorial-pump-and-valve-drift:
+	@$(RUN) check examples/plant --case plant/pump-open-valve --case plant/pump-closed-valve --case plant/level-below-limit --case plant/level-at-limit --case plant/close-guarded --case plant/close-unguarded
 
 .PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
 check:
@@ -43,6 +53,7 @@ models:
 	$(NODE) tools/model.mjs tools/models/architecture.mjs examples/architecture/model/architecture.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/parts.mjs examples/parts-saga/model/parts-saga.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/cell.mjs examples/cell/model/cell.semantic-ir.json
+	$(NODE) tools/model.mjs tools/models/cell-interlock.mjs examples/cell/model/cell-interlock.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/plant.mjs examples/plant/model/plant.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/plant-line.mjs examples/plant/model/plant-line.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/rover.mjs examples/rover/model/rover.semantic-ir.json

@@ -62,4 +62,16 @@ exit 10
 ```
 <!-- /output -->
 
-All twelve cases run today, and none is staged.
+## Check every ordering of arm entry and press startup
+
+The separate [cell interlock model](model/cell-interlock.semantic-ir.json) has one cell with Boolean fields `armInside` and `cycling`. The operations `enterArm`, `leaveArm`, `startCycle` and `stopCycle` each update one field. Initially both fields are false.
+
+[The guarded controller](rules/model-checking/arm-interlock.fsl) permits arm entry only while the press is stopped and press startup only while the arm is outside. `ArmOutsideWhileCycling` is proved exhaustively. [The faulty controller](rules/model-checking/arm-interlock-faulty.fsl) removes the stopped-press entry guard. Its replayed counterexample is `startCycle` followed by `enterArm`.
+
+Run both requests and check their recorded results from the repository root:
+
+```sh
+make tutorial-interlocks-test FSL=/absolute/path/to/fsl
+```
+
+The [executable tutorial](../../tutorials/interlocks/steps.md) records the tool revision and asserts the proof and replay. [Run this example in the tutorial](https://docs.agent-ix.ai/fsl/learn/interlocks/).
