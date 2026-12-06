@@ -1,0 +1,45 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/cloud.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cloud-bills/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/capacity.fsl",
+        "authority": "example",
+        "identity": "example:cloud-bills/rules",
+        "document": "rules",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "clause": {
+          "name": "CapacityAboveLoad",
+          "observation": "current",
+          "self": {
+            "population": "ix://example/cloud-bills/clusters",
+            "key": "web"
+          },
+          "anchor": {
+            "kind": "handler",
+            "name": "validate"
+          }
+        }
+      },
+      "observations": {
+        "current": "../data/peak.json"
+      }
+    }
+  }
+}

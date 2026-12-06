@@ -13,6 +13,14 @@ tutorial-write-model-test:
 tutorial-business-rules-test:
 	$(NODE) tools/steps.mjs run tutorials/business-rules/steps.md --host --copy examples/shop
 
+.PHONY: tutorial-robot-routes-test tutorial-cloud-bills-test tutorial-robots-never-collide-test
+tutorial-robot-routes-test:
+	$(NODE) tools/steps.mjs run tutorials/robot-routes/steps.md --host --copy examples/robot-routes
+tutorial-cloud-bills-test:
+	$(NODE) tools/steps.mjs run tutorials/cloud-bills/steps.md --host --copy examples/cloud-bills
+tutorial-robots-never-collide-test:
+	$(NODE) tools/steps.mjs run tutorials/robots-never-collide/steps.md --host --copy examples/robot-routes
+
 .PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
 check:
 	@$(RUN) check

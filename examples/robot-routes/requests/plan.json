@@ -1,0 +1,32 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/fleet.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:robot-routes/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/routes.fsl",
+        "authority": "example",
+        "identity": "example:robot-routes/rules",
+        "document": "rules",
+        "formal_revision": 1
+      }
+    },
+    "synthesis": {
+      "declaration": "Swap",
+      "initial": "../data/initial.json",
+      "policy": [],
+      "deadline_ms": 20000
+    }
+  }
+}
