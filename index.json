@@ -21762,7 +21762,7 @@
       "status": "running",
       "rule": "totalMatchesExpected",
       "statement": "A two-item total fits Money after multiplying a Price by a whole quantity.",
-      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "rule_file": "examples/shop/rules/values/numbers/num-decimal.fsl",
       "data_files": [
         "examples/shop/data/outcomes-undefined-call.json"
       ],
@@ -21782,7 +21782,7 @@
       "status": "running",
       "rule": "totalMatchesWrongExpected",
       "statement": "The same typed total refutes a mismatched expected amount.",
-      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "rule_file": "examples/shop/rules/values/numbers/num-decimal.fsl",
       "data_files": [
         "examples/shop/data/outcomes-undefined-call.json"
       ],
@@ -21802,7 +21802,7 @@
       "status": "running",
       "rule": "inexactTotal",
       "statement": "Exact Money refuses a division whose result cannot be represented in cents.",
-      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "rule_file": "examples/shop/rules/values/numbers/num-decimal.fsl",
       "data_files": [
         "examples/shop/data/outcomes-undefined-call.json"
       ],
@@ -23221,10 +23221,12 @@
       "rule": "twoItems",
       "statement": "Two items of 19.99 cost 39.98.",
       "rule_file": "examples/shop/rules/values/numbers/num-decimal.fsl",
-      "data_files": [],
+      "data_files": [
+        "examples/shop/data/outcomes-undefined-call.json"
+      ],
       "request_file": "examples/shop/requests/values/numbers/num-decimal.json",
       "expected_file": "examples/shop/expected/num-decimal.json",
-      "verdict": "true",
+      "verdict": "holds",
       "exit": 0,
       "ready_exit": null,
       "engine": null,
