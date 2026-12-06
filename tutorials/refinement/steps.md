@@ -20,4 +20,4 @@ FSL explores the retrying client and checks its mapping to the single-charge spe
 "$FSL" analyze requests/analyze/client-charges-twice.json --format json
 ```
 
-The duplicate charge violates the specification. Both verdicts are recorded in the example manifest and checked for drift.
+The duplicate charge violates the specification. Its result records `replay.status` as `reproduced-with-evaluated-witness` and `replay.target.refinement` as `DuplicateChargesAgain`: FSL reran the counterexample and evaluated it against that refinement. Both verdicts are recorded in the example manifest and checked for drift.
