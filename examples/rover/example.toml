@@ -850,3 +850,66 @@ waits_on = "QSL-2158"
 why = "Analysis settles VoteAlmostNeverWrong unsupported with not-markov; it does not refute the probability claim."
 needs = "probability analysis of the rover workload"
 serves = "Learn L7 (probability): a missed claim"
+
+[[case]]
+id = "safe-stop-ms-in-time"
+rule = "SafeStopWithin200ms"
+statement = "After lidar loss the rover stops exactly at the inclusive 200 ms deadline."
+file = "rules/safe-stop-ms.fsl"
+command = "run requests/safe-stop-ms-in-time.json"
+engine = "timed"
+clock = "rover-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Timing guarantees tutorial; landing timing card and Time tab"
+
+[[case]]
+id = "safe-stop-ms-monitor-in-time"
+rule = "SafeStopWithin200ms"
+statement = "After lidar loss the rover stops exactly at the inclusive 200 ms deadline."
+file = "rules/safe-stop-ms.fsl"
+command = "monitor requests/safe-stop-ms-monitor-in-time.json --input records/safe-stop-ms-in-time.jsonl"
+engine = "timed"
+clock = "rover-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Timing guarantees tutorial; landing timing card and Time tab"
+
+[[case]]
+id = "safe-stop-ms-late"
+rule = "SafeStopWithin200ms"
+statement = "After lidar loss the rover stops at 201 ms, outside the closed 200 ms deadline."
+file = "rules/safe-stop-ms.fsl"
+command = "run requests/safe-stop-ms-late.json"
+engine = "timed"
+clock = "rover-ms"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Timing guarantees tutorial; landing timing card and Time tab"
+
+[[case]]
+id = "safe-stop-ms-monitor-late"
+rule = "SafeStopWithin200ms"
+statement = "After lidar loss the rover stops at 201 ms, outside the closed 200 ms deadline."
+file = "rules/safe-stop-ms.fsl"
+command = "monitor requests/safe-stop-ms-monitor-late.json --input records/safe-stop-ms-late.jsonl"
+engine = "timed"
+clock = "rover-ms"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Timing guarantees tutorial; landing timing card and Time tab"
+
+[[case]]
+id = "control-loop-overloaded"
+rule = "ControlFp"
+statement = "Increasing the stop monitor WCET from 3 ms to 12 ms makes the task set unschedulable and misses its 10 ms response bound."
+file = "rules/control-loop-overloaded.fsl"
+command = "analyze requests/analyze/control-loop-overloaded.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Timing guarantees tutorial; landing timing card"

@@ -5,7 +5,7 @@ NODE ?= node
 RUN = $(FSL_EXAMPLES)
 
 .PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
@@ -30,6 +30,12 @@ tutorial-interlocks-drift:
 	@$(RUN) check examples/cell --case cell/arm-interlock --case cell/arm-interlock-faulty
 tutorial-pump-and-valve-drift:
 	@$(RUN) check examples/plant --case plant/pump-open-valve --case plant/pump-closed-valve --case plant/level-below-limit --case plant/level-at-limit --case plant/close-guarded --case plant/close-unguarded
+
+.PHONY: tutorial-control-loop-timing-test tutorial-control-loop-timing-drift
+tutorial-control-loop-timing-test: tutorial-control-loop-timing-drift
+	$(NODE) tools/steps.mjs run tutorials/control-loop-timing/steps.md --host --copy examples/rover
+tutorial-control-loop-timing-drift:
+	@$(RUN) check examples/rover --case rover/safe-stop-ms-in-time --case rover/safe-stop-ms-late --case rover/safe-stop-ms-monitor-in-time --case rover/safe-stop-ms-monitor-late --case rover/staged-control-loop-schedulable --case rover/control-loop-overloaded
 
 .PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
 check:

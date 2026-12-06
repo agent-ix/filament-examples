@@ -1,0 +1,8 @@
+language "ix:native" edition "1-draft";
+profile t = "filament.temporal.timestamped-event.finite-window/v1";
+record RoverReading { lidarOk: Boolean; stopped: Boolean; }
+
+// The trace starts at the loss of lidar; timestamps are milliseconds.
+temporal SafeStopWithin200ms using t over (r: RoverReading) clock "rover-ms" on origin {
+  holds(not r.lidarOk) implies eventually[0,200] holds(r.stopped)
+}

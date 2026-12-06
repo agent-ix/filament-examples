@@ -1,0 +1,106 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [],
+    "program": {
+      "source": {
+        "file": "../rules/safe-stop-ms.fsl",
+        "authority": "example",
+        "identity": "example:rover/safe-stop-ms",
+        "document": "safestopms",
+        "formal_revision": 1
+      }
+    },
+    "clocks": {
+      "rover-ms": {
+        "kind": "timestamped_event",
+        "timestamp_unit": "ms"
+      }
+    },
+    "clause": {
+      "selection": {
+        "temporal": {
+          "name": "SafeStopWithin200ms",
+          "trace": {
+            "timestamped": {
+              "observations": [
+                {
+                  "position": {
+                    "sample": {
+                      "lidarOk": {
+                        "boolean": false
+                      },
+                      "stopped": {
+                        "boolean": false
+                      }
+                    }
+                  },
+                  "stamp": 0
+                },
+                {
+                  "position": {
+                    "sample": {
+                      "lidarOk": {
+                        "boolean": false
+                      },
+                      "stopped": {
+                        "boolean": false
+                      }
+                    }
+                  },
+                  "stamp": 100
+                },
+                {
+                  "position": {
+                    "sample": {
+                      "lidarOk": {
+                        "boolean": false
+                      },
+                      "stopped": {
+                        "boolean": false
+                      }
+                    }
+                  },
+                  "stamp": 200
+                },
+                {
+                  "position": {
+                    "sample": {
+                      "lidarOk": {
+                        "boolean": false
+                      },
+                      "stopped": {
+                        "boolean": true
+                      }
+                    }
+                  },
+                  "stamp": 201
+                }
+              ],
+              "progress": {
+                "watermark": 201,
+                "completeness": {
+                  "complete": {
+                    "through": 201
+                  }
+                },
+                "scope": "closed",
+                "execution": "closed"
+              },
+              "lower_boundary": "authoritative-origin",
+              "binding": {
+                "profile": "filament.temporal.timestamped-event.finite-window/v1",
+                "clock": "rover-ms",
+                "parameters": {
+                  "kind": "timestamped_event",
+                  "timestamp_unit": "ms"
+                }
+              }
+            }
+          }
+        }
+      },
+      "observations": {}
+    }
+  }
+}
