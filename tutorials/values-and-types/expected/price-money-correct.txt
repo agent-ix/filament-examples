@@ -1,0 +1,1 @@
+{"artifacts":[],"category":"success","diagnostics":[],"format":"filament-outcome/1","items":[{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"true"},"category":"success","cause":null,"clause":"totalMatchesExpected","request_index":0,"result":"tested"}],"last_stage":"S6a","operation":"monitor","result":null}

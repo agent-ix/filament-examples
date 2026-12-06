@@ -1,0 +1,24 @@
+{
+  "category": "refusal",
+  "last_stage": "S6a",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "unavailable",
+        "truth": null
+      },
+      "category": "refusal",
+      "cause": {
+        "code": "inexact_decimal",
+        "kind": "nonzero-discarded-digit"
+      },
+      "clause": "inexactTotal",
+      "request_index": 0,
+      "result": "declined"
+    }
+  ]
+}

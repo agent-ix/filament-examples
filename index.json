@@ -21758,6 +21758,66 @@
     },
     {
       "system": "shop",
+      "case": "price-money-correct",
+      "status": "running",
+      "rule": "totalMatchesExpected",
+      "statement": "A two-item total fits Money after multiplying a Price by a whole quantity.",
+      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "data_files": [
+        "examples/shop/data/outcomes-undefined-call.json"
+      ],
+      "request_file": "examples/shop/requests/values/numbers/price-money-correct.json",
+      "expected_file": "examples/shop/expected/price-money-correct.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "shop",
+      "case": "price-money-wrong-total",
+      "status": "running",
+      "rule": "totalMatchesWrongExpected",
+      "statement": "The same typed total refutes a mismatched expected amount.",
+      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "data_files": [
+        "examples/shop/data/outcomes-undefined-call.json"
+      ],
+      "request_file": "examples/shop/requests/values/numbers/price-money-wrong-total.json",
+      "expected_file": "examples/shop/expected/price-money-wrong-total.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "shop",
+      "case": "price-money-inexact",
+      "status": "running",
+      "rule": "inexactTotal",
+      "statement": "Exact Money refuses a division whose result cannot be represented in cents.",
+      "rule_file": "examples/shop/rules/values/numbers/price-money-tutorial.fsl",
+      "data_files": [
+        "examples/shop/data/outcomes-undefined-call.json"
+      ],
+      "request_file": "examples/shop/requests/values/numbers/price-money-inexact.json",
+      "expected_file": "examples/shop/expected/price-money-inexact.json",
+      "verdict": "refused: inexact_decimal",
+      "exit": 20,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "shop",
       "case": "values-too-narrow",
       "status": "running",
       "rule": null,

@@ -114,6 +114,39 @@ expect_verdict = "refused: argument outside Qty"
 serves = "Learn L2"
 
 [[case]]
+id = "price-money-correct"
+rule = "totalMatchesExpected"
+statement = "A two-item total fits Money after multiplying a Price by a whole quantity."
+file = "rules/values/numbers/price-money-tutorial.fsl"
+command = "run requests/values/numbers/price-money-correct.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Learn L1; Values and types"
+
+[[case]]
+id = "price-money-wrong-total"
+rule = "totalMatchesWrongExpected"
+statement = "The same typed total refutes a mismatched expected amount."
+file = "rules/values/numbers/price-money-tutorial.fsl"
+command = "run requests/values/numbers/price-money-wrong-total.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Values and types"
+
+[[case]]
+id = "price-money-inexact"
+rule = "inexactTotal"
+statement = "Exact Money refuses a division whose result cannot be represented in cents."
+file = "rules/values/numbers/price-money-tutorial.fsl"
+command = "run requests/values/numbers/price-money-inexact.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: inexact_decimal"
+serves = "Values and types"
+
+[[case]]
 id = "values-too-narrow"
 rule = ""
 statement = "A line total must fit its declared result type."
