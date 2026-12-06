@@ -1,0 +1,3 @@
+run: violation (exit 10) at stage execution
+item 0: refuted (violation) clause ServingThroughout
+  counterexample: {"fairness":[],"initial_state":null,"interval":null,"kind":"formula","loop":[{"document":{"authority":"example","identity":"ix://example/architecture/data/all-serving"}}],"over_binding":null,"prefix":[{"document":{"authority":"example","identity":"ix://example/architecture/data/all-serving"}},{"document":{"authority":"example","identity":"ix://example/architecture/data/two-at-a-time-1"}},{"document":{"authority":"example","identity":"ix://example/architecture/data/two-at-a-time-2"}}],"trace":"observed","trace_position":0}

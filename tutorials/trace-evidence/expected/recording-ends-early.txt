@@ -1,0 +1,2 @@
+run: pending (exit 0) at stage execution
+item 0: pending (pending) clause SafeStopWithin3Steps

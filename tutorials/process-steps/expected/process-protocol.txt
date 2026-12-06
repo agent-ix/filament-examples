@@ -1,0 +1,3 @@
+package: success (exit 0) at stage packaging
+produced: checked package (300569 bytes)
+nothing written: no --output option, output member or handoff member was given

@@ -12654,20 +12654,20 @@
     {
       "system": "lock",
       "case": "staged-two-locks-deadlock",
-      "status": "running",
+      "status": "staged",
       "rule": null,
       "statement": "Two processes that take two locks in opposite orders can reach a state where neither can move.",
       "rule_file": "examples/lock/rules/model-subjects/two-locks.fsl",
       "data_files": [],
       "request_file": "examples/lock/requests/staged-two-locks-deadlock.json",
       "expected_file": "examples/lock/expected/staged-two-locks-deadlock.json",
-      "verdict": "six unsupported operation-contract items; derived deadlock-freedom refuted",
+      "verdict": null,
       "exit": 21,
-      "ready_exit": null,
+      "ready_exit": 0,
       "engine": "model-checking",
       "clock": null,
-      "waits_on": null,
-      "needs": null
+      "waits_on": "QSL-4278",
+      "needs": "analyze a finite lock population and return the deadlocking schedule"
     },
     {
       "system": "lock",
