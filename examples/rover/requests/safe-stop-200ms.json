@@ -1,0 +1,84 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/rover.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:rover/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/timed-safe-stop.fsl",
+        "authority": "example",
+        "identity": "example:rover/timed-safe-stop",
+        "document": "timedsafestop",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "temporal": {
+          "name": "SafeStopWithin200msModelTime",
+          "trace": {
+            "timed": {
+              "prefix": [
+                {
+                  "position": "safe-stop-200ms-0",
+                  "stamp": "0"
+                },
+                {
+                  "position": "safe-stop-200ms-1",
+                  "stamp": "50"
+                },
+                {
+                  "position": "safe-stop-200ms-2",
+                  "stamp": "100"
+                },
+                {
+                  "position": "safe-stop-200ms-3",
+                  "stamp": "150"
+                },
+                {
+                  "position": "safe-stop-200ms-4",
+                  "stamp": "200"
+                },
+                {
+                  "position": "safe-stop-200ms-5",
+                  "stamp": "250"
+                }
+              ],
+              "loop": [
+                {
+                  "position": "safe-stop-200ms-5",
+                  "stamp": "300"
+                }
+              ],
+              "period": "50"
+            }
+          },
+          "over": {
+            "reference": {
+              "population": "ix://example/rover/rovers",
+              "key": "r1"
+            }
+          }
+        }
+      },
+      "observations": {
+        "safe-stop-200ms-0": "../data/safe-stop-200ms-0.json",
+        "safe-stop-200ms-1": "../data/safe-stop-200ms-1.json",
+        "safe-stop-200ms-2": "../data/safe-stop-200ms-2.json",
+        "safe-stop-200ms-3": "../data/safe-stop-200ms-3.json",
+        "safe-stop-200ms-4": "../data/safe-stop-200ms-4.json",
+        "safe-stop-200ms-5": "../data/safe-stop-200ms-5.json"
+      }
+    }
+  }
+}
