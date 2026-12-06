@@ -70,3 +70,7 @@ $FSL analyze requests/analyze/close-guarded.json --format json
 ```
 
 All eight cases run today, and none is staged.
+
+## Run the tutorial
+
+From the repository root, `make tutorial-pump-and-valve-test FSL=/absolute/path/to/fsl` checks the six tutorial cases for drift and runs their exact commands. The [executable steps](../../tutorials/pump-and-valve/steps.md) record the tool revision and assert the snapshot results, proof and replayed unsafe ordering. [Run this example in the tutorial](https://docs.agent-ix.ai/fsl/learn/pump-and-valve/).
