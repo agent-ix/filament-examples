@@ -1,0 +1,58 @@
+{
+  "category": "violation",
+  "last_stage": "S6a",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "decisive-counterexample",
+        "truth": "false"
+      },
+      "category": "violation",
+      "cause": null,
+      "clause": "NoSharedCell",
+      "request_index": 0,
+      "result": "refuted",
+      "witness": {
+        "deciding_element": {
+          "kind": "reference",
+          "object_identity": "bert",
+          "type": "[{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}]",
+          "universe": "{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}"
+        },
+        "index": 1,
+        "quantifier": {
+          "node_id": "{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"quantify\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"relation\",\"population\",\"ix://example/robot-routes/robots\"]},\"filament.op.model.all_instances\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},\"query\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"set\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"set\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]}]},\"r\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"1\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},\"filament.op.reference.eq\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"1\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},\"cell\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"variant_type\",\"ix://example/robot-routes/Cell\"]},{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"variant_type\",\"ix://example/robot-routes/Cell\"]}]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},\"cell\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"variant_type\",\"ix://example/robot-routes/Cell\"]},{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"variant_type\",\"ix://example/robot-routes/Cell\"]}]},\"filament.op.enum.ne\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.boolean.or\",\"binary\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.collection.forall\",\"quantify\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+          "ordinal": 0,
+          "role": "expression"
+        },
+        "value_path": {
+          "kind": "runtime_value",
+          "root": {
+            "observation": {
+              "authority": "example",
+              "identity": "ix://example/robot-routes/data/collision"
+            },
+            "subject": {
+              "occurrence": {
+                "node_id": "{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"relation\",\"population\",\"ix://example/robot-routes/robots\"]},\"filament.op.model.all_instances\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]},\"query\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"set\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]},{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"set\",{\"ordinal\":0,\"package\":\"example:robot-routes/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/robot-routes\",\"path\":[\"model\",\"object_type\",\"ix://example/robot-routes/Robot\"]}]}]}]}",
+                "ordinal": 1,
+                "role": "expression"
+              },
+              "tag": "built"
+            }
+          },
+          "steps": [
+            {
+              "index": 1,
+              "tag": "index"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

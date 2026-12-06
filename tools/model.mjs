@@ -14,7 +14,8 @@
 // }
 // field = "Cents" | "Boolean" | "Integer" | "Order" (reference) |
 //         { type, optional: true } | { type, many: [lower, upper], ordered, unique }
-// op = { params: { name: field }, modifies: ["field"], returns: "Boolean" }   (no returns: the operation has no result)
+// op = { params: { name: field }, modifies: ["field"], modifies_receiver: ["field"], returns: "Boolean" }
+// modifies grants writes on every object; modifies_receiver grants writes on self only.
 // relationships (on an object type) = [{ role, to, toRole, many: [lower, upper|null], ordered, unique }]
 import { writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
@@ -92,7 +93,10 @@ for (const [name, o] of Object.entries(d.objects ?? {})) {
         params: Object.entries(s.params ?? {}).map(([p, ps]) => member(`${name}/${op}`, p, ps)),
         ...(s.returns ? { returns: { typeRef: typeRef(s.returns), multiplicity: one, nullable: false } } : {}),
         pre: [], post: [], origin: gen(oid),
-        frame: { modifies: (s.modifies ?? []).map((f) => id(`${name}/${f}`)), creates: [], deletes: [] },
+        frame: {
+          modifies: (s.modifies ?? []).map((f) => id(`${name}/${f}`)), creates: [], deletes: [],
+          ...(s.modifies_receiver ? { modifies_receiver: s.modifies_receiver.map((f) => id(`${name}/${f}`)) } : {}),
+        },
       };
     }),
   });

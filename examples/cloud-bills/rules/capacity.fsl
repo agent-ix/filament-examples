@@ -9,7 +9,7 @@ post SetReplicas using v on Cloud::Cluster::scale {
   self.hour = pre(self.hour) + 1 and self.replicas = n
 }
 invariant CapacityAboveLoad using v on Cloud::Cluster at current {
-  self.hour = 0 or self.replicas * 50 >= load(self.hour)
+  self.hour = 0 or self.replicas * 50 * 5 >= load(self.hour) * 6
 }
 invariant MinimumReplicas using v on Cloud::Cluster at current { self.replicas >= 2 }
 type ScheduleLengths = Int[0, 2];

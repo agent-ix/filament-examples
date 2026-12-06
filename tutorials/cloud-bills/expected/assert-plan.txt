@@ -1,0 +1,1 @@
+optimal: $0.60; replicas 2,4; capacity and floor hold; replay reproduced; certificate accepted

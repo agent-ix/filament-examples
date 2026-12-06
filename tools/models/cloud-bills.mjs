@@ -4,7 +4,7 @@ export default {
   objects: {
     Cluster: {
       fields: { hour: "Hour", replicas: "ReplicaCount" },
-      ops: { scale: { params: { n: "ReplicaCount" }, modifies: ["hour", "replicas"] } },
+      ops: { scale: { params: { n: "ReplicaCount" }, modifies_receiver: ["hour", "replicas"] } },
     },
   },
   populations: { clusters: ["Cluster"] },

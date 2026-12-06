@@ -4,7 +4,7 @@ export default {
   objects: {
     Robot: {
       fields: { cell: "Cell", target: "Cell" },
-      ops: { move: { params: { destination: "Cell" }, modifies: ["cell"] } },
+      ops: { move: { params: { destination: "Cell" }, modifies_receiver: ["cell"] } },
     },
   },
   populations: { robots: ["Robot"] },

@@ -241,11 +241,12 @@
             }
           },
           "frame": {
-            "modifies": [
-              "ix://example/robot-routes/Robot/cell"
-            ],
+            "modifies": [],
             "creates": [],
-            "deletes": []
+            "deletes": [],
+            "modifies_receiver": [
+              "ix://example/robot-routes/Robot/cell"
+            ]
           }
         }
       ]

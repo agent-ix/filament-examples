@@ -286,12 +286,13 @@
             }
           },
           "frame": {
-            "modifies": [
+            "modifies": [],
+            "creates": [],
+            "deletes": [],
+            "modifies_receiver": [
               "ix://example/cloud-bills/Cluster/hour",
               "ix://example/cloud-bills/Cluster/replicas"
-            ],
-            "creates": [],
-            "deletes": []
+            ]
           }
         }
       ]

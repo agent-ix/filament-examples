@@ -1,0 +1,53 @@
+name = "cloud-bills"
+summary = "Find the least expensive two-hour replica schedule with enough capacity and a replica floor."
+model = "model/cloud.semantic-ir.json"
+
+[[case]]
+id = "quiet"
+rule = "CapacityAboveLoad"
+statement = "Two replicas cover the quiet hour with twenty percent headroom."
+file = "rules/capacity.fsl"
+command = "run requests/quiet.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "peak"
+rule = "CapacityAboveLoad"
+statement = "Four replicas cover the peak hour with twenty percent headroom."
+file = "rules/capacity.fsl"
+command = "run requests/peak.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "overloaded"
+rule = "CapacityAboveLoad"
+statement = "Three replicas fail the peak capacity requirement."
+file = "rules/capacity.fsl"
+command = "run requests/overloaded.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "below-floor"
+rule = "MinimumReplicas"
+statement = "One replica violates the two-replica floor."
+file = "rules/capacity.fsl"
+command = "run requests/below-floor.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "scale"
+rule = "Scale"
+statement = "Minimize the two-hour bill while satisfying capacity and the replica floor."
+file = "rules/capacity.fsl"
+command = "run requests/plan.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"
