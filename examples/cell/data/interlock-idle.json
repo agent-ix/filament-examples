@@ -1,0 +1,35 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/cell-interlock/data/idle"
+  },
+  "model": {
+    "identity": "example/cell-interlock"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "initialization",
+    "name": "start"
+  },
+  "populations": [
+    {
+      "population": "ix://example/cell-interlock/cells",
+      "complete": true,
+      "objects": [
+        {
+          "key": "cell-1",
+          "type": "ix://example/cell-interlock/Cell",
+          "fields": {
+            "armInside": {
+              "boolean": false
+            },
+            "cycling": {
+              "boolean": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

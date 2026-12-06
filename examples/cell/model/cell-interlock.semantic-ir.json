@@ -1,0 +1,276 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://example/cell-interlock/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "example/cell-interlock",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "example/cell-interlock",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/cell-interlock",
+        "name": "population"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.population/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://example/cell-interlock/Cell",
+      "displayName": "Cell",
+      "kind": {
+        "module": "example/cell-interlock",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/cell-interlock/Cell",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/cell-interlock/Cell"
+          ]
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://example/cell-interlock/Cell/armInside",
+          "name": "armInside",
+          "typeRef": "ix://filament/native/Boolean",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/armInside",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/armInside"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/cell-interlock/Cell/cycling",
+          "name": "cycling",
+          "typeRef": "ix://filament/native/Boolean",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/cycling",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/cycling"
+              ]
+            }
+          }
+        }
+      ],
+      "operations": [
+        {
+          "identity": "ix://example/cell-interlock/Cell/enterArm",
+          "name": "enterArm",
+          "params": [],
+          "returns": {
+            "typeRef": "ix://filament/native/Boolean",
+            "multiplicity": {
+              "lower": 1,
+              "upper": 1,
+              "ordered": false,
+              "unique": true
+            },
+            "nullable": false
+          },
+          "pre": [],
+          "post": [],
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/enterArm",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/enterArm"
+              ]
+            }
+          },
+          "frame": {
+            "modifies": [
+              "ix://example/cell-interlock/Cell/armInside"
+            ],
+            "creates": [],
+            "deletes": []
+          }
+        },
+        {
+          "identity": "ix://example/cell-interlock/Cell/leaveArm",
+          "name": "leaveArm",
+          "params": [],
+          "returns": {
+            "typeRef": "ix://filament/native/Boolean",
+            "multiplicity": {
+              "lower": 1,
+              "upper": 1,
+              "ordered": false,
+              "unique": true
+            },
+            "nullable": false
+          },
+          "pre": [],
+          "post": [],
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/leaveArm",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/leaveArm"
+              ]
+            }
+          },
+          "frame": {
+            "modifies": [
+              "ix://example/cell-interlock/Cell/armInside"
+            ],
+            "creates": [],
+            "deletes": []
+          }
+        },
+        {
+          "identity": "ix://example/cell-interlock/Cell/startCycle",
+          "name": "startCycle",
+          "params": [],
+          "returns": {
+            "typeRef": "ix://filament/native/Boolean",
+            "multiplicity": {
+              "lower": 1,
+              "upper": 1,
+              "ordered": false,
+              "unique": true
+            },
+            "nullable": false
+          },
+          "pre": [],
+          "post": [],
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/startCycle",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/startCycle"
+              ]
+            }
+          },
+          "frame": {
+            "modifies": [
+              "ix://example/cell-interlock/Cell/cycling"
+            ],
+            "creates": [],
+            "deletes": []
+          }
+        },
+        {
+          "identity": "ix://example/cell-interlock/Cell/stopCycle",
+          "name": "stopCycle",
+          "params": [],
+          "returns": {
+            "typeRef": "ix://filament/native/Boolean",
+            "multiplicity": {
+              "lower": 1,
+              "upper": 1,
+              "ordered": false,
+              "unique": true
+            },
+            "nullable": false
+          },
+          "pre": [],
+          "post": [],
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cell-interlock/Cell/stopCycle",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cell-interlock/Cell/stopCycle"
+              ]
+            }
+          },
+          "frame": {
+            "modifies": [
+              "ix://example/cell-interlock/Cell/cycling"
+            ],
+            "creates": [],
+            "deletes": []
+          }
+        }
+      ]
+    }
+  ],
+  "populations": [
+    {
+      "identity": "ix://example/cell-interlock/cells",
+      "displayName": "cells",
+      "kind": {
+        "module": "example/cell-interlock",
+        "name": "population"
+      },
+      "members": [
+        "ix://example/cell-interlock/Cell"
+      ],
+      "extent": "closed",
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/cell-interlock/cells",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/cell-interlock/cells"
+          ]
+        }
+      }
+    }
+  ]
+}

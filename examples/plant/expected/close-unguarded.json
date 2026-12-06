@@ -213,6 +213,63 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:plant/unguarded",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 11
+                    },
+                    {
+                      "node": 4
+                    },
+                    "model-steps",
+                    "kind",
+                    {
+                      "node": 4
+                    },
+                    "origin",
+                    {
+                      "node": 17
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.infinite-trace/v1",
+                    "temporal",
+                    {
+                      "node": 2
+                    },
+                    {
+                      "node": 2
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/plant-line",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/plant-line/Line"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

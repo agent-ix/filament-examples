@@ -136,3 +136,27 @@ status = "running"
 expect_exit = 0
 expect_verdict = "holds on a dangerous state"
 serves = "Learn: safety rules (common misreading)"
+
+[[case]]
+id = "arm-interlock"
+rule = "ArmOutsideWhileCycling"
+statement = "On every reachable ordering, the press cycles only while the arm is outside; entry waits for the cycle to stop."
+file = "rules/model-checking/arm-interlock.fsl"
+command = "analyze requests/analyze/arm-interlock.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Landing card: interlocks proven before the line runs; tutorial: interlocks"
+
+[[case]]
+id = "arm-interlock-faulty"
+rule = "ArmOutsideWhileCycling"
+statement = "Removing the stop guard from arm entry admits a sequence that puts the arm inside a cycling press."
+file = "rules/model-checking/arm-interlock-faulty.fsl"
+command = "analyze requests/analyze/arm-interlock-faulty.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Landing card: interlocks proven before the line runs; tutorial: interlocks"

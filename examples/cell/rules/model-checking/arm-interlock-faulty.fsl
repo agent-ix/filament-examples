@@ -1,0 +1,17 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+profile inf = "filament.temporal.infinite-trace/v1";
+model Line = "example/cell-interlock";
+
+pre EnterWhenOutside using v on Line::Cell::enterArm { not self.armInside }
+post EnterPutsArmInside using v on Line::Cell::enterArm { self.armInside }
+pre LeaveWhenInside using v on Line::Cell::leaveArm { self.armInside }
+post LeavePutsArmOutside using v on Line::Cell::leaveArm { not self.armInside }
+pre StartWithArmOutside using v on Line::Cell::startCycle { not self.armInside and not self.cycling }
+post StartCycles using v on Line::Cell::startCycle { self.cycling }
+pre StopWhenCycling using v on Line::Cell::stopCycle { self.cycling }
+post StopEndsCycle using v on Line::Cell::stopCycle { not self.cycling }
+
+temporal ArmOutsideWhileCycling using inf over (c: Line::Cell) clock "model-steps" on origin {
+  always (holds(c.cycling implies not c.armInside))
+}
