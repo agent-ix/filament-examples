@@ -25,6 +25,7 @@ pub fn project(stdout: &str) -> Recorded {
     if let Some(structure) = crate::run_documents::plan_structure(stdout)
         .or_else(|| crate::run_documents::items_structure(stdout))
         .or_else(|| crate::run_documents::replay_structure(stdout))
+        .or_else(|| crate::run_documents::synthesis_structure(stdout))
     {
         return Recorded {
             structure,

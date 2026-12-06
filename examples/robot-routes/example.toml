@@ -1,0 +1,43 @@
+name = "robot-routes"
+summary = "Two robots exchange their end cells through a junction and a passing bay."
+model = "model/fleet.semantic-ir.json"
+
+[[case]]
+id = "separated"
+rule = "NoSharedCell"
+statement = "Robots in different cells satisfy the collision rule."
+file = "rules/routes.fsl"
+command = "run requests/separated.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "collision"
+rule = "NoSharedCell"
+statement = "Two robots occupying the junction violate the collision rule."
+file = "rules/routes.fsl"
+command = "run requests/collision.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "arrived"
+rule = "NoSharedCell"
+statement = "The exchanged end positions remain collision free."
+file = "rules/routes.fsl"
+command = "run requests/arrived.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "swap"
+rule = "Swap"
+statement = "Find the shortest collision-free exchange using receiver-scoped moves."
+file = "rules/routes.fsl"
+command = "run requests/plan.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"

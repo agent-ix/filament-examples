@@ -3,6 +3,42 @@
 use fsl_examples::outcome::{project, verdict_of};
 use serde_json::{Value, json};
 
+#[test]
+fn synthesis_records_real_cost_route_and_replay_and_detects_their_drift() {
+    let text = include_str!("fixtures/cloud-plan.json");
+    let recorded = project(text).structure;
+    assert_eq!(verdict_of(&recorded), "synthesis optimal");
+    let plan = &recorded["synthesis_outcome"];
+    assert_eq!(plan["objective"]["value"]["coefficient"], "60");
+    assert_eq!(plan["plan"]["length"], 2);
+    assert_eq!(plan["replay"]["outcome"], "reproduced");
+    assert_eq!(plan["certification"], "certified");
+    let original: Value = serde_json::from_str(text).unwrap();
+    for (path, value) in [
+        ("/synthesis/objective/value/coefficient", json!("70")),
+        (
+            "/synthesis/plan/states/1/populations/0/objects/0/fields/replicas/value",
+            json!("3"),
+        ),
+        ("/synthesis/replay/outcome", json!("mismatch")),
+    ] {
+        let mut changed = original.clone();
+        *changed.pointer_mut(path).unwrap() = value;
+        assert_ne!(project(&changed.to_string()).structure, recorded, "{path}");
+    }
+    let mut changed = original.clone();
+    changed["synthesis"]["explored"]["work"] = json!(999);
+    assert_eq!(project(&changed.to_string()).structure, recorded);
+    changed["synthesis"]["format"] = json!("filament.plan-outcome/v2");
+    unreadable(&changed.to_string());
+    let mut missing = original;
+    missing["synthesis"]
+        .as_object_mut()
+        .unwrap()
+        .remove("replay");
+    unreadable(&missing.to_string());
+}
+
 fn plan(format: &str) -> String {
     json!({"verification_plan": {
         "format": format,

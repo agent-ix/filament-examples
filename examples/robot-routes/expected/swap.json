@@ -1,0 +1,538 @@
+{
+  "synthesis_outcome": {
+    "declaration": "Swap",
+    "status": "optimal",
+    "objective": {
+      "direction": "minimize",
+      "expression": "length",
+      "value": {
+        "type": "integer",
+        "value": "6"
+      }
+    },
+    "plan": {
+      "length": 6,
+      "states": [
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Junction",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Bay",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Bay",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Junction",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Bay",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "Junction",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "East",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "ada",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                },
+                {
+                  "fields": {
+                    "cell": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    },
+                    "target": {
+                      "member": "West",
+                      "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                      "type": "enum"
+                    }
+                  },
+                  "key": "bert",
+                  "type": "{\"node\":\"ix://example/robot-routes/Robot\",\"package\":\"example/robot-routes\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/robot-routes/robots\",\"package\":\"example/robot-routes\"}"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "Junction",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 0,
+          "operation": "move",
+          "receiver": {
+            "identity": "616461",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "Bay",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 1,
+          "operation": "move",
+          "receiver": {
+            "identity": "616461",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "Junction",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 2,
+          "operation": "move",
+          "receiver": {
+            "identity": "62657274",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "West",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 3,
+          "operation": "move",
+          "receiver": {
+            "identity": "62657274",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "Junction",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 4,
+          "operation": "move",
+          "receiver": {
+            "identity": "616461",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "destination",
+              "value": {
+                "member": "East",
+                "name": "{\"node\":\"ix://example/robot-routes/Cell\",\"package\":\"example/robot-routes\"}",
+                "type": "enum"
+              }
+            }
+          ],
+          "index": 5,
+          "operation": "move",
+          "receiver": {
+            "identity": "616461",
+            "object_type": {
+              "original": {
+                "node": "ix://example/robot-routes/Robot",
+                "package": "example/robot-routes"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/robot-routes",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/robot-routes/Robot"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "replay": {
+      "outcome": "reproduced",
+      "steps": 6
+    },
+    "certification": "certified",
+    "certificate": {
+      "entries": 27,
+      "outcome": "accepted",
+      "type": "potential"
+    },
+    "cause": null,
+    "bound": null
+  }
+}

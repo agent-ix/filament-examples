@@ -34,6 +34,8 @@ The table lists each system with the number of cases that run today and the numb
 | [lock](examples/lock) | Safety | 25 | 1 |
 | [plant](examples/plant) | Safety | 8 | 0 |
 | [library](examples/library) | Shop | 6 | 0 |
+| [robot-routes](examples/robot-routes) | Planning | 4 | 0 |
+| [cloud-bills](examples/cloud-bills) | Planning | 5 | 0 |
 
 ## Beyond FSL
 

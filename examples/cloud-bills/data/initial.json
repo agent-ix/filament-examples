@@ -1,0 +1,35 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/cloud-bills/data/initial"
+  },
+  "model": {
+    "identity": "example/cloud-bills"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "initialization",
+    "name": "start"
+  },
+  "populations": [
+    {
+      "population": "ix://example/cloud-bills/clusters",
+      "complete": true,
+      "objects": [
+        {
+          "key": "web",
+          "type": "ix://example/cloud-bills/Cluster",
+          "fields": {
+            "hour": {
+              "integer": "0"
+            },
+            "replicas": {
+              "integer": "2"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

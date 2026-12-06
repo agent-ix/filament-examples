@@ -1,0 +1,1 @@
+optimal: 6 legal moves; every state collision free; replay reproduced; certificate accepted

@@ -49,6 +49,8 @@ readme index:
 
 # Regenerate the Semantic IR models from tools/models (interim, see tools/README.md).
 models:
+	$(NODE) tools/model.mjs tools/models/robot-routes.mjs examples/robot-routes/model/fleet.semantic-ir.json
+	$(NODE) tools/model.mjs tools/models/cloud-bills.mjs examples/cloud-bills/model/cloud.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/shop.mjs examples/shop/model/shop.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/architecture.mjs examples/architecture/model/architecture.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/parts.mjs examples/parts-saga/model/parts-saga.semantic-ir.json
@@ -185,3 +187,13 @@ contracts-examples-test:
 # Record the outputs of the contract libraries steps again.
 contracts-examples-record:
 	$(CONTRACTS_EXAMPLES_RUN) --record
+
+.PHONY: tutorial-robot-routes-test tutorial-cloud-bills-test tutorial-robots-never-collide-test
+tutorial-robot-routes-test:
+	$(NODE) tools/steps.mjs run tutorials/robot-routes/steps.md --host --copy examples/robot-routes --expected tutorials/robot-routes/expected
+tutorial-cloud-bills-test:
+	$(NODE) tools/steps.mjs run tutorials/cloud-bills/steps.md --host --copy examples/cloud-bills --expected tutorials/cloud-bills/expected
+tutorial-robots-never-collide-test:
+	$(NODE) tools/steps.mjs run tutorials/robots-never-collide/steps.md --host --copy examples/robot-routes --expected tutorials/robots-never-collide/expected
+
+tutorial-test: tutorial-robot-routes-test tutorial-cloud-bills-test tutorial-robots-never-collide-test

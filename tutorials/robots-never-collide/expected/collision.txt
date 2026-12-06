@@ -1,0 +1,2 @@
+run: violation (exit 10) at stage execution
+item 0: refuted (violation) clause NoSharedCell

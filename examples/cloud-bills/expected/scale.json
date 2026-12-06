@@ -1,0 +1,175 @@
+{
+  "synthesis_outcome": {
+    "declaration": "Scale",
+    "status": "optimal",
+    "objective": {
+      "direction": "minimize",
+      "expression": "sum < Dollars > ( s in Scale . steps : convert < Dollars > ( s . arguments . n ) * 0.10 )",
+      "value": {
+        "coefficient": "60",
+        "scale": "2",
+        "type": "decimal"
+      }
+    },
+    "plan": {
+      "length": 2,
+      "states": [
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "hour": {
+                      "type": "integer",
+                      "value": "0"
+                    },
+                    "replicas": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  },
+                  "key": "web",
+                  "type": "{\"node\":\"ix://example/cloud-bills/Cluster\",\"package\":\"example/cloud-bills\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/cloud-bills/clusters\",\"package\":\"example/cloud-bills\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "hour": {
+                      "type": "integer",
+                      "value": "1"
+                    },
+                    "replicas": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  },
+                  "key": "web",
+                  "type": "{\"node\":\"ix://example/cloud-bills/Cluster\",\"package\":\"example/cloud-bills\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/cloud-bills/clusters\",\"package\":\"example/cloud-bills\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "hour": {
+                      "type": "integer",
+                      "value": "2"
+                    },
+                    "replicas": {
+                      "type": "integer",
+                      "value": "4"
+                    }
+                  },
+                  "key": "web",
+                  "type": "{\"node\":\"ix://example/cloud-bills/Cluster\",\"package\":\"example/cloud-bills\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/cloud-bills/clusters\",\"package\":\"example/cloud-bills\"}"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "arguments": [
+            {
+              "parameter": "n",
+              "value": {
+                "type": "integer",
+                "value": "2"
+              }
+            }
+          ],
+          "index": 0,
+          "operation": "scale",
+          "receiver": {
+            "identity": "776562",
+            "object_type": {
+              "original": {
+                "node": "ix://example/cloud-bills/Cluster",
+                "package": "example/cloud-bills"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/cloud-bills",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/cloud-bills/Cluster"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [
+            {
+              "parameter": "n",
+              "value": {
+                "type": "integer",
+                "value": "4"
+              }
+            }
+          ],
+          "index": 1,
+          "operation": "scale",
+          "receiver": {
+            "identity": "776562",
+            "object_type": {
+              "original": {
+                "node": "ix://example/cloud-bills/Cluster",
+                "package": "example/cloud-bills"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/cloud-bills",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/cloud-bills/Cluster"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "replay": {
+      "outcome": "reproduced",
+      "steps": 2
+    },
+    "certification": "certified",
+    "certificate": {
+      "entries": 5,
+      "outcome": "accepted",
+      "type": "potential"
+    },
+    "cause": null,
+    "bound": null
+  }
+}

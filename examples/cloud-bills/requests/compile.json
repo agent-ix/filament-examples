@@ -1,0 +1,26 @@
+{
+  "format": "native-compile/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/cloud.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cloud-bills/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/capacity.fsl",
+        "authority": "example",
+        "identity": "example:cloud-bills/rules",
+        "document": "rules",
+        "formal_revision": 1
+      }
+    }
+  }
+}

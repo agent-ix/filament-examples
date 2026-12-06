@@ -1,0 +1,18 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model Cloud = "example/cloud-bills";
+
+type Dollars = Decimal[0, 100; 0, 2; exact];
+function load using v(hour: Integer): Integer pure { if hour = 1 then 60 else 160 }
+pre AnotherHour using v on Cloud::Cluster::scale { self.hour < 2 }
+post SetReplicas using v on Cloud::Cluster::scale {
+  self.hour = pre(self.hour) + 1 and self.replicas = n
+}
+invariant CapacityAboveLoad using v on Cloud::Cluster at current {
+  self.hour = 0 or self.replicas * 50 * 5 >= load(self.hour) * 6
+}
+invariant MinimumReplicas using v on Cloud::Cluster at current { self.replicas >= 2 }
+type ScheduleLengths = Int[0, 2];
+synthesis Scale using v grammar Cloud::Cluster domain ScheduleLengths
+  minimize sum<Dollars>(s in Scale.steps : convert<Dollars>(s.arguments.n) * 0.10)
+  satisfies { Scale.final.hour = 2 };

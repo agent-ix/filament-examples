@@ -172,8 +172,36 @@ pub fn replay_structure(stdout: &str) -> Option<Value> {
     Some(json!({ "replay_outcome": { "results": results } }))
 }
 
+/// Keeps the source planner's answer, witness and replay evidence for drift comparison.
+/// Search accounting and configured resource limits are excluded from the record.
+pub fn synthesis_structure(stdout: &str) -> Option<Value> {
+    let document = serde_json::from_str::<Value>(stdout).ok()?;
+    let synthesis = document.get("synthesis")?.as_object()?;
+    if synthesis.get("format")?.as_str()? != "filament.plan-outcome/v1" {
+        return None;
+    }
+    let mut projected = serde_json::Map::new();
+    for key in [
+        "declaration",
+        "status",
+        "objective",
+        "plan",
+        "replay",
+        "certification",
+        "certificate",
+        "cause",
+        "bound",
+    ] {
+        projected.insert(key.to_owned(), synthesis.get(key)?.clone());
+    }
+    Some(json!({"synthesis_outcome": projected}))
+}
+
 /// The one-line verdict of a plan, multi-item or replay record, `None` for any other structure.
 pub fn verdict(structure: &Value) -> Option<String> {
+    if let Some(synthesis) = structure.get("synthesis_outcome") {
+        return Some(format!("synthesis {}", synthesis.get("status")?.as_str()?));
+    }
     if let Some(plan) = structure.get("plan_outcome") {
         let status = plan
             .get("status")
