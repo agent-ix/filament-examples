@@ -1,0 +1,19 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [{"format": "semantic-ir/2.0.0", "source": {"file": "../../../model/shop-outcomes.semantic-ir.json", "authority": "example", "identity": "example/shop-outcomes/model", "document": "model", "formal_revision": 1}}],
+    "program": {
+      "source": {
+        "file": "../../../rules/values/numbers/num-decimal.fsl",
+        "authority": "example",
+        "identity": "example:shop/values/numbers/num-decimal",
+        "document": "num-decimal",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {"function": {"name": "inexactTotal", "arguments": [], "snapshot": "current"}},
+      "observations": {"current": "../../../data/outcomes-undefined-call.json"}
+    }
+  }
+}

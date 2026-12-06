@@ -1,7 +1,7 @@
 {
   "format": "native-run/1",
   "request": {
-    "models": [],
+    "models": [{"format": "semantic-ir/2.0.0", "source": {"file": "../../../model/shop-outcomes.semantic-ir.json", "authority": "example", "identity": "example/shop-outcomes/model", "document": "model", "formal_revision": 1}}],
     "program": {
       "source": {
         "file": "../../../rules/values/numbers/num-decimal.fsl",
@@ -11,9 +11,9 @@
         "formal_revision": 1
       }
     },
-    "call": {
-      "function": "twoItems",
-      "arguments": []
+    "clause": {
+      "selection": {"function": {"name": "twoItems", "arguments": [], "snapshot": "current"}},
+      "observations": {"current": "../../../data/outcomes-undefined-call.json"}
     }
   }
 }

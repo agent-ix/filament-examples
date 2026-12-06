@@ -4,14 +4,19 @@ include config.mk
 NODE ?= node
 RUN = $(FSL_EXAMPLES)
 
-.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test
+.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-values-and-types-drift tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
+.PHONY: tutorial-control-loop-timing-test tutorial-control-loop-timing-drift
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
 	$(NODE) tools/steps.mjs run tutorials/write-a-model/steps.md --host --copy .
 tutorial-business-rules-test:
 	$(NODE) tools/steps.mjs run tutorials/business-rules/steps.md --host --copy examples/shop
+tutorial-values-and-types-test: tutorial-values-and-types-drift
+	$(NODE) tools/steps.mjs run tutorials/values-and-types/steps.md --host --copy examples/shop --expected tutorials/values-and-types/expected
+tutorial-values-and-types-drift:
+	@$(RUN) check examples/shop --case shop/price-money-correct --case shop/price-money-wrong-total --case shop/price-money-inexact
 tutorial-process-steps-test:
 	$(NODE) tools/steps.mjs run tutorials/process-steps/steps.md --host --copy examples/parts-saga --expected tutorials/process-steps/expected
 tutorial-trace-evidence-test:
@@ -31,7 +36,6 @@ tutorial-interlocks-drift:
 tutorial-pump-and-valve-drift:
 	@$(RUN) check examples/plant --case plant/pump-open-valve --case plant/pump-closed-valve --case plant/level-below-limit --case plant/level-at-limit --case plant/close-guarded --case plant/close-unguarded
 
-.PHONY: tutorial-control-loop-timing-test tutorial-control-loop-timing-drift
 tutorial-control-loop-timing-test: tutorial-control-loop-timing-drift
 	$(NODE) tools/steps.mjs run tutorials/control-loop-timing/steps.md --host --copy examples/rover
 tutorial-control-loop-timing-drift:
