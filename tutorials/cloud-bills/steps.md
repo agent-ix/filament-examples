@@ -9,6 +9,10 @@ The steps use a temporary copy of `examples/cloud-bills`.
 
 ## Check peak capacity
 
+```bash step=compile output=ignore
+"$FSL" compile requests/compile.json --format json
+```
+
 ```bash step=peak output=ignore
 "$FSL" run requests/peak.json --format json | tee peak-result.json
 ```

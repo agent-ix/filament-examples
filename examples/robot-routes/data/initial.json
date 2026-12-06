@@ -7,7 +7,7 @@
   "model": {
     "identity": "example/robot-routes"
   },
-  "observation": "initial",
+  "observation": "current",
   "anchor": {
     "kind": "handler",
     "name": "initial"

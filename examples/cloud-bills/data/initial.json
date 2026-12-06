@@ -7,7 +7,7 @@
   "model": {
     "identity": "example/cloud-bills"
   },
-  "observation": "initial",
+  "observation": "current",
   "anchor": {
     "kind": "handler",
     "name": "initial"
