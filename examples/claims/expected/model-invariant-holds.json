@@ -270,6 +270,24 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",

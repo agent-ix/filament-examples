@@ -11,6 +11,7 @@
           "decimal_digits": "0",
           "integer_bits": "0",
           "normalized_scalars": "0",
+          "projection_bytes": "0",
           "result_units": "0",
           "scale_expansion": "0",
           "text_input_bytes": "0",

@@ -288,9 +288,9 @@
         "settled_by": "result"
       },
       "replay": {
-        "reproduced": true,
+        "status": "reproduced-with-evaluated-witness",
         "target": {
-          "state_clause": "TankRefinesSpec"
+          "refinement": "TankRefinesSpec"
         }
       },
       "request": {
@@ -317,6 +317,24 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:engines/refine-strong",
+                  "path": [
+                    "relation",
+                    "refinement",
+                    "TankRefinesSpec"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

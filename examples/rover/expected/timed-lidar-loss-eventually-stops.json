@@ -94,6 +94,69 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:rover/mode-machine-timed",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 41
+                    },
+                    {
+                      "node": 9
+                    },
+                    "model-time",
+                    "kind",
+                    {
+                      "node": 9
+                    },
+                    "origin",
+                    {
+                      "node": 20
+                    },
+                    {
+                      "node": 21
+                    },
+                    {
+                      "node": 50
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.timed/v1",
+                    "temporal",
+                    {
+                      "node": 6
+                    },
+                    {
+                      "node": 6
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/rover",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/rover/Rover"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

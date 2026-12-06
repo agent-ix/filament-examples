@@ -1,1 +1,2 @@
-domain package intake refused `model M`: missing_declaration (missing-name): TypeDefinition.fields[0].typeRef (/types/1/fields/0/typeRef) on ix://test/orders/Order/status: "ix://test/orders/Absent" names no declaration of this domain package
+FCD validation refused package:
+agent-ix.semantic-ir.UNRESOLVED_TYPE_REF at /ir/types/1/fields/0/typeRef (owner ix://test/orders/Order/status): the field type reference resolves to no declared type [invalid_model_binding / malformed-declaration]

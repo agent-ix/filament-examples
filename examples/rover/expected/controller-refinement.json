@@ -62,6 +62,24 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:rover/staged-controller-refinement",
+                  "path": [
+                    "relation",
+                    "refinement",
+                    "ControllerRefinesStop"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

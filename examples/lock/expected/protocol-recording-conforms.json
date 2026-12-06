@@ -43,7 +43,8 @@
             "kind": "channel-premise",
             "node": "Ask"
           },
-          "verdict": "satisfied"
+          "verdict": "satisfied",
+          "witness": []
         },
         {
           "basis": "observed",
@@ -184,7 +185,8 @@
               "kind": "channel-premise",
               "node": "Ask"
             },
-            "verdict": "satisfied"
+            "verdict": "satisfied",
+            "witness": []
           },
           {
             "basis": "observed",

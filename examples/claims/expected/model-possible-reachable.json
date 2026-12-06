@@ -404,17 +404,8 @@
           ],
           "type": "graph-evidence"
         },
-        "limits": {
-          "max_automaton_states": 1048576,
-          "max_states": 10000000,
-          "max_transitions": 100000000
-        },
-        "max_depth": null,
-        "method": "explicit-state",
         "result": "proved",
-        "seed": "0",
-        "settled_by": "result",
-        "witness_samples": 64
+        "settled_by": "result"
       },
       "request": {
         "candidates": {
@@ -439,6 +430,23 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:claims/dial",
+                  "path": [
+                    "claim",
+                    "state_graph"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",
