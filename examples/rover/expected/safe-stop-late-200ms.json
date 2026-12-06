@@ -1,0 +1,82 @@
+{
+  "category": "violation",
+  "last_stage": "S6a",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "closed-scope",
+        "truth": "false"
+      },
+      "category": "violation",
+      "cause": null,
+      "clause": "SafeStopWithin200msModelTime",
+      "counterexample": {
+        "fairness": [],
+        "initial_state": null,
+        "interval": null,
+        "kind": "formula",
+        "loop": [],
+        "over_binding": null,
+        "prefix": [
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-0"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-1"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-2"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-3"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-4"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-5"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-6"
+            }
+          },
+          {
+            "document": {
+              "authority": "example",
+              "identity": "ix://example/rover/data/safe-stop-late-200ms-6"
+            }
+          }
+        ],
+        "trace": "observed",
+        "trace_position": 0
+      },
+      "position": 0,
+      "request_index": 0,
+      "result": "refuted"
+    }
+  ]
+}

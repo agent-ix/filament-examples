@@ -442,18 +442,30 @@ expect_verdict = "holds"
 serves = "Real-time reference; landing card U1"
 
 [[case]]
-id = "staged-safe-stop-200ms"
-rule = ""
-statement = "When the lidar is lost, the rover is stopped within 200 ms."
-file = "rules/staged-safe-stop-200ms.fsl"
-command = "compile requests/staged-safe-stop-200ms.json"
-status = "staged"
-expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-2240"
-why = "clock events over a model subject; the clock of a model claim is model-steps or model-time"
-needs = "clock selection for timed rules"
-serves = "Landing hero H3 SafeStopWithin200ms; Learn L4 (clocks); card U1"
+id = "safe-stop-200ms"
+rule = "SafeStopWithin200msModelTime"
+statement = "When the lidar is lost, the rover is stopped within 200 ms of model time."
+file = "rules/timed-safe-stop.fsl"
+command = "run requests/safe-stop-200ms.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "PLAT-1735; landing hero H3 SafeStopWithin200ms"
+
+[[case]]
+id = "safe-stop-late-200ms"
+rule = "SafeStopWithin200msModelTime"
+statement = "A separate rover trace stops 250 ms after lidar loss, so the 200 ms deadline is violated."
+file = "rules/timed-safe-stop.fsl"
+command = "run requests/safe-stop-late-200ms.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "PLAT-1735; independently seeded adverse trace"
 
 [[case]]
 id = "mode-machine"

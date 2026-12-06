@@ -22,6 +22,7 @@ The rules in [rules/modes.fsl](rules/modes.fsl) check one snapshot of the rover.
 | `DegradedIsSlow` | Without lidar the speed is 300 mm/s or less | `degraded-slow` | `degraded-fast` |
 | `ObstacleSlows` | With two of three sensors near an obstacle, crawl | `obstacle-crawl` | `obstacle-fast` |
 | `SafeStopWithin3Steps` | After losing lidar, stopped within three steps | `safe-stop-in-time` | `safe-stop-late` |
+| `SafeStopWithin200msModelTime` | After losing lidar, stopped within 200 ms of model time | `safe-stop-200ms` | `safe-stop-late-200ms` |
 
 The case `obstacle-outvoted` has one sensor reading near and two reading far. The vote outvotes the one sensor, and the rover may drive at normal speed.
 
@@ -75,7 +76,35 @@ These cases back the time pages of the FSL docs.
 - `never-stops` checks `EventuallyStopped` over a lasso whose loop is a driving state. The rover never stops, so the rule is violated, and the counterexample is the lasso.
 - `in-time-small-budget` gives the check a work budget of 5 units and stops incomplete.
 - `keeps-sampling` has a fairness constraint. A recorded trace does not say when `sample` was enabled, so the check is unsupported.
-- `timed-safe-stop-compiles` checks a timed rule over model time, in [rules/timed-safe-stop.fsl](rules/timed-safe-stop.fsl).
+- `timed-safe-stop-compiles` compiles the model-time rule in [rules/timed-safe-stop.fsl](rules/timed-safe-stop.fsl). `safe-stop-200ms` runs it on a timed lasso: lidar loss is at 50 ms and the rover stops at 250 ms, exactly 200 ms later. `safe-stop-late-200ms` uses a separately authored trace with different sensor readings; it stops at 300 ms, 250 ms after lidar loss, and is refuted. Both traces loop on the stopped state so the whole timed rule settles.
+
+The existing `safe-stop-in-time` and `safe-stop-late` cases measure control steps. The two 200 ms cases use the explicit `model-time` clock from the rule file, whose rover `sample` tick is 50 ms. From the repository root, run the real driver and check for recorded-output drift with:
+
+```sh
+(cd examples/rover && fsl run requests/safe-stop-200ms.json --format json)
+(cd examples/rover && fsl run requests/safe-stop-late-200ms.json --format json)
+FSL="$(command -v fsl)" cargo run --quiet --locked --manifest-path tools/fsl-examples/Cargo.toml -- check rover --case safe-stop-200ms --case safe-stop-late-200ms
+```
+
+The recorded run used `fsl` 0.2.0, reporting FSL revision `b9b95d3e4999b68859cd81345065fb49a43b9537`; the driver source was filament-driver commit `fd90460f86c51f113cb1e74f71bbeff47853c361`, built with Rust 1.100.0. Its results are checked from `expected/safe-stop-200ms.json` and `expected/safe-stop-late-200ms.json` by the last command.
+
+`safe-stop-200ms` holds:
+
+<!-- output: safe-stop-200ms -->
+```
+exit 0
+{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"true"},"category":"success","clause":"SafeStopWithin200msModelTime","result":"tested"}
+```
+<!-- /output -->
+
+`safe-stop-late-200ms` is violated:
+
+<!-- output: safe-stop-late-200ms -->
+```
+exit 10
+{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"false"},"category":"violation","clause":"SafeStopWithin200msModelTime","position":0,"result":"refuted","counterexample":"recorded in expected/safe-stop-late-200ms.json"}
+```
+<!-- /output -->
 
 ## The mode machine
 
@@ -96,7 +125,6 @@ These cases back the time pages of the FSL docs.
 
 These cases are staged until the language supports them.
 
-- `staged-safe-stop-200ms`: Stopped within 200 ms. Needs clock selection.
 - `staged-stops-in-four-events`: Stopped within four recorded events. Needs clock selection.
 - `staged-stops-in-four-samples`: Stopped within four fixed-rate samples. Needs clock selection.
 - `staged-control-loop-schedulable`: The task set fits and the monitor responds in 10 ms. Needs schedulability analysis in the `analyze` command.
