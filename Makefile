@@ -4,9 +4,9 @@ include config.mk
 NODE ?= node
 RUN = $(FSL_EXAMPLES)
 
-.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-values-and-types-drift tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
+.PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-values-and-types-drift tutorial-battery-test tutorial-maintenance-test tutorial-fulfillment-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
 .PHONY: tutorial-control-loop-timing-test tutorial-control-loop-timing-drift
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test tutorial-battery-test tutorial-maintenance-test tutorial-fulfillment-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
@@ -17,6 +17,12 @@ tutorial-values-and-types-test: tutorial-values-and-types-drift
 	$(NODE) tools/steps.mjs run tutorials/values-and-types/steps.md --host --copy examples/shop --expected tutorials/values-and-types/expected
 tutorial-values-and-types-drift:
 	@$(RUN) check examples/shop --case shop/price-money-correct --case shop/price-money-wrong-total --case shop/price-money-inexact
+tutorial-battery-test:
+	$(NODE) tools/steps.mjs run tutorials/battery/steps.md --host --copy examples/site-battery
+tutorial-maintenance-test:
+	$(NODE) tools/steps.mjs run tutorials/maintenance/steps.md --host --copy examples/production-schedule
+tutorial-fulfillment-test:
+	$(NODE) tools/steps.mjs run tutorials/fulfillment/steps.md --host --copy examples/cold-chain-fulfillment
 tutorial-process-steps-test:
 	$(NODE) tools/steps.mjs run tutorials/process-steps/steps.md --host --copy examples/parts-saga --expected tutorials/process-steps/expected
 tutorial-trace-evidence-test:
@@ -59,6 +65,9 @@ readme index:
 
 # Regenerate the Semantic IR models from tools/models (interim, see tools/README.md).
 models:
+	$(NODE) tools/model.mjs tools/models/battery.mjs examples/site-battery/model/battery.semantic-ir.json
+	$(NODE) tools/model.mjs tools/models/production.mjs examples/production-schedule/model/production.semantic-ir.json
+	$(NODE) tools/model.mjs tools/models/fulfillment.mjs examples/cold-chain-fulfillment/model/fulfillment.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/robot-routes.mjs examples/robot-routes/model/fleet.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/cloud-bills.mjs examples/cloud-bills/model/cloud.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/shop.mjs examples/shop/model/shop.semantic-ir.json

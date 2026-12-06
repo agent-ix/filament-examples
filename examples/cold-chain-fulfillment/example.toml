@@ -1,0 +1,38 @@
+# Cold-chain shipments meet their wait and truck cutoff limits.
+name = "cold-chain-fulfillment"
+summary = "Cold-chain shipments stay within the permitted wait and leave before the truck cutoff."
+model = "model/fulfillment.semantic-ir.json"
+
+[[case]]
+id = "fulfillment-on-time"
+rule = "ColdChainAndCutoff"
+statement = "A cold-chain shipment stays within its wait limit and leaves before the truck cutoff."
+file = "rules/fulfillment.fsl"
+command = "run requests/fulfillment-on-time.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Tutorial: cold-chain fulfillment rules"
+
+[[case]]
+id = "cold-wait-exceeded"
+rule = "ColdChainAndCutoff"
+statement = "A cold-chain shipment stays within its wait limit and leaves before the truck cutoff."
+file = "rules/fulfillment.fsl"
+command = "run requests/cold-wait-exceeded.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "staged-fulfillment-plan"
+rule = "ColdChainAndCutoff"
+statement = "A selected staffing plan meets the cold-chain wait and truck cutoff limits."
+file = "rules/fulfillment.fsl"
+command = "run requests/staged-fulfillment-plan.json"
+status = "staged"
+expect_exit = 10
+ready_exit = 0
+waits_on = "QSL-1978"
+why = "The current candidate misses the truck cutoff; staffing-plan optimization has no implementation plan."
+needs = "an optimizer-selected staffing plan within both limits"

@@ -1,0 +1,48 @@
+# A site battery keeps a charge floor and limits power ramps.
+name = "site-battery"
+summary = "A site battery schedule keeps stored charge above its floor and limits changes in charge power."
+model = "model/battery.semantic-ir.json"
+
+[[case]]
+id = "battery-in-range"
+rule = "BatteryScheduleSafe"
+statement = "The battery stays above its charge floor and within its charge-power ramp limit."
+file = "rules/battery.fsl"
+command = "run requests/battery-in-range.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Tutorial: battery state-of-charge and ramp rules"
+
+[[case]]
+id = "battery-floor-breach"
+rule = "BatteryScheduleSafe"
+statement = "The battery stays above its charge floor and within its charge-power ramp limit."
+file = "rules/battery.fsl"
+command = "run requests/battery-floor-breach.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "battery-ramp-exceeded"
+rule = "BatteryScheduleSafe"
+statement = "The battery stays above its charge floor and within its charge-power ramp limit."
+file = "rules/battery.fsl"
+command = "run requests/battery-ramp-exceeded.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "staged-battery-candidate"
+rule = "BatteryScheduleSafe"
+statement = "A selected charging schedule stays above its charge floor and within its power ramp limit."
+file = "rules/battery.fsl"
+command = "run requests/staged-battery-candidate.json"
+status = "staged"
+expect_exit = 10
+ready_exit = 0
+waits_on = "QSL-1978"
+why = "The current candidate violates the charge floor; schedule optimization has no implementation plan."
+needs = "an optimizer-selected safe battery schedule"

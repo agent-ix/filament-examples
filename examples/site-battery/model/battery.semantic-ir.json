@@ -1,0 +1,425 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://example/site-battery/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "example/site-battery",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "example/site-battery",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/site-battery",
+        "name": "population"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.population/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/site-battery",
+        "name": "value_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.value-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://example/site-battery/Percent",
+      "displayName": "Percent",
+      "kind": {
+        "module": "example/site-battery",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/site-battery/Percent",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/site-battery/Percent"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/site-battery/Percent/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Percent",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Percent"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/Percent/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "100"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Percent",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Percent"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/site-battery/Power",
+      "displayName": "Power",
+      "kind": {
+        "module": "example/site-battery",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/site-battery/Power",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/site-battery/Power"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/site-battery/Power/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Power",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Power"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/Power/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "1000"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Power",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Power"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/site-battery/Currency",
+      "displayName": "Currency",
+      "kind": {
+        "module": "example/site-battery",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/site-battery/Currency",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/site-battery/Currency"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/site-battery/Currency/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Currency",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Currency"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/Currency/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "100000"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/Currency",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/Currency"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/site-battery/BatteryStep",
+      "displayName": "BatteryStep",
+      "kind": {
+        "module": "example/site-battery",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/site-battery/BatteryStep",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/site-battery/BatteryStep"
+          ]
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://example/site-battery/BatteryStep/stateOfCharge",
+          "name": "stateOfCharge",
+          "typeRef": "ix://example/site-battery/Percent",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/stateOfCharge",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/stateOfCharge"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/BatteryStep/minimumStateOfCharge",
+          "name": "minimumStateOfCharge",
+          "typeRef": "ix://example/site-battery/Percent",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/minimumStateOfCharge",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/minimumStateOfCharge"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/BatteryStep/chargePower",
+          "name": "chargePower",
+          "typeRef": "ix://example/site-battery/Power",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/chargePower",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/chargePower"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/BatteryStep/previousChargePower",
+          "name": "previousChargePower",
+          "typeRef": "ix://example/site-battery/Power",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/previousChargePower",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/previousChargePower"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/BatteryStep/rampLimit",
+          "name": "rampLimit",
+          "typeRef": "ix://example/site-battery/Power",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/rampLimit",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/rampLimit"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/site-battery/BatteryStep/energyCost",
+          "name": "energyCost",
+          "typeRef": "ix://example/site-battery/Currency",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/site-battery/BatteryStep/energyCost",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/site-battery/BatteryStep/energyCost"
+              ]
+            }
+          }
+        }
+      ],
+      "operations": []
+    }
+  ],
+  "populations": [
+    {
+      "identity": "ix://example/site-battery/steps",
+      "displayName": "steps",
+      "kind": {
+        "module": "example/site-battery",
+        "name": "population"
+      },
+      "members": [
+        "ix://example/site-battery/BatteryStep"
+      ],
+      "extent": "closed",
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/site-battery/steps",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/site-battery/steps"
+          ]
+        }
+      }
+    }
+  ]
+}

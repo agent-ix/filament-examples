@@ -1,0 +1,47 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/site-battery/data/staged-battery-candidate"
+  },
+  "model": {
+    "identity": "example/site-battery"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "handler",
+    "name": "validate"
+  },
+  "populations": [
+    {
+      "population": "ix://example/site-battery/steps",
+      "complete": true,
+      "objects": [
+        {
+          "key": "optimizer",
+          "type": "ix://example/site-battery/BatteryStep",
+          "fields": {
+            "stateOfCharge": {
+              "integer": "10"
+            },
+            "minimumStateOfCharge": {
+              "integer": "20"
+            },
+            "chargePower": {
+              "integer": "20"
+            },
+            "previousChargePower": {
+              "integer": "10"
+            },
+            "rampLimit": {
+              "integer": "15"
+            },
+            "energyCost": {
+              "integer": "540"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

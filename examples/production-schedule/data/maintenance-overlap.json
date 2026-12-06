@@ -1,0 +1,41 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/production-schedule/data/maintenance-overlap"
+  },
+  "model": {
+    "identity": "example/production-schedule"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "handler",
+    "name": "validate"
+  },
+  "populations": [
+    {
+      "population": "ix://example/production-schedule/jobs",
+      "complete": true,
+      "objects": [
+        {
+          "key": "overlap-late",
+          "type": "ix://example/production-schedule/Job",
+          "fields": {
+            "startHour": {
+              "integer": "11"
+            },
+            "endHour": {
+              "integer": "13"
+            },
+            "maintenanceStartHour": {
+              "integer": "10"
+            },
+            "maintenanceEndHour": {
+              "integer": "12"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

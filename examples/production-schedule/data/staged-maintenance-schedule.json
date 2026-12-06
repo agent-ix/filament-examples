@@ -1,0 +1,41 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/production-schedule/data/staged-maintenance-schedule"
+  },
+  "model": {
+    "identity": "example/production-schedule"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "handler",
+    "name": "validate"
+  },
+  "populations": [
+    {
+      "population": "ix://example/production-schedule/jobs",
+      "complete": true,
+      "objects": [
+        {
+          "key": "overlap",
+          "type": "ix://example/production-schedule/Job",
+          "fields": {
+            "startHour": {
+              "integer": "9"
+            },
+            "endHour": {
+              "integer": "11"
+            },
+            "maintenanceStartHour": {
+              "integer": "10"
+            },
+            "maintenanceEndHour": {
+              "integer": "12"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/cold-chain-fulfillment/data/cold-wait-exceeded"
+  },
+  "model": {
+    "identity": "example/cold-chain-fulfillment"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "handler",
+    "name": "validate"
+  },
+  "populations": [
+    {
+      "population": "ix://example/cold-chain-fulfillment/shipments",
+      "complete": true,
+      "objects": [
+        {
+          "key": "cold-wait",
+          "type": "ix://example/cold-chain-fulfillment/Shipment",
+          "fields": {
+            "coldWaitMinutes": {
+              "integer": "25"
+            },
+            "maximumColdWaitMinutes": {
+              "integer": "20"
+            },
+            "truckDepartureMinute": {
+              "integer": "540"
+            },
+            "truckCutoffMinute": {
+              "integer": "600"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/production.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:production-schedule/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/maintenance.fsl",
+        "authority": "example",
+        "identity": "example:production-schedule/rules",
+        "document": "rules",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "clause": {
+          "name": "RespectsMaintenance",
+          "observation": "current",
+          "self": {
+            "population": "ix://example/production-schedule/jobs",
+            "key": "overlap-late"
+          },
+          "anchor": {
+            "kind": "handler",
+            "name": "validate"
+          }
+        }
+      },
+      "observations": {
+        "current": "../data/maintenance-overlap.json"
+      }
+    }
+  }
+}
