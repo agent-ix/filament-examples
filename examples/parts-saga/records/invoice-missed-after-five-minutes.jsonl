@@ -1,0 +1,4 @@
+{"observation":{"sample":{"saved":{"boolean":true},"invoiced":{"boolean":false}}},"stamp":0}
+{"observation":{"sample":{"saved":{"boolean":false},"invoiced":{"boolean":false}}},"stamp":300001}
+{"progress":{"watermark":300001,"completeness":{"complete":{"through":300001}},"scope":"closed","execution":"closed"}}
+{"end":true}

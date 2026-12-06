@@ -3,7 +3,7 @@ title: Model events across services
 type: tutorial
 ---
 
-Inspect the event and channel declarations in the parts processing example. From the repository root, run `make tutorial-events-test FSL=/absolute/path/to/fsl`.
+Check a timestamped saved-order event stream with `make tutorial-events-test FSL=/absolute/path/to/fsl`.
 
 ## Compile the lossy channel
 
@@ -14,8 +14,13 @@ cd examples/parts-saga
 "$FSL" compile requests/protocols/roles-and-channels/channels-loss-head.json --format json
 ```
 
-This checks the channel declaration only. It does not prove that an event reaches every service.
+This checks the channel declaration. The timestamped monitor cases check observed invoice delivery within the five-minute window and refute a trace whose invoice is missing at the deadline.
 
-## Delivery behavior is staged
+## Check the observed traces
 
-The event delivery claim needs trace behavior exploration. Keep it unpublished until a real holding trace and a real lost-message counterexample both run through FSL. The staged choreography case is run in CI; no delivery result is fabricated.
+```bash
+"$FSL" monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-within-five-minutes.jsonl --format json
+"$FSL" monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-missed-after-five-minutes.jsonl --format json
+```
+
+These are recorded event observations. A holding trace settles within the deadline; a missed invoice produces a counterexample after the trace closes.

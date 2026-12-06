@@ -14,14 +14,4 @@ cd examples/parts-saga
 "$FSL" compile requests/protocol-compiles.json --format json
 ```
 
-The compile result checks syntax and protocol structure. It does not claim that the behavior is safe.
-
-## Behavior analysis is staged
-
-The real analysis request is in CI's staged layer. The pinned driver currently refuses it before producing a behavior verdict. The case records today's exit code and the exit code expected when the capability is ready; no result is simulated.
-
-```bash
-"$FSL" analyze requests/analyze/saga-deadlock-free.json --format json
-```
-
-The staged case is linked to PLAT-1752. Publish a behavior verdict only after the request returns one from the real analyzer.
+The compile result checks syntax and protocol structure. It does not analyze behavior.

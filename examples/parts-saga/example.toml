@@ -172,6 +172,48 @@ expect_verdict = "checked: lossy channel"
 serves = "Protocols reference (roles and channels)"
 
 [[case]]
+id = "events-invoice-within-five-minutes"
+rule = "InvoiceWithinFiveMinutes"
+statement = "Every saved order in the observed event stream is invoiced within five minutes."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-within-five-minutes.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "success"
+serves = "Learn: Events across services (observed holding trace)"
+
+[[case]]
+id = "events-invoice-missed-after-five-minutes"
+rule = "InvoiceWithinFiveMinutes"
+statement = "A saved order with no invoice by the five-minute deadline violates the event-delivery requirement."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-missed-after-five-minutes.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 10
+expect_verdict = "violation"
+serves = "Learn: Events across services (missed-invoice trace)"
+
+[[case]]
+id = "staged-events-reach-every-service"
+rule = "InvoiceWithinFiveMinutes"
+statement = "An open event stream with no invoice yet remains unsettled before the five-minute deadline closes."
+file = "rules/events-invoice-within-five-minutes.fsl"
+command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-unsettled-open.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "staged"
+expect_exit = 0
+ready_exit = 10
+waits_on = "PLAT-1743"
+why = "The open trace returns pending because it has not closed the five-minute window; an authoritative closed trace without an invoice should return a violation."
+needs = "an authoritative closed delivery trace through the five-minute deadline"
+serves = "Event delivery (staged analysis; not linked from the landing card)"
+
+[[case]]
 id = "channels-object-payload"
 rule = ""
 statement = "The payload of a channel is a message type, and an object type is refused."

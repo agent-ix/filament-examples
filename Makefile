@@ -6,7 +6,8 @@ RUN = $(FSL_EXAMPLES)
 
 .PHONY: tutorial-test tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-values-and-types-drift tutorial-battery-test tutorial-maintenance-test tutorial-fulfillment-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test
 .PHONY: tutorial-control-loop-timing-test tutorial-control-loop-timing-drift
-tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test tutorial-battery-test tutorial-maintenance-test tutorial-fulfillment-test
+.PHONY: tutorial-choreographies-test tutorial-events-test tutorial-refinement-test tutorial-probability-test
+tutorial-test: tutorial-first-rule-test tutorial-write-model-test tutorial-business-rules-test tutorial-values-and-types-test tutorial-interlocks-test tutorial-pump-and-valve-test tutorial-process-steps-test tutorial-trace-evidence-test tutorial-check-a-design-test tutorial-check-a-rollout-plan-test tutorial-control-loop-timing-test tutorial-battery-test tutorial-maintenance-test tutorial-fulfillment-test tutorial-choreographies-test tutorial-events-test tutorial-refinement-test tutorial-probability-test
 tutorial-first-rule-test:
 	$(NODE) tools/steps.mjs run tutorials/first-rule/steps.md --host --copy examples/shop
 tutorial-write-model-test:
@@ -44,6 +45,17 @@ tutorial-pump-and-valve-drift:
 
 tutorial-control-loop-timing-test: tutorial-control-loop-timing-drift
 	$(NODE) tools/steps.mjs run tutorials/control-loop-timing/steps.md --host --copy examples/rover
+tutorial-choreographies-test:
+	$(RUN) check examples/parts-saga --case 'parts-saga/protocol-compiles'
+	$(RUN) staged examples/parts-saga
+tutorial-events-test:
+	$(RUN) check examples/parts-saga --case 'parts-saga/channels-loss-head' --case 'parts-saga/events-invoice-*'
+	$(RUN) staged examples/parts-saga
+tutorial-refinement-test:
+	$(RUN) check examples/shop --case 'shop/staged-client-charges-once' --case 'shop/refinement-charge-twice'
+tutorial-probability-test:
+	$(RUN) check examples/architecture --case 'architecture/availability-holds' --case 'architecture/staged-availability-missed'
+
 tutorial-control-loop-timing-drift:
 	@$(RUN) check examples/rover --case rover/safe-stop-ms-in-time --case rover/safe-stop-ms-late --case rover/safe-stop-ms-monitor-in-time --case rover/safe-stop-ms-monitor-late --case rover/staged-control-loop-schedulable --case rover/control-loop-overloaded
 

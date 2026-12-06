@@ -1,0 +1,7 @@
+language "ix:native" edition "1-draft";
+profile t = "filament.temporal.timestamped-event.finite-window/v1";
+record Delivery { saved: Boolean; invoiced: Boolean; }
+
+temporal InvoiceWithinFiveMinutes using t over (s: Delivery) clock "plant-ms" on each (e: Delivery) when (e.saved) {
+  eventually[0,300000] holds(s.invoiced)
+}
