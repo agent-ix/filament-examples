@@ -1,0 +1,39 @@
+# Production jobs avoid a machine's maintenance window.
+name = "production-schedule"
+summary = "Production jobs are scheduled outside planned machine maintenance."
+model = "model/production.semantic-ir.json"
+
+[[case]]
+id = "maintenance-safe"
+rule = "RespectsMaintenance"
+statement = "A production job runs entirely before or after the machine's maintenance window."
+file = "rules/maintenance.fsl"
+command = "run requests/maintenance-safe.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Tutorial: maintenance-window scheduling"
+
+[[case]]
+id = "maintenance-overlap"
+rule = "RespectsMaintenance"
+statement = "A production job runs entirely before or after the machine's maintenance window."
+file = "rules/maintenance.fsl"
+command = "run requests/maintenance-overlap.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Tutorial: maintenance-window scheduling"
+
+[[case]]
+id = "staged-maintenance-schedule"
+rule = "RespectsMaintenance"
+statement = "The selected production schedule avoids every machine maintenance window."
+file = "rules/maintenance.fsl"
+command = "run requests/staged-maintenance-schedule.json"
+status = "staged"
+expect_exit = 10
+ready_exit = 0
+waits_on = "QSL-1978"
+why = "The current candidate overlaps maintenance; schedule optimization has no implementation plan."
+needs = "an optimizer-selected schedule outside maintenance"

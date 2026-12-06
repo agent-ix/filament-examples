@@ -1,0 +1,261 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://example/production-schedule/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "example/production-schedule",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "population"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.population/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "value_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.value-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://example/production-schedule/Hour",
+      "displayName": "Hour",
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/production-schedule/Hour",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/production-schedule/Hour"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/production-schedule/Hour/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Hour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Hour"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/production-schedule/Hour/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "48"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Hour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Hour"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/production-schedule/Job",
+      "displayName": "Job",
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/production-schedule/Job",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/production-schedule/Job"
+          ]
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://example/production-schedule/Job/startHour",
+          "name": "startHour",
+          "typeRef": "ix://example/production-schedule/Hour",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Job/startHour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Job/startHour"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/production-schedule/Job/endHour",
+          "name": "endHour",
+          "typeRef": "ix://example/production-schedule/Hour",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Job/endHour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Job/endHour"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/production-schedule/Job/maintenanceStartHour",
+          "name": "maintenanceStartHour",
+          "typeRef": "ix://example/production-schedule/Hour",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Job/maintenanceStartHour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Job/maintenanceStartHour"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/production-schedule/Job/maintenanceEndHour",
+          "name": "maintenanceEndHour",
+          "typeRef": "ix://example/production-schedule/Hour",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/production-schedule/Job/maintenanceEndHour",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/production-schedule/Job/maintenanceEndHour"
+              ]
+            }
+          }
+        }
+      ],
+      "operations": []
+    }
+  ],
+  "populations": [
+    {
+      "identity": "ix://example/production-schedule/jobs",
+      "displayName": "jobs",
+      "kind": {
+        "module": "example/production-schedule",
+        "name": "population"
+      },
+      "members": [
+        "ix://example/production-schedule/Job"
+      ],
+      "extent": "closed",
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/production-schedule/jobs",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/production-schedule/jobs"
+          ]
+        }
+      }
+    }
+  ]
+}

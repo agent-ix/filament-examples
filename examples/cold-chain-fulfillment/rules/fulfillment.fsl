@@ -1,0 +1,9 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model Fulfillment = "example/cold-chain-fulfillment";
+
+// A shipment meets both cold-chain and departure limits.
+invariant ColdChainAndCutoff using v on Fulfillment::Shipment at current {
+  self.coldWaitMinutes <= self.maximumColdWaitMinutes
+    and self.truckDepartureMinute <= self.truckCutoffMinute
+}

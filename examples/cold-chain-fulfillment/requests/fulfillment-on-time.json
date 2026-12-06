@@ -1,0 +1,45 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/fulfillment.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cold-chain-fulfillment/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/fulfillment.fsl",
+        "authority": "example",
+        "identity": "example:cold-chain-fulfillment/rules",
+        "document": "rules",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "clause": {
+          "name": "ColdChainAndCutoff",
+          "observation": "current",
+          "self": {
+            "population": "ix://example/cold-chain-fulfillment/shipments",
+            "key": "safe"
+          },
+          "anchor": {
+            "kind": "handler",
+            "name": "validate"
+          }
+        }
+      },
+      "observations": {
+        "current": "../data/fulfillment-on-time.json"
+      }
+    }
+  }
+}

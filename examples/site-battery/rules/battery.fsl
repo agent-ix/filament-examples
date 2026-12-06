@@ -1,0 +1,10 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model Battery = "example/site-battery";
+
+// A schedule must keep its reserve and limit charge-power changes.
+invariant BatteryScheduleSafe using v on Battery::BatteryStep at current {
+  self.stateOfCharge >= self.minimumStateOfCharge
+    and self.chargePower <= self.previousChargePower + self.rampLimit
+    and self.previousChargePower <= self.chargePower + self.rampLimit
+}

@@ -36,6 +36,9 @@ The table lists each system with the number of cases that run today and the numb
 | [library](examples/library) | Shop | 6 | 0 |
 | [robot-routes](examples/robot-routes) | Planning | 4 | 0 |
 | [cloud-bills](examples/cloud-bills) | Planning | 5 | 0 |
+| [cold-chain-fulfillment](examples/cold-chain-fulfillment) | Planning | 2 | 1 |
+| [production-schedule](examples/production-schedule) | Planning | 2 | 1 |
+| [site-battery](examples/site-battery) | Planning | 3 | 1 |
 
 ## Beyond FSL
 

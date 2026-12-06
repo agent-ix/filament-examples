@@ -1,0 +1,261 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://example/cold-chain-fulfillment/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "example/cold-chain-fulfillment",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "population"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.population/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "value_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.value-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://example/cold-chain-fulfillment/Minute",
+      "displayName": "Minute",
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/cold-chain-fulfillment/Minute",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/cold-chain-fulfillment/Minute"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Minute/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Minute",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Minute"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Minute/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "1440"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Minute",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Minute"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/cold-chain-fulfillment/Shipment",
+      "displayName": "Shipment",
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/cold-chain-fulfillment/Shipment",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/cold-chain-fulfillment/Shipment"
+          ]
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Shipment/coldWaitMinutes",
+          "name": "coldWaitMinutes",
+          "typeRef": "ix://example/cold-chain-fulfillment/Minute",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Shipment/coldWaitMinutes",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Shipment/coldWaitMinutes"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Shipment/maximumColdWaitMinutes",
+          "name": "maximumColdWaitMinutes",
+          "typeRef": "ix://example/cold-chain-fulfillment/Minute",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Shipment/maximumColdWaitMinutes",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Shipment/maximumColdWaitMinutes"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Shipment/truckDepartureMinute",
+          "name": "truckDepartureMinute",
+          "typeRef": "ix://example/cold-chain-fulfillment/Minute",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Shipment/truckDepartureMinute",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Shipment/truckDepartureMinute"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/cold-chain-fulfillment/Shipment/truckCutoffMinute",
+          "name": "truckCutoffMinute",
+          "typeRef": "ix://example/cold-chain-fulfillment/Minute",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/cold-chain-fulfillment/Shipment/truckCutoffMinute",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/cold-chain-fulfillment/Shipment/truckCutoffMinute"
+              ]
+            }
+          }
+        }
+      ],
+      "operations": []
+    }
+  ],
+  "populations": [
+    {
+      "identity": "ix://example/cold-chain-fulfillment/shipments",
+      "displayName": "shipments",
+      "kind": {
+        "module": "example/cold-chain-fulfillment",
+        "name": "population"
+      },
+      "members": [
+        "ix://example/cold-chain-fulfillment/Shipment"
+      ],
+      "extent": "closed",
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/cold-chain-fulfillment/shipments",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/cold-chain-fulfillment/shipments"
+          ]
+        }
+      }
+    }
+  ]
+}

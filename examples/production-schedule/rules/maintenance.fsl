@@ -1,0 +1,9 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model Production = "example/production-schedule";
+
+// A job may finish before maintenance starts or begin after it ends.
+invariant RespectsMaintenance using v on Production::Job at current {
+  self.endHour <= self.maintenanceStartHour
+    or self.startHour >= self.maintenanceEndHour
+}

@@ -4282,6 +4282,66 @@
       "needs": null
     },
     {
+      "system": "cold-chain-fulfillment",
+      "case": "fulfillment-on-time",
+      "status": "running",
+      "rule": "ColdChainAndCutoff",
+      "statement": "A cold-chain shipment stays within its wait limit and leaves before the truck cutoff.",
+      "rule_file": "examples/cold-chain-fulfillment/rules/fulfillment.fsl",
+      "data_files": [
+        "examples/cold-chain-fulfillment/data/fulfillment-on-time.json"
+      ],
+      "request_file": "examples/cold-chain-fulfillment/requests/fulfillment-on-time.json",
+      "expected_file": "examples/cold-chain-fulfillment/expected/fulfillment-on-time.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "cold-chain-fulfillment",
+      "case": "cold-wait-exceeded",
+      "status": "running",
+      "rule": "ColdChainAndCutoff",
+      "statement": "A cold-chain shipment stays within its wait limit and leaves before the truck cutoff.",
+      "rule_file": "examples/cold-chain-fulfillment/rules/fulfillment.fsl",
+      "data_files": [
+        "examples/cold-chain-fulfillment/data/cold-wait-exceeded.json"
+      ],
+      "request_file": "examples/cold-chain-fulfillment/requests/cold-wait-exceeded.json",
+      "expected_file": "examples/cold-chain-fulfillment/expected/cold-wait-exceeded.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "cold-chain-fulfillment",
+      "case": "staged-fulfillment-plan",
+      "status": "staged",
+      "rule": "ColdChainAndCutoff",
+      "statement": "A selected staffing plan meets the cold-chain wait and truck cutoff limits.",
+      "rule_file": "examples/cold-chain-fulfillment/rules/fulfillment.fsl",
+      "data_files": [
+        "examples/cold-chain-fulfillment/data/staged-fulfillment-plan.json"
+      ],
+      "request_file": "examples/cold-chain-fulfillment/requests/staged-fulfillment-plan.json",
+      "expected_file": "examples/cold-chain-fulfillment/expected/staged-fulfillment-plan.json",
+      "verdict": null,
+      "exit": 10,
+      "ready_exit": 0,
+      "engine": null,
+      "clock": null,
+      "waits_on": "QSL-1978",
+      "needs": "an optimizer-selected staffing plan within both limits"
+    },
+    {
       "system": "declarations-models",
       "case": "unit-zero-scale-refused",
       "status": "running",
@@ -19428,6 +19488,66 @@
       "needs": null
     },
     {
+      "system": "production-schedule",
+      "case": "maintenance-safe",
+      "status": "running",
+      "rule": "RespectsMaintenance",
+      "statement": "A production job runs entirely before or after the machine's maintenance window.",
+      "rule_file": "examples/production-schedule/rules/maintenance.fsl",
+      "data_files": [
+        "examples/production-schedule/data/maintenance-safe.json"
+      ],
+      "request_file": "examples/production-schedule/requests/maintenance-safe.json",
+      "expected_file": "examples/production-schedule/expected/maintenance-safe.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "production-schedule",
+      "case": "maintenance-overlap",
+      "status": "running",
+      "rule": "RespectsMaintenance",
+      "statement": "A production job runs entirely before or after the machine's maintenance window.",
+      "rule_file": "examples/production-schedule/rules/maintenance.fsl",
+      "data_files": [
+        "examples/production-schedule/data/maintenance-overlap.json"
+      ],
+      "request_file": "examples/production-schedule/requests/maintenance-overlap.json",
+      "expected_file": "examples/production-schedule/expected/maintenance-overlap.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "production-schedule",
+      "case": "staged-maintenance-schedule",
+      "status": "staged",
+      "rule": "RespectsMaintenance",
+      "statement": "The selected production schedule avoids every machine maintenance window.",
+      "rule_file": "examples/production-schedule/rules/maintenance.fsl",
+      "data_files": [
+        "examples/production-schedule/data/staged-maintenance-schedule.json"
+      ],
+      "request_file": "examples/production-schedule/requests/staged-maintenance-schedule.json",
+      "expected_file": "examples/production-schedule/expected/staged-maintenance-schedule.json",
+      "verdict": null,
+      "exit": 10,
+      "ready_exit": 0,
+      "engine": null,
+      "clock": null,
+      "waits_on": "QSL-1978",
+      "needs": "an optimizer-selected schedule outside maintenance"
+    },
+    {
       "system": "robot-routes",
       "case": "separated",
       "status": "running",
@@ -24749,6 +24869,86 @@
       "clock": null,
       "waits_on": null,
       "needs": null
+    },
+    {
+      "system": "site-battery",
+      "case": "battery-in-range",
+      "status": "running",
+      "rule": "BatteryScheduleSafe",
+      "statement": "The battery stays above its charge floor and within its charge-power ramp limit.",
+      "rule_file": "examples/site-battery/rules/battery.fsl",
+      "data_files": [
+        "examples/site-battery/data/battery-in-range.json"
+      ],
+      "request_file": "examples/site-battery/requests/battery-in-range.json",
+      "expected_file": "examples/site-battery/expected/battery-in-range.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "site-battery",
+      "case": "battery-floor-breach",
+      "status": "running",
+      "rule": "BatteryScheduleSafe",
+      "statement": "The battery stays above its charge floor and within its charge-power ramp limit.",
+      "rule_file": "examples/site-battery/rules/battery.fsl",
+      "data_files": [
+        "examples/site-battery/data/battery-floor-breach.json"
+      ],
+      "request_file": "examples/site-battery/requests/battery-floor-breach.json",
+      "expected_file": "examples/site-battery/expected/battery-floor-breach.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "site-battery",
+      "case": "battery-ramp-exceeded",
+      "status": "running",
+      "rule": "BatteryScheduleSafe",
+      "statement": "The battery stays above its charge floor and within its charge-power ramp limit.",
+      "rule_file": "examples/site-battery/rules/battery.fsl",
+      "data_files": [
+        "examples/site-battery/data/battery-ramp-exceeded.json"
+      ],
+      "request_file": "examples/site-battery/requests/battery-ramp-exceeded.json",
+      "expected_file": "examples/site-battery/expected/battery-ramp-exceeded.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "site-battery",
+      "case": "staged-battery-candidate",
+      "status": "staged",
+      "rule": "BatteryScheduleSafe",
+      "statement": "A selected charging schedule stays above its charge floor and within its power ramp limit.",
+      "rule_file": "examples/site-battery/rules/battery.fsl",
+      "data_files": [
+        "examples/site-battery/data/staged-battery-candidate.json"
+      ],
+      "request_file": "examples/site-battery/requests/staged-battery-candidate.json",
+      "expected_file": "examples/site-battery/expected/staged-battery-candidate.json",
+      "verdict": null,
+      "exit": 10,
+      "ready_exit": 0,
+      "engine": null,
+      "clock": null,
+      "waits_on": "QSL-1978",
+      "needs": "an optimizer-selected safe battery schedule"
     },
     {
       "system": "types-checking",
