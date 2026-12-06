@@ -407,9 +407,9 @@
         "settled_by": "result"
       },
       "replay": {
-        "reproduced": true,
+        "status": "reproduced-with-evaluated-witness",
         "target": {
-          "state_clause": "DuplicateChargesAgain"
+          "refinement": "DuplicateChargesAgain"
         }
       },
       "request": {
@@ -436,6 +436,24 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:shop/client-charges-twice",
+                  "path": [
+                    "relation",
+                    "refinement",
+                    "DuplicateChargesAgain"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",
