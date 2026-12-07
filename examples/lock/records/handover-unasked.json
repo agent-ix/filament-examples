@@ -2,10 +2,15 @@
   "format": "filament.protocol-recording/1",
   "identity": {"authority": "example", "identity": "example:lock/handover-unasked"},
   "protocol": "Handover",
+  "execution_instance": {
+    "authority": "example/workflow",
+    "kind": "workflow-instance",
+    "identity": [119, 45, 49]
+  },
   "observations": [
-    {"kind": "receive", "node": "Handover::Main::Heard", "role": "Holder", "instance": "w-1",
+    {"kind": "receive", "node": "Handover::Main::Heard", "role": "Holder", "instance": {"authority": "example/workflow", "kind": "workflow-instance", "identity": [119, 45, 49]},
      "keys": {"message": "m-1", "delivery": "d-1"}, "record": {"granted": true}},
-    {"kind": "finish", "node": "Handover::Done", "role": "Holder", "instance": "w-1",
+    {"kind": "finish", "node": "Handover::Done", "role": "Holder", "instance": {"authority": "example/workflow", "kind": "workflow-instance", "identity": [119, 45, 49]},
      "keys": {}, "record": {"done": true}}
   ],
   "local_order": {"Holder": [0, 1]},
