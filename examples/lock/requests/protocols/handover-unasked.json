@@ -11,6 +11,18 @@
       "authority": "example",
       "identity": "example:lock/lock-free"
     },
+    "subject": {
+      "initial_states": [{"authority": "example", "identity": "example:lock/lock-free"}],
+      "universes": [{"authority": "example", "identity": "example:lock/lock-free"}],
+      "protocol": {
+        "protocol": "Handover",
+        "over": {"reference": {"population": "ix://example/lock/locks", "key": "m"}},
+        "roles": {
+          "Asker": {"type": "model-binding", "selection": "example/lock"},
+          "Holder": {"type": "model-binding", "selection": "example/lock"}
+        }
+      }
+    },
     "models": [
       {
         "format": "semantic-ir/2.0.0",
@@ -44,23 +56,7 @@
       {
         "claim": "Handover",
         "kind": "global-conformance",
-        "temporal": {
-          "subject": {
-            "protocol": {
-              "protocol": "Handover",
-              "over": {
-                "reference": {
-                  "population": "ix://example/lock/locks",
-                  "key": "m"
-                }
-              },
-              "roles": {
-                "Asker": {"type": "model-binding", "selection": "example/lock"},
-                "Holder": {"type": "model-binding", "selection": "example/lock"}
-              }
-            }
-          }
-        },
+        "temporal": {"item_kind": "formula"},
         "assessed_root": {
           "observation": {
             "authority": "example",
