@@ -7,6 +7,10 @@
       "revision_namespace": "example",
       "revision": "1"
     },
+    "source_observation": {
+      "authority": "example",
+      "identity": "example:lock/lock-free"
+    },
     "models": [
       {
         "format": "semantic-ir/2.0.0",
