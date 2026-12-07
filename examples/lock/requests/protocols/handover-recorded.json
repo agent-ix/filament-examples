@@ -34,6 +34,18 @@
       {
         "claim": "Handover",
         "kind": "global-conformance",
+        "assessed_root": {
+          "observation": {
+            "authority": "example",
+            "identity": "example:lock/lock-free"
+          },
+          "subject": {
+            "tag": "object",
+            "universe": "{\"package\":\"example/lock\",\"path\":[\"Lock\"],\"ordinal\":0}",
+            "type": "[{\"package\":\"example/lock\",\"node\":\"ix://example/lock/Lock\"}]",
+            "object_identity": "m"
+          }
+        },
         "execution_instance": {
           "authority": "example/workflow",
           "kind": "workflow-instance",
