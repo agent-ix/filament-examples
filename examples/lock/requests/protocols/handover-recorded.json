@@ -45,7 +45,6 @@
         "claim": "Handover",
         "kind": "global-conformance",
         "temporal": {
-          "item_kind": "deadlock-freedom",
           "subject": {
             "protocol": {
               "protocol": "Handover",
