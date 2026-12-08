@@ -1,0 +1,13 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "example:engines/replay-entry-pre"
+  },
+  "observation": "pre",
+  "anchor": {
+    "kind": "initialization",
+    "name": "entry"
+  },
+  "populations": []
+}

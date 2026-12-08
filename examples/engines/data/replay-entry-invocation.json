@@ -1,0 +1,28 @@
+{
+  "format": "filament.state.invocation/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "example:engines/replay-entry-run",
+    "revision_namespace": "example",
+    "revision": "1"
+  },
+  "context": "ix://example/engines/replay-entry",
+  "operation": "entry",
+  "self": null,
+  "pre": {
+    "identity": {
+      "authority": "example",
+      "identity": "example:engines/replay-entry-pre"
+    }
+  },
+  "parameters": {},
+  "post": {
+    "identity": {
+      "authority": "example",
+      "identity": "example:engines/replay-entry-post"
+    }
+  },
+  "result": null,
+  "created": [],
+  "deleted": []
+}
