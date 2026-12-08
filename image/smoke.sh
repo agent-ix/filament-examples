@@ -63,7 +63,7 @@ done
 # The examples write into their folders, so run a scratch copy.
 work=$(mktemp -d)
 cp -R /opt/filament-examples/. "$work"
-fsl-examples --root "$work" check \
+FSL=fsl fsl-examples --root "$work" check \
   --exclude-case declarations-models/qsl-2755-dangling-model-reference-refused \
   --exclude-case rover/control-loop-overloaded \
   --exclude-case rover/staged-control-loop-schedulable
