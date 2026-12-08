@@ -41,7 +41,7 @@
           },
           "subject": {
             "tag": "object",
-            "universe": "{\"package\":\"example/lock\",\"path\":[\"Lock\"],\"ordinal\":0}",
+            "universe": "{\"package\":\"example/lock\",\"path\":[\"model\",\"object_type\",\"ix://example/lock/Lock\"],\"ordinal\":0}",
             "type": "[{\"package\":\"example/lock\",\"node\":\"ix://example/lock/Lock\"}]",
             "object_identity": "m"
           }
