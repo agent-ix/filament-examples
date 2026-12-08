@@ -553,6 +553,66 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:lock/one-served",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 17
+                    },
+                    {
+                      "node": 5
+                    },
+                    "model-steps",
+                    "kind",
+                    {
+                      "node": 5
+                    },
+                    "origin",
+                    {
+                      "node": 12
+                    },
+                    {
+                      "node": 23
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.infinite-trace/v1",
+                    "temporal",
+                    {
+                      "node": 2
+                    },
+                    {
+                      "node": 2
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/lock",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/lock/Lock"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

@@ -92,8 +92,8 @@
           }
         },
         "extent": {
-          "bounds": [],
-          "classification": "bounded"
+          "classification": "unbounded",
+          "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",
         "request_index": 0,

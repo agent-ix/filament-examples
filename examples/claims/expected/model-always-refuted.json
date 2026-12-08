@@ -213,6 +213,63 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:claims/dial",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 18
+                    },
+                    {
+                      "node": 5
+                    },
+                    "model-steps",
+                    "kind",
+                    {
+                      "node": 5
+                    },
+                    "origin",
+                    {
+                      "node": 31
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.infinite-trace/v1",
+                    "temporal",
+                    {
+                      "node": 2
+                    },
+                    {
+                      "node": 2
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/dial",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/dial/Dial"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

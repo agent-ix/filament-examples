@@ -1,6 +1,16 @@
 {
   "format": "native-analyze/1",
   "request": {
+    "source_observation": {
+      "authority": "example",
+      "identity": "example:lock/lock-free"
+    },
+    "invocation": {
+      "authority": "example",
+      "identity": "example:lock/handover-recorded-run",
+      "revision_namespace": "example",
+      "revision": "1"
+    },
     "models": [
       {
         "format": "semantic-ir/2.0.0",
@@ -34,6 +44,19 @@
       {
         "claim": "Handover",
         "kind": "global-conformance",
+        "temporal": {
+          "item_kind": "formula",
+          "subject": {
+            "protocol": {
+              "protocol": "Handover",
+              "over": {"reference": {"population": "ix://example/lock/locks", "key": "m"}},
+              "roles": {
+                "Asker": {"type": "model-binding", "selection": "example/lock"},
+                "Holder": {"type": "model-binding", "selection": "example/lock"}
+              }
+            }
+          }
+        },
         "assessed_root": {
           "observation": {
             "authority": "example",
@@ -41,7 +64,7 @@
           },
           "subject": {
             "tag": "object",
-            "universe": "{\"package\":\"example/lock\",\"path\":[\"Lock\"],\"ordinal\":0}",
+            "universe": "{\"package\":\"example/lock\",\"path\":[\"model\",\"object_type\",\"ix://example/lock/Lock\"],\"ordinal\":0}",
             "type": "[{\"package\":\"example/lock\",\"node\":\"ix://example/lock/Lock\"}]",
             "object_identity": "m"
           }
