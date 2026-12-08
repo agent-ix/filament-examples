@@ -56,7 +56,19 @@
       {
         "claim": "Handover",
         "kind": "global-conformance",
-        "temporal": {"item_kind": "formula"},
+        "temporal": {
+          "item_kind": "formula",
+          "subject": {
+            "protocol": {
+              "protocol": "Handover",
+              "over": {"reference": {"population": "ix://example/lock/locks", "key": "m"}},
+              "roles": {
+                "Asker": {"type": "model-binding", "selection": "example/lock"},
+                "Holder": {"type": "model-binding", "selection": "example/lock"}
+              }
+            }
+          }
+        },
         "assessed_root": {
           "observation": {
             "authority": "example",
