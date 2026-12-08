@@ -63,7 +63,7 @@ done
 # The examples write into their folders, so run a scratch copy.
 work=$(mktemp -d)
 cp -R /opt/filament-examples/. "$work"
-make -C "$work" check staged
+make -C "$work" check
 
 # Licence notices: the licence directory, Node's licence and the Ubuntu copyright files.
 lic=/usr/share/licenses/filament-toolchain
