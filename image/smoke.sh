@@ -12,20 +12,52 @@ make --version | head -1
 git --version
 node --version
 
-# These are the driver's build's unrouted verbs (fsl-cli/tests/verbs.rs).
+# Check the driver's routed usage refusals and its unknown-verb response.
 for verb in prove generate inspect render; do
   status=0
-  result=$(fsl "$verb" --format json) || status=$?
-  [ "$status" -eq 21 ] || { echo "fsl $verb exited $status, expected 21"; exit 1; }
-  printf '%s\n' "$result" | jq -e -s --arg verb "$verb" '
-    length == 1 and
-    .[0].operation == $verb and
-    .[0].category == "unsupported" and
-    .[0].diagnostics[0].code == "unsupported_operation" and
-    .[0].diagnostics[0].cause == "operation-not-routed" and
-    .[0].diagnostics[0].detail.verb == $verb and
-    (.[0].diagnostics[0].message | contains($verb))
-  ' >/dev/null || { echo "fsl $verb returned an unexpected unsupported response"; exit 1; }
+  result=$(fsl "$verb" --format json 2>&1) || status=$?
+  [ "$status" -eq 20 ] || { echo "fsl $verb exited $status, expected 20"; exit 1; }
+  case "$verb" in
+    prove)
+      printf '%s\n' "$result" | jq -e -s '
+        length == 1 and
+        .[0].operation == "prove" and
+        .[0].category == "refusal" and
+        .[0].diagnostics[0].code == "invalid-request" and
+        .[0].diagnostics[0].cause == null and
+        .[0].diagnostics[0].details == null and
+        .[0].diagnostics[0].message == "usage: fsl prove [options] <request-file>"
+      ' >/dev/null || { echo "fsl prove returned an unexpected response"; exit 1; }
+      ;;
+    generate)
+      printf '%s\n' "$result" | jq -e -s '
+        length == 1 and
+        .[0].operation == "generate" and
+        .[0].category == "refusal" and
+        .[0].diagnostics[0].code == "invalid-request" and
+        .[0].diagnostics[0].cause == null and
+        .[0].diagnostics[0].details == null and
+        .[0].diagnostics[0].message == "usage: fsl generate [options] <request-file>"
+      ' >/dev/null || { echo "fsl generate returned an unexpected response"; exit 1; }
+      ;;
+    inspect)
+      printf '%s\n' "$result" | jq -e -s '
+        length == 1 and
+        .[0].operation == "inspect" and
+        .[0].category == "refusal" and
+        .[0].diagnostics[0].code == "invalid-request" and
+        .[0].diagnostics[0].cause == null and
+        .[0].diagnostics[0].details == null and
+        .[0].diagnostics[0].message == "inspect requires --handoff <directory>"
+      ' >/dev/null || { echo "fsl inspect returned an unexpected response"; exit 1; }
+      ;;
+    render)
+      [ "$result" = 'unknown verb `render`; verbs are parse, format, check, compile, run, export, analyze, monitor, prove, replay, generate, inspect; run `fsl --help` for usage' ] || {
+        echo "fsl render returned an unexpected unknown-verb response"
+        exit 1
+      }
+      ;;
+  esac
 done
 
 # The examples write into their folders, so run a scratch copy.
