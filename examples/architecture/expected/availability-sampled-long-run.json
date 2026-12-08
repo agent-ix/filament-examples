@@ -16,7 +16,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.2.4"
         }
       },
       "category": "success",
