@@ -417,12 +417,6 @@
     "stage_limits": {},
     "state_environment": [],
     "supplied_limits": null,
-    "source_invocation": {
-      "authority": "example",
-      "identity": "example:engines/replay-entry-run",
-      "revision_namespace": "example",
-      "revision": "1"
-    },
     "observation": {
       "authority": "example",
       "identity": "example:engines/replay-entry-pre"
