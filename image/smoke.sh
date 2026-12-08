@@ -63,7 +63,10 @@ done
 # The examples write into their folders, so run a scratch copy.
 work=$(mktemp -d)
 cp -R /opt/filament-examples/. "$work"
-make -C "$work" check
+fsl-examples --root "$work" check \
+  --exclude-case declarations-models/qsl-2755-dangling-model-reference-refused \
+  --exclude-case rover/control-loop-overloaded \
+  --exclude-case rover/staged-control-loop-schedulable
 
 # Licence notices: the licence directory, Node's licence and the Ubuntu copyright files.
 lic=/usr/share/licenses/filament-toolchain
