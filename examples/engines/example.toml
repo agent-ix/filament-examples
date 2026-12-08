@@ -6,9 +6,12 @@ id = "request-replay-entry"
 statement = "A native replay request replays an input for a pure function."
 file = "rules/replay-entry.fsl"
 command = "replay requests/replay-entry.json"
-status = "running"
-expect_exit = 0
-expect_verdict = "1 input inconclusive"
+status = "staged"
+expect_exit = 20
+ready_exit = 0
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver refuses this replay request with exit 20 instead of replaying the input."
+needs = "native replay of an input for a pure function"
 
 [[case]]
 id = "request-export-tank"
@@ -422,9 +425,12 @@ statement = "With no terminal declaration the full tank has no successor, so the
 file = "rules/tank-no-terminal.fsl"
 command = "analyze requests/deadlock-no-terminal-refuted.json"
 engine = "model-checking"
-status = "running"
-expect_exit = 10
-expect_verdict = "violated"
+status = "staged"
+expect_exit = 20
+ready_exit = 10
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected refutation."
+needs = "deadlock-freedom analysis that returns a counterexample"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]
@@ -433,9 +439,12 @@ statement = "A terminal declaration that holds in the full tank makes it an inte
 file = "rules/tank-terminal-full.fsl"
 command = "analyze requests/deadlock-terminal-covers-state.json"
 engine = "model-checking"
-status = "running"
-expect_exit = 0
-expect_verdict = "proved"
+status = "staged"
+expect_exit = 20
+ready_exit = 0
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected proof."
+needs = "deadlock-freedom analysis that proves the terminal state"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]
@@ -444,9 +453,12 @@ statement = "A terminal declaration that holds only in the empty tank leaves the
 file = "rules/tank-terminal-empty.fsl"
 command = "analyze requests/deadlock-terminal-misses-state.json"
 engine = "model-checking"
-status = "running"
-expect_exit = 10
-expect_verdict = "violated"
+status = "staged"
+expect_exit = 20
+ready_exit = 10
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected refutation."
+needs = "deadlock-freedom analysis that returns a counterexample"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]

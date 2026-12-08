@@ -24,14 +24,14 @@ The table lists each system with the number of cases that run today and the numb
 | [docs-captures](examples/docs-captures) | Language | 7 | 0 |
 | [docs-values](examples/docs-values) | Language | 15 | 0 |
 | [language-values](examples/language-values) | Language | 44 | 0 |
-| [engines](examples/engines) | Language | 49 | 4 |
+| [engines](examples/engines) | Language | 45 | 8 |
 | [shop](examples/shop) | Shop | 163 | 2 |
 | [architecture](examples/architecture) | Enterprise | 52 | 2 |
 | [parts-saga](examples/parts-saga) | Distributed | 32 | 3 |
 | [cell](examples/cell) | Safety | 15 | 0 |
 | [rover](examples/rover) | Safety | 76 | 3 |
 | [run-inputs](examples/run-inputs) | Language | 32 | 0 |
-| [lock](examples/lock) | Safety | 25 | 1 |
+| [lock](examples/lock) | Safety | 23 | 3 |
 | [plant](examples/plant) | Safety | 8 | 0 |
 | [library](examples/library) | Shop | 6 | 0 |
 | [robot-routes](examples/robot-routes) | Planning | 4 | 0 |

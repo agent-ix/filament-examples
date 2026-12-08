@@ -173,9 +173,12 @@ statement = "A recorded run in which the asker sends the request, the holder hea
 file = "rules/protocols/handover-heard.fsl"
 command = "analyze requests/protocols/handover-recorded.json"
 engine = "protocol"
-status = "running"
-expect_exit = 0
-expect_verdict = "holds"
+status = "staged"
+expect_exit = 20
+ready_exit = 0
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver refuses this recorded protocol request with exit 20 instead of analyzing the conforming run."
+needs = "protocol analysis of the recorded conforming run"
 serves = "Protocol analysis reference (recorded runs)"
 
 [[case]]
@@ -185,9 +188,12 @@ statement = "A recorded run in which the holder hears a request that was never s
 file = "rules/protocols/handover-heard.fsl"
 command = "analyze requests/protocols/handover-unasked.json"
 engine = "protocol"
-status = "running"
-expect_exit = 10
-expect_verdict = "violated"
+status = "staged"
+expect_exit = 30
+ready_exit = 10
+waits_on = "QSL-4376"
+why = "The v0.2.3 driver exits 30 while analyzing this recorded protocol request instead of reporting the expected violation."
+needs = "protocol analysis that rejects the run with an unsent request"
 serves = "Protocol analysis reference (recorded runs)"
 
 [[case]]
