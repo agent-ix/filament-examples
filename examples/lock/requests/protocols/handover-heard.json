@@ -1,6 +1,10 @@
 {
   "format": "native-analyze/1",
   "request": {
+    "source_observation": {
+      "authority": "example",
+      "identity": "example:lock/lock-free"
+    },
     "invocation": {
       "authority": "example",
       "identity": "example:lock/handover-heard-run",
