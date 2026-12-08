@@ -14,6 +14,16 @@
         "authority": "example",
         "bytes_path": "../rules/replay-entry.fsl",
         "identity": "example:engines/replay-entry"
+      },
+      {
+        "authority": "example",
+        "bytes_path": "../data/replay-entry-invocation.json",
+        "identity": "example:engines/replay-entry-run"
+      },
+      {
+        "authority": "example",
+        "bytes_path": "../data/replay-entry-pre.json",
+        "identity": "example:engines/replay-entry-pre"
       }
     ],
     "declared_domains": [],
@@ -416,14 +426,6 @@
     "observation": {
       "authority": "example",
       "identity": "example:engines/replay-entry-pre"
-    },
-    "documents": [
-      {
-        "file": "../data/replay-entry-invocation.json"
-      },
-      {
-        "file": "../data/replay-entry-pre.json"
-      }
-    ]
+    }
   }
 }
