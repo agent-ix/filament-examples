@@ -1,11 +1,14 @@
 {
-  "category": "violation",
-  "last_stage": "S8",
+  "category": "refusal",
+  "last_stage": "S6c",
   "result": null,
   "first_diagnostic": null,
   "items": [
     {
       "accounting": {
+        "limits": {
+          "input_bytes": 1048576
+        },
         "request_index": 0,
         "settled_by": "result",
         "tool": {
@@ -14,12 +17,12 @@
         }
       },
       "axes": {
-        "activation": "active",
-        "execution": "completed",
-        "settlement": "decisive-counterexample",
-        "truth": "false"
+        "activation": "unavailable",
+        "execution": null,
+        "settlement": "unavailable",
+        "truth": null
       },
-      "category": "violation",
+      "category": "refusal",
       "claim_name": "Handover",
       "closure": {
         "premises": [
@@ -31,16 +34,6 @@
         "producer": "recording",
         "state": "closed"
       },
-      "counterexample": {
-        "kind": "recording",
-        "recording": "eyJjbG9zdXJlIjp7InByZW1pc2VzIjpbeyJraW5kIjoiZXhlY3V0aW9uIiwibm9kZSI6IkhhbmRvdmVyOjpEb25lIn1dLCJzdGF0ZSI6ImNsb3NlZCJ9LCJjb3JyZWxhdGlvbnMiOltdLCJmb3JtYXQiOiJmaWxhbWVudC5wcm90b2NvbC1yZWNvcmRpbmcvMSIsImxvY2FsX29yZGVyIjp7IkhvbGRlciI6WzAsMV19LCJvYnNlcnZhdGlvbnMiOlt7Imluc3RhbmNlIjoidy0xIiwia2V5cyI6eyJkZWxpdmVyeSI6ImQtMSIsIm1lc3NhZ2UiOiJtLTEifSwia2luZCI6InJlY2VpdmUiLCJub2RlIjoiSGFuZG92ZXI6Ok1haW46OkhlYXJkIiwicmVjb3JkIjp7ImdyYW50ZWQiOnRydWV9LCJyb2xlIjoiSG9sZGVyIn0seyJpbnN0YW5jZSI6InctMSIsImtleXMiOnt9LCJraW5kIjoiZmluaXNoIiwibm9kZSI6IkhhbmRvdmVyOjpEb25lIiwicmVjb3JkIjp7ImRvbmUiOnRydWV9LCJyb2xlIjoiSG9sZGVyIn1dLCJwcm90b2NvbCI6IkhhbmRvdmVyIn0=",
-        "trace_position": 0
-      },
-      "global": {
-        "basis": "decisive-counterexample",
-        "complete": false,
-        "label": "refuted"
-      },
       "obligations": [
         {
           "basis": "observed",
@@ -48,12 +41,21 @@
             "kind": "channel-premise",
             "node": "Ask"
           },
-          "verdict": "satisfied"
+          "verdict": "satisfied",
+          "witness": []
         },
         {
           "basis": "observed",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "enabledness",
             "node": "Handover::Done"
           },
@@ -65,7 +67,15 @@
         {
           "basis": "observed",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "constraint",
             "node": "Handover::Done"
           },
@@ -78,7 +88,15 @@
           "basis": "observed",
           "cause": "missing",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "causal-order",
             "node": "Handover::Main::Asked -> Handover::Main::Heard"
           },
@@ -88,7 +106,15 @@
           "basis": "observed",
           "cause": "missing",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "constraint",
             "node": "Handover::Main::Asked"
           },
@@ -98,7 +124,15 @@
           "basis": "observed",
           "cause": "unexpected",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "enabledness",
             "node": "Handover::Main::Heard"
           },
@@ -110,7 +144,15 @@
         {
           "basis": "observed",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "constraint",
             "node": "Handover::Main::Heard"
           },
@@ -122,7 +164,15 @@
         {
           "basis": "observed",
           "obligation": {
-            "instance": "w-1",
+            "instance": {
+              "authority": "example/workflow",
+              "identity": [
+                119,
+                45,
+                49
+              ],
+              "kind": "workflow-instance"
+            },
             "kind": "closure"
           },
           "verdict": "satisfied",
@@ -133,7 +183,10 @@
       ],
       "record": {
         "backend": "protocol-analysis",
-        "cause": null,
+        "cause": {
+          "code": "invalid_runtime_input",
+          "kind": "incomplete-input"
+        },
         "closure": {
           "premises": [
             {
@@ -144,10 +197,10 @@
           "producer": "recording",
           "state": "closed"
         },
-        "global": {
-          "basis": "decisive-counterexample",
-          "complete": false,
-          "label": "refuted"
+        "diagnostic": {
+          "cause": "missing-member",
+          "code": "invalid_runtime_input",
+          "detail": {}
         },
         "obligations": [
           {
@@ -156,12 +209,21 @@
               "kind": "channel-premise",
               "node": "Ask"
             },
-            "verdict": "satisfied"
+            "verdict": "satisfied",
+            "witness": []
           },
           {
             "basis": "observed",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "enabledness",
               "node": "Handover::Done"
             },
@@ -173,7 +235,15 @@
           {
             "basis": "observed",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "constraint",
               "node": "Handover::Done"
             },
@@ -186,7 +256,15 @@
             "basis": "observed",
             "cause": "missing",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "causal-order",
               "node": "Handover::Main::Asked -> Handover::Main::Heard"
             },
@@ -196,7 +274,15 @@
             "basis": "observed",
             "cause": "missing",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "constraint",
               "node": "Handover::Main::Asked"
             },
@@ -206,7 +292,15 @@
             "basis": "observed",
             "cause": "unexpected",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "enabledness",
               "node": "Handover::Main::Heard"
             },
@@ -218,7 +312,15 @@
           {
             "basis": "observed",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "constraint",
               "node": "Handover::Main::Heard"
             },
@@ -230,7 +332,15 @@
           {
             "basis": "observed",
             "obligation": {
-              "instance": "w-1",
+              "instance": {
+                "authority": "example/workflow",
+                "identity": [
+                  119,
+                  45,
+                  49
+                ],
+                "kind": "workflow-instance"
+              },
               "kind": "closure"
             },
             "verdict": "satisfied",
@@ -243,7 +353,7 @@
           "authority": "example",
           "identity": "example:lock/handover-unasked"
         },
-        "result": "refuted",
+        "result": "declined",
         "settled_by": "result"
       },
       "recording": {
@@ -251,6 +361,18 @@
         "identity": "example:lock/handover-unasked"
       },
       "request": {
+        "assessed_root": {
+          "observation": {
+            "authority": "example",
+            "identity": "example:lock/lock-free"
+          },
+          "subject": {
+            "object_identity": "m",
+            "tag": "object",
+            "type": "[{\"package\":\"example/lock\",\"node\":\"ix://example/lock/Lock\"}]",
+            "universe": "{\"package\":\"example/lock\",\"path\":[\"model\",\"object_type\",\"ix://example/lock/Lock\"],\"ordinal\":0}"
+          }
+        },
         "candidates": {
           "backends": [
             "protocol-analysis"
@@ -273,11 +395,21 @@
             "role": "declaration"
           }
         },
+        "execution_instance": {
+          "authority": "example/workflow",
+          "identity": [
+            119,
+            45,
+            49
+          ],
+          "kind": "workflow-instance"
+        },
         "extent": {
           "bounds": [],
           "classification": "bounded"
         },
         "kind": "global-conformance",
+        "memory": [],
         "recording": {
           "authority": "example",
           "identity": "example:lock/handover-unasked"
@@ -302,6 +434,26 @@
               }
             ],
             "proof_bounds": [],
+            "protocol": {
+              "capacities": {},
+              "over": {
+                "reference": {
+                  "key": "m",
+                  "population": "ix://example/lock/locks"
+                }
+              },
+              "protocol": "Handover",
+              "roles": {
+                "Asker": {
+                  "selection": "example/lock",
+                  "type": "model-binding"
+                },
+                "Holder": {
+                  "selection": "example/lock",
+                  "type": "model-binding"
+                }
+              }
+            },
             "universes": [
               {
                 "authority": "example",

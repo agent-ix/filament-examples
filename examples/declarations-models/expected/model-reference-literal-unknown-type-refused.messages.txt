@@ -1,1 +1,1 @@
-missing_declaration (missing-name)
+missing_declaration (missing-name): `Library::Absent`

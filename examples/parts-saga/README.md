@@ -62,7 +62,7 @@ refusal: undefined_expression: undefined_expression (unproved-exhaustiveness): t
 
 ## Deadlock freedom
 
-`staged-saga-deadlock-free` checks that the untimed protocol never gets stuck: every job ends assembled, scrapped or given up. The request supplies a starting state (`data/saga-start.json`, one job and one of each station), and `fsl analyze` explores all 8 reachable states and proves it.
+`staged-saga-deadlock-free` checks whether the untimed protocol can get stuck. Starting from one job and one of each station in [data/saga-start.json](data/saga-start.json), `fsl analyze` explores nine states and eight transitions. It finds a deadlock and exits 10. Planning sends the work order and Machining receives it, then a constraint blocks the thread at `Main/Reserved`. The case stays staged until the analysis proves deadlock freedom.
 
 ## Protocol reference cases
 

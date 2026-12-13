@@ -87,11 +87,11 @@ statement = "Every job ends assembled, scrapped or given up."
 file = "rules/part-flow-untimed.fsl"
 command = "analyze requests/analyze/saga-deadlock-free.json"
 status = "staged"
-expect_exit = 20
+expect_exit = 10
 ready_exit = 0
 waits_on = "PLAT-1738"
-why = "The current request is refused because selected-function replay needs a caller-selected invocation DocumentRef (exit 20); the protocol deadlock analysis does not run."
-needs = "provide the invocation binding and record the protocol deadlock-freedom result"
+why = "After the work order is sent and received, a constraint blocks the thread at Main/Reserved. The analyzer refutes deadlock freedom (exit 10)."
+needs = "a protocol that can reserve the machine and complete without deadlock"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
 [[case]]

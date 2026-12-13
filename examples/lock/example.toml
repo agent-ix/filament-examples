@@ -189,10 +189,10 @@ file = "rules/protocols/handover-heard.fsl"
 command = "analyze requests/protocols/handover-unasked.json"
 engine = "protocol"
 status = "staged"
-expect_exit = 30
+expect_exit = 20
 ready_exit = 10
 waits_on = "QSL-4376"
-why = "The v0.2.3 driver exits 30 while analyzing this recorded protocol request instead of reporting the expected violation."
+why = "The analyzer identifies violated obligations but declines the recording as incomplete input (invalid_runtime_input/missing-member, exit 20). The expected violation would exit 10."
 needs = "protocol analysis that rejects the run with an unsent request"
 serves = "Protocol analysis reference (recorded runs)"
 
