@@ -5,6 +5,10 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "disposition"
+      },
       "axes": {
         "activation": "unavailable",
         "execution": null,
@@ -50,12 +54,14 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [],
           "finite_bound_available": false
         },
         "kind": "composition",
         "premises": [
           {
             "key": {
+              "assumptions": [],
               "claim": {
                 "node": {
                   "ordinal": 0,
@@ -94,6 +100,7 @@
                   "role": "claim"
                 }
               },
+              "component_package": "example/tank-low",
               "extent": {
                 "classification": "unbounded"
               },
@@ -113,6 +120,9 @@
           },
           {
             "key": {
+              "assumptions": [
+                0
+              ],
               "claim": {
                 "node": {
                   "ordinal": 0,
@@ -151,6 +161,7 @@
                   "role": "claim"
                 }
               },
+              "component_package": "example/tank-high",
               "extent": {
                 "classification": "unbounded"
               },
@@ -159,40 +170,6 @@
                 "fairness": [],
                 "item_kind": "formula",
                 "subject": {
-                  "assumptions": [
-                    {
-                      "ordinal": 0,
-                      "package": "example/tank-low",
-                      "path": [
-                        "temporal",
-                        "temporal_clause",
-                        {
-                          "node": 7
-                        },
-                        {
-                          "node": 5
-                        },
-                        "model-steps",
-                        "kind",
-                        {
-                          "node": 5
-                        },
-                        "origin",
-                        {
-                          "node": 12
-                        },
-                        "filament.op.temporal.clause",
-                        "filament.temporal.infinite-trace/v1",
-                        "temporal",
-                        {
-                          "node": 2
-                        },
-                        {
-                          "node": 2
-                        }
-                      ]
-                    }
-                  ],
                   "identity": "example/tank-high using example/tank",
                   "initial_states": [],
                   "proof_bounds": [],
@@ -218,6 +195,21 @@
       "request_index": 0
     },
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 1,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
       "axes": {
         "activation": "active",
         "execution": "completed",
@@ -617,6 +609,63 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example/tank-low",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 7
+                    },
+                    {
+                      "node": 5
+                    },
+                    "model-steps",
+                    "kind",
+                    {
+                      "node": 5
+                    },
+                    "origin",
+                    {
+                      "node": 12
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.infinite-trace/v1",
+                    "temporal",
+                    {
+                      "node": 2
+                    },
+                    {
+                      "node": 2
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/tank",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/tank/Tank"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",
@@ -652,6 +701,10 @@
       "request_index": 1
     },
     {
+      "accounting": {
+        "request_index": 2,
+        "settled_by": "disposition"
+      },
       "axes": {
         "activation": "unavailable",
         "execution": null,
@@ -717,6 +770,63 @@
         },
         "extent": {
           "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example/tank-high",
+                  "path": [
+                    "temporal",
+                    "temporal_clause",
+                    {
+                      "node": 7
+                    },
+                    {
+                      "node": 5
+                    },
+                    "model-steps",
+                    "kind",
+                    {
+                      "node": 5
+                    },
+                    "origin",
+                    {
+                      "node": 12
+                    },
+                    "filament.op.temporal.clause",
+                    "filament.temporal.infinite-trace/v1",
+                    "temporal",
+                    {
+                      "node": 2
+                    },
+                    {
+                      "node": 2
+                    }
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            },
+            {
+              "domain": {
+                "member_type": {
+                  "ordinal": 0,
+                  "package": "example/tank",
+                  "path": [
+                    "model",
+                    "object_type",
+                    "ix://example/tank/Tank"
+                  ]
+                },
+                "ordinal": 0,
+                "type": "population"
+              },
+              "kind": "population"
+            }
+          ],
           "finite_bound_available": false
         },
         "kind": "temporal-satisfaction",

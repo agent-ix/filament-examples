@@ -425,12 +425,9 @@ statement = "With no terminal declaration the full tank has no successor, so the
 file = "rules/tank-no-terminal.fsl"
 command = "analyze requests/deadlock-no-terminal-refuted.json"
 engine = "model-checking"
-status = "staged"
-expect_exit = 20
-ready_exit = 10
-waits_on = "QSL-4376"
-why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected refutation."
-needs = "deadlock-freedom analysis that returns a counterexample"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]
@@ -439,12 +436,9 @@ statement = "A terminal declaration that holds in the full tank makes it an inte
 file = "rules/tank-terminal-full.fsl"
 command = "analyze requests/deadlock-terminal-covers-state.json"
 engine = "model-checking"
-status = "staged"
-expect_exit = 20
-ready_exit = 0
-waits_on = "QSL-4376"
-why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected proof."
-needs = "deadlock-freedom analysis that proves the terminal state"
+status = "running"
+expect_exit = 0
+expect_verdict = "proved"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]
@@ -453,12 +447,9 @@ statement = "A terminal declaration that holds only in the empty tank leaves the
 file = "rules/tank-terminal-empty.fsl"
 command = "analyze requests/deadlock-terminal-misses-state.json"
 engine = "model-checking"
-status = "staged"
-expect_exit = 20
-ready_exit = 10
-waits_on = "QSL-4376"
-why = "The v0.2.3 driver refuses this deadlock-freedom request with exit 20 instead of returning the expected refutation."
-needs = "deadlock-freedom analysis that returns a counterexample"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
 serves = "FR-366 (deadlock freedom)"
 
 [[case]]
