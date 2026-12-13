@@ -1,0 +1,56 @@
+# Spec documents: rules written inside Markdown
+name = "spec-documents"
+summary = "Rules written inside Markdown documents: native units under clause headings of a specification, and invariant fences of spec artifacts typed by a module."
+
+[[case]]
+id = "markdown-checked"
+rule = "lineTotal"
+statement = "Each native fence of a Markdown specification is checked as its own unit, and both rules check."
+file = "markdown/pricing.md"
+command = "check --markdown example example:spec-documents/pricing markdown/pricing.md"
+status = "running"
+expect_exit = 0
+expect_verdict = "checked"
+serves = "Checks: Markdown and spec fences"
+
+[[case]]
+id = "markdown-misspelled"
+rule = "discountNeverRaises"
+statement = "A misspelled name in one fence refuses that fence at its line and column in the document; the other fence still checks."
+file = "markdown/pricing-misspelled.md"
+command = "check --markdown example example:spec-documents/pricing markdown/pricing-misspelled.md"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: missing_declaration missing-name"
+serves = "Checks: Markdown and spec fences"
+
+[[case]]
+id = "markdown-two-fences"
+rule = "lineTotal"
+statement = "A clause heading that owns two native fences refuses both."
+file = "markdown/pricing-two-fences.md"
+command = "check --markdown example example:spec-documents/pricing markdown/pricing-two-fences.md"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: extraction-clause-count"
+serves = "Checks: Markdown and spec fences"
+
+[[case]]
+id = "fences-checked"
+statement = "The invariant fences of an entity artifact check against the fields its Properties table declares."
+file = "artifacts/spec/objects/account.md"
+command = "check --fences --root artifacts --alias Accounts --module-root modules/accounts spec/spec.md spec/objects/account.md"
+status = "running"
+expect_exit = 0
+expect_verdict = "checked"
+serves = "Checks: Markdown and spec fences"
+
+[[case]]
+id = "fences-misspelled"
+statement = "An invariant fence that names a field the entity does not declare is refused at its line in the artifact."
+file = "artifacts-misspelled/spec/objects/account.md"
+command = "check --fences --root artifacts-misspelled --alias Accounts --module-root modules/accounts spec/spec.md spec/objects/account.md"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: ill_typed type-mismatch"
+serves = "Checks: Markdown and spec fences"

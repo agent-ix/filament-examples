@@ -1,0 +1,303 @@
+{
+  "format": "filament.checked-handoff.identities/7",
+  "declarations": [
+    {
+      "structural_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "object_type",
+          "ix://my/library/Book"
+        ],
+        "ordinal": 0
+      },
+      "selected_document": "my/library",
+      "form": "object_type",
+      "original_identity": "ix://my/library/Book",
+      "exact_identity": {
+        "kind": "object",
+        "value": {
+          "chain": [
+            {
+              "node": "ix://my/library/Book",
+              "package": "my/library"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "fields": [],
+  "source_records": [],
+  "source_tuples": [],
+  "source_unions": [],
+  "source_enums": [],
+  "source_objects": [],
+  "source_operations": [],
+  "model_enum_declarations": [
+    {
+      "structural_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "selected_document": "my/library",
+      "original_identity": "ix://my/library/Status",
+      "node_key": {
+        "ordinal": 0,
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ]
+      }
+    }
+  ],
+  "model_enum_members": [
+    {
+      "structural_node": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "Available"
+        ],
+        "ordinal": 0
+      },
+      "declaration_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "selected_document": "my/library",
+      "enum_original_identity": "ix://my/library/Status",
+      "member_original_identity": "ix://my/library/variant/Status-Available",
+      "case": "Available",
+      "member_key": {
+        "ordinal": 0,
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "ordinal": 0,
+            "package": "my/library",
+            "path": [
+              "model",
+              "variant_type",
+              "ix://my/library/Status"
+            ]
+          },
+          "Available"
+        ]
+      }
+    },
+    {
+      "structural_node": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "OnLoan"
+        ],
+        "ordinal": 0
+      },
+      "declaration_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "selected_document": "my/library",
+      "enum_original_identity": "ix://my/library/Status",
+      "member_original_identity": "ix://my/library/variant/Status-OnLoan",
+      "case": "OnLoan",
+      "member_key": {
+        "ordinal": 0,
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "ordinal": 0,
+            "package": "my/library",
+            "path": [
+              "model",
+              "variant_type",
+              "ix://my/library/Status"
+            ]
+          },
+          "OnLoan"
+        ]
+      }
+    }
+  ],
+  "model_enum_shapes": [
+    {
+      "structural_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "node_key": {
+        "ordinal": 0,
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ]
+      },
+      "selected_document": "my/library",
+      "original_identity": "ix://my/library/Status",
+      "shape": {
+        "kind": "enum",
+        "ordered": false,
+        "variants": [
+          {
+            "owner": {
+              "ordinal": 0,
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ]
+            },
+            "case": "Available"
+          },
+          {
+            "owner": {
+              "ordinal": 0,
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ]
+            },
+            "case": "OnLoan"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "case": "Available",
+          "structural_node": {
+            "package": "library",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "node": 11
+              },
+              "Available"
+            ],
+            "ordinal": 0
+          },
+          "member_key": {
+            "ordinal": 0,
+            "package": "library",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "ordinal": 0,
+                "package": "my/library",
+                "path": [
+                  "model",
+                  "variant_type",
+                  "ix://my/library/Status"
+                ]
+              },
+              "Available"
+            ]
+          },
+          "member_original_identity": "ix://my/library/variant/Status-Available",
+          "variant": {
+            "owner": {
+              "ordinal": 0,
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ]
+            },
+            "case": "Available"
+          }
+        },
+        {
+          "case": "OnLoan",
+          "structural_node": {
+            "package": "library",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "node": 11
+              },
+              "OnLoan"
+            ],
+            "ordinal": 0
+          },
+          "member_key": {
+            "ordinal": 0,
+            "package": "library",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "ordinal": 0,
+                "package": "my/library",
+                "path": [
+                  "model",
+                  "variant_type",
+                  "ix://my/library/Status"
+                ]
+              },
+              "OnLoan"
+            ]
+          },
+          "member_original_identity": "ix://my/library/variant/Status-OnLoan",
+          "variant": {
+            "owner": {
+              "ordinal": 0,
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ]
+            },
+            "case": "OnLoan"
+          }
+        }
+      ]
+    }
+  ],
+  "model_tuples": [],
+  "model_unions": []
+}

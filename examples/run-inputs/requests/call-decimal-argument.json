@@ -1,0 +1,24 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [],
+    "program": {
+      "source": {
+        "file": "../rules/value-forms.fsl",
+        "authority": "example",
+        "identity": "example:run-inputs/value-forms",
+        "document": "value-forms",
+        "formal_revision": 1
+      }
+    },
+    "call": {
+      "function": "IdPrice",
+      "arguments": [
+        {
+          "parameter": "p",
+          "value": { "type": "decimal", "coefficient": "705", "scale": "2" }
+        }
+      ]
+    }
+  }
+}

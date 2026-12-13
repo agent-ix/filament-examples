@@ -1,0 +1,41 @@
+{
+  "format": "filament.checked-handoff.inventory/1",
+  "owner": "fsl",
+  "scope": "fsl_checked_requirements_and_pending_obligations",
+  "source": {
+    "document": "library",
+    "revision": 1
+  },
+  "completeness": "complete",
+  "observed_count": 2,
+  "rows": [
+    {
+      "kind": "requirement_record",
+      "node": {
+        "package": "library",
+        "path": [
+          "state",
+          "state_clause",
+          "invariant",
+          {
+            "node": 5
+          },
+          {
+            "node": 16
+          }
+        ],
+        "ordinal": 0
+      },
+      "role": "claim",
+      "ordinal": 0
+    },
+    {
+      "kind": "pending_obligation",
+      "declaration": 0,
+      "unit": 0,
+      "start": 220,
+      "end": 282,
+      "capability_kind": "operation-contract"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"observation":{"sample":{"level":{"integer":"0"}}},"stamp":0}
+{"progress":{"watermark":100,"completeness":{"complete":{"through":100}},"scope":"open","execution":"open"}}
+{"progress":{"watermark":50,"completeness":{"complete":{"through":50}},"scope":"open","execution":"open"}}
+{"observation":{"sample":{"level":{"integer":"2"}}},"stamp":150}
+{"end":true}

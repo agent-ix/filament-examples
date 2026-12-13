@@ -1,0 +1,68 @@
+{
+  "category": "refusal",
+  "last_stage": "S3",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "category": "success",
+      "clause": "positive_id",
+      "diagnostics": [],
+      "first_line": 25,
+      "path": "spec/objects/account.md",
+      "request_index": 0,
+      "result": "checked"
+    },
+    {
+      "category": "refusal",
+      "clause": "verified_balance",
+      "diagnostics": [
+        {
+          "cause": "type-mismatch",
+          "code": "ill_typed",
+          "details": null,
+          "hint": "Give the expression a value of the required type.",
+          "locus": {
+            "file": "spec/objects/account.md",
+            "kind": "located",
+            "span": {
+              "end": {
+                "byte": 504,
+                "column": 38,
+                "line": 33
+              },
+              "start": {
+                "byte": 492,
+                "column": 26,
+                "line": 33
+              }
+            }
+          },
+          "message": "ill_typed (type-mismatch): the invariant `ix://example/accounts/account/verified_balance` at TypeDefinition.clauses[1]",
+          "original_regions": [
+            {
+              "file": "spec/objects/account.md",
+              "kind": "located",
+              "span": {
+                "end": {
+                  "byte": 504,
+                  "column": 38,
+                  "line": 33
+                },
+                "start": {
+                  "byte": 492,
+                  "column": 26,
+                  "line": 33
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "first_line": 33,
+      "path": "spec/objects/account.md",
+      "request_index": 1,
+      "result": "checked"
+    }
+  ]
+}

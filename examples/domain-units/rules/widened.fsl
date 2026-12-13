@@ -1,0 +1,5 @@
+language "ix:native" edition "1-draft";
+profile P = "filament.model.complete/v1";
+model M = "example/widened";
+
+invariant Light using P on M::Parcel at current { self.weight <= 9 }

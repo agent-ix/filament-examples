@@ -416,17 +416,26 @@ serves = "Probability reference (claims)"
 
 [[case]]
 id = "schedulers-fair-weak"
-rule = ""
-statement = "The service starts down and only weakly fair schedulers are considered; each call brings it up with probability 9999 in 10,000, so it is up within 10 calls with probability 1 - (1/10000)^10, above the 0.9 the claim asks for."
+rule = "FairlyUp"
+statement = "The service starts down and only weakly fair schedulers are considered. A fair scheduler keeps calling the service, and each call brings it up with probability 9999 in 10,000, so it comes up with probability 1, above the 0.9 the claim asks for."
 file = "rules/probability/schedulers/schedulers-fair-weak.fsl"
 command = "analyze requests/probability/schedulers/schedulers-fair-weak.json"
 engine = "probability"
-status = "staged"
-expect_exit = 22
-ready_exit = 0
-waits_on = "QSL-2158"
-why = "analyze settles the weak-fairness every-scheduler claim as incomplete (work_units limit reached, 1,000,000), where it should prove it"
-needs = "exact every-scheduler claims under a weak-fairness set within the work limit"
+status = "running"
+expect_exit = 0
+expect_verdict = "proved"
+serves = "Probability reference (schedulers)"
+
+[[case]]
+id = "schedulers-fair-weak-without-random"
+rule = "FairlyUp"
+statement = "With no random line the scheduler chooses each call's argument. A weakly fair scheduler must call the service but may pass false every time, so the service never comes up and the claim is refuted."
+file = "rules/probability/schedulers/schedulers-fair-weak-without-random.fsl"
+command = "analyze requests/probability/schedulers/schedulers-fair-weak-without-random.json"
+engine = "probability"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
 serves = "Probability reference (schedulers)"
 
 [[case]]

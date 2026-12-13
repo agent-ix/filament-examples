@@ -1,0 +1,499 @@
+{
+  "category": "violation",
+  "last_stage": "S8",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "reduced-exploration",
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "decisive-counterexample",
+        "truth": "false"
+      },
+      "category": "violation",
+      "claim_name": "AnyStepsSameLevel",
+      "counterexample": {
+        "instance": [
+          {
+            "key": {
+              "type": "string",
+              "value": "t"
+            },
+            "parameter": "r"
+          }
+        ],
+        "kind": "lockstep",
+        "loop_entry": "2",
+        "trace_position": "2",
+        "traces": [
+          {
+            "alias": "K",
+            "initial": "0",
+            "steps": [
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjEifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/fill",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/drain",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjEifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/fill",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/drain",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              }
+            ],
+            "type": "hyper-trace",
+            "variable": "a"
+          },
+          {
+            "alias": "K",
+            "initial": "0",
+            "steps": [
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjEifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/fill",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjIifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/fill",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjEifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/drain",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              },
+              {
+                "post_state": {
+                  "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS90YW5rL3RhbmtzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3RhbmtcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoidCIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvdGFuay9UYW5rIiwicGFja2FnZSI6ImV4YW1wbGUvdGFuayJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS90YW5rIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3RhbmsvVGFuayJdfX0sInZhbHVlIjp7ImZpZWxkcyI6W3sibmFtZSI6ImxldmVsIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjIifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3RhbmsvVGFua1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS90YW5rXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                },
+                "transition": {
+                  "arguments": [],
+                  "operation": "ix://example/tank/Tank/fill",
+                  "receiver": {
+                    "identity": "74",
+                    "object_type": {
+                      "original": {
+                        "node": "ix://example/tank/Tank",
+                        "package": "example/tank"
+                      },
+                      "owner_effective_type": null
+                    },
+                    "type": "reference",
+                    "universe": {
+                      "ordinal": 0,
+                      "package": "example/tank",
+                      "path": [
+                        "model",
+                        "object_type",
+                        "ix://example/tank/Tank"
+                      ]
+                    }
+                  },
+                  "type": "transition"
+                },
+                "type": "step"
+              }
+            ],
+            "type": "hyper-trace",
+            "variable": "b"
+          }
+        ],
+        "type": "hyper-counterexample"
+      },
+      "exploration": {
+        "automaton_states": "2",
+        "states": "10",
+        "transitions": "24"
+      },
+      "record": {
+        "backend": "en-1",
+        "cause": null,
+        "result": "refuted",
+        "settled_by": "result"
+      },
+      "replay": {
+        "reproduced": true,
+        "target": {
+          "state_clause": "AnyStepsSameLevel"
+        }
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-1"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example:engines/hyper-tank-any-steps",
+            "path": [
+              "claim",
+              "hyperproperty"
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "finite_bound_available": false
+        },
+        "kind": "temporal-satisfaction",
+        "request_index": 0,
+        "temporal": {
+          "fairness": [],
+          "item_kind": "formula",
+          "limits": {
+            "max_automaton_states": 1048576,
+            "max_relation_tuples": 16777216,
+            "max_states": 10000000,
+            "max_transitions": 100000000,
+            "max_walk_steps": 4096,
+            "max_witness_set": 65536
+          },
+          "subject": {
+            "initial_states": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ],
+            "proof_bounds": [],
+            "universes": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ]
+          }
+        }
+      },
+      "request_index": 0
+    },
+    {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "request_index": 1,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "closed-scope",
+        "truth": "true"
+      },
+      "category": "success",
+      "certificate": {
+        "accepted": true,
+        "checker": "en-1-closure",
+        "identity": {
+          "model": "example/tank",
+          "node_id": {
+            "ordinal": 0,
+            "package": "example/tank",
+            "path": [
+              "model",
+              "model_root"
+            ]
+          },
+          "ordinal": 0
+        }
+      },
+      "claim_name": "",
+      "exploration": {
+        "automaton_states": "1",
+        "states": "4",
+        "transitions": "6"
+      },
+      "record": {
+        "backend": "en-1",
+        "basis": {
+          "type": "exhaustive"
+        },
+        "cause": null,
+        "certification": "certified",
+        "result": "proved",
+        "settled_by": "result"
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-1"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example/tank",
+            "path": [
+              "model",
+              "model_root"
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "generated"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "finite_bound_available": false
+        },
+        "kind": "temporal-satisfaction",
+        "request_index": 1,
+        "temporal": {
+          "fairness": [],
+          "item_kind": "deadlock-freedom",
+          "limits": {
+            "max_automaton_states": 1048576,
+            "max_relation_tuples": 16777216,
+            "max_states": 10000000,
+            "max_transitions": 100000000,
+            "max_walk_steps": 4096,
+            "max_witness_set": 65536
+          },
+          "subject": {
+            "initial_states": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ],
+            "proof_bounds": [],
+            "universes": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ]
+          }
+        }
+      },
+      "request_index": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {"authority": "example", "identity": "domain-units/parcel-heavy"},
+  "observation": "current",
+  "anchor": {"kind": "handler", "name": "validate"},
+  "model": {"identity": "example/shipping"},
+  "populations": [{
+    "population": "ix://example/shipping/parcels",
+    "complete": true,
+    "objects": [{
+      "key": "p1",
+      "type": "ix://example/shipping/Parcel",
+      "fields": {
+        "id": {"integer": "1"},
+        "weight": {"integer": "30"},
+        "labels": {"set": [{"integer": "1"}, {"integer": "2"}]},
+        "warnings": {"set": [{"integer": "2"}]}
+      }
+    }]
+  }]
+}

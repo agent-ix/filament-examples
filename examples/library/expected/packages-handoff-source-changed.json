@@ -1,0 +1,10 @@
+{
+  "category": "refusal",
+  "last_stage": null,
+  "result": null,
+  "first_diagnostic": {
+    "code": "handoff-compile",
+    "cause": null
+  },
+  "items": []
+}

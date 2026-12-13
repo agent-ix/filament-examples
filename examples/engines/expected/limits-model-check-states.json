@@ -1,0 +1,108 @@
+{
+  "category": "incomplete",
+  "last_stage": "S6c",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 1,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
+        "reached": [
+          "max_states"
+        ],
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "axes": {
+        "activation": "active",
+        "execution": "failed",
+        "settlement": "unsettled",
+        "truth": null
+      },
+      "category": "incomplete",
+      "claim_name": "K",
+      "exploration": {
+        "automaton_states": "1",
+        "states": "1",
+        "transitions": "1"
+      },
+      "record": {
+        "backend": "en-1",
+        "cause": {
+          "kind": "limit-reached",
+          "limit": "max_states",
+          "setting": "model_check.max_states",
+          "value": 1
+        },
+        "result": "incomplete",
+        "settled_by": "result"
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-1"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example/tank",
+            "path": [
+              "model",
+              "model_root"
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "generated"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "finite_bound_available": false
+        },
+        "kind": "temporal-satisfaction",
+        "request_index": 0,
+        "temporal": {
+          "fairness": [],
+          "item_kind": "deadlock-freedom",
+          "limits": {
+            "max_automaton_states": 1048576,
+            "max_relation_tuples": 16777216,
+            "max_states": 10000000,
+            "max_transitions": 100000000,
+            "max_walk_steps": 4096,
+            "max_witness_set": 65536
+          },
+          "subject": {
+            "initial_states": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ],
+            "proof_bounds": [],
+            "universes": [
+              {
+                "authority": "example",
+                "identity": "example:engines/tank-0"
+              }
+            ]
+          }
+        }
+      },
+      "request_index": 0
+    }
+  ]
+}

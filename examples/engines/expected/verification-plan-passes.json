@@ -1,0 +1,33 @@
+{
+  "plan_outcome": {
+    "plan": "TankBounds",
+    "status": "passed",
+    "failed_steps": [],
+    "steps": [
+      {
+        "id": "ceiling",
+        "status": "proved",
+        "blocked_by": null,
+        "evidence": "proof",
+        "method": "model_check",
+        "category": "success",
+        "result": "proved",
+        "cause": null,
+        "basis": "exhaustive",
+        "certification": "certified"
+      },
+      {
+        "id": "floor",
+        "status": "proved",
+        "blocked_by": null,
+        "evidence": "proof",
+        "method": "model_check",
+        "category": "success",
+        "result": "proved",
+        "cause": null,
+        "basis": "exhaustive",
+        "certification": "certified"
+      }
+    ]
+  }
+}

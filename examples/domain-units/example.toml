@@ -1,0 +1,110 @@
+name = "domain-units"
+summary = "Native domain model units: a source file that starts with a domain line, inheritance, redefined and subsetting fields, and operation bodies that dispatch on the object's type."
+
+[[case]]
+id = "orders-model"
+statement = "A domain model unit declares an enum, a record, an abstract object with an invariant, an object that extends it and a population."
+file = "requests/model/orders.fsl"
+command = "check requests/model/orders.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "orders-check"
+rule = "GoldIsLarge"
+statement = "A rule unit that selects the model by its identity checks once the model is supplied with --model."
+file = "rules/orders.fsl"
+command = "check --model example/orders=requests/model/orders.fsl rules/orders.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "orders-check-no-model"
+rule = "GoldIsLarge"
+statement = "Without --model the selected model identity has no package, and the check is refused."
+file = "rules/orders.fsl"
+command = "check rules/orders.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: missing_import missing-selection"
+
+[[case]]
+id = "orders-gold-large"
+rule = "GoldIsLarge"
+statement = "A Gold web order of 12000 cents satisfies the rule; its id, total and tier are inherited from Order."
+file = "rules/orders.fsl"
+command = "run requests/orders-gold-large.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "orders-gold-small"
+rule = "GoldIsLarge"
+statement = "A Gold web order of 8000 cents violates the rule."
+file = "rules/orders.fsl"
+command = "run requests/orders-gold-small.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "orders-supertype-has-no-subtype-field"
+rule = "Clicked"
+statement = "A rule on the supertype Order cannot read clicks, which only WebOrder declares."
+file = "rules/orders-subtype-field.fsl"
+command = "check --model example/orders=requests/model/orders.fsl rules/orders-subtype-field.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: ill_typed type-mismatch"
+
+[[case]]
+id = "shipping-model"
+statement = "Parcel narrows the inherited weight with redefines, declares warnings as a subset of labels, and redefines the measure operation."
+file = "requests/model/shipping.fsl"
+command = "check requests/model/shipping.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "dispatch-parcel"
+rule = "MeasureDispatches"
+statement = "On a Parcel of weight 5, self.measure(0) runs Parcel's body and gives 10, so the rule holds."
+file = "rules/dispatch.fsl"
+command = "run requests/dispatch-parcel.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "dispatch-letter"
+rule = "MeasureDispatches"
+statement = "Letter does not redefine measure, so on a Letter of weight 5 self.measure(0) runs Order's body and gives 5, and the rule is violated."
+file = "rules/dispatch.fsl"
+command = "run requests/dispatch-letter.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+
+[[case]]
+id = "redefined-field-out-of-range"
+rule = "MeasureDispatches"
+statement = "Parcel redefines weight as Int[0, 20], so a Parcel weight of 30 is refused as input."
+file = "rules/dispatch.fsl"
+command = "run requests/redefined-field-out-of-range.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: invalid_runtime_input invalid-value"
+
+[[case]]
+id = "redefinition-widens-refused"
+rule = "Light"
+statement = "A redefinition that widens the field type from Int[0, 9] to Int[0, 50] is refused."
+file = "rules/widened.fsl"
+command = "check --model example/widened=requests/model/widened.fsl rules/widened.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: ill_typed variance-result"

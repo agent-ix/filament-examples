@@ -1,0 +1,10 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.value.complete/v1";
+
+// Every count reached from 0 by steps of 1 is at least 0.
+predicate AtLeastZero using v(x: Integer): Boolean { x >= 0 }
+predicate IsZero using v(x: Integer): Boolean { x = 0 }
+predicate Next using v(a: Integer, b: Integer): Boolean { b = a + 1 }
+function Rank using v(x: Integer): Integer pure { x }
+
+induction CountUp of AtLeastZero { base IsZero; step Next; order IsZero; }

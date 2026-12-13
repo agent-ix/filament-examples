@@ -1,0 +1,14 @@
+{
+  "category": "success",
+  "last_stage": "S6a",
+  "result": {
+    "kind": "completed",
+    "value": {
+      "coefficient": "705",
+      "scale": "2",
+      "type": "decimal"
+    }
+  },
+  "first_diagnostic": null,
+  "items": []
+}

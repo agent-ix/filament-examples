@@ -1,0 +1,13 @@
+{
+  "category": "success",
+  "last_stage": "S6a",
+  "result": {
+    "kind": "completed",
+    "value": {
+      "bits": "3ff8000000000000",
+      "type": "float64"
+    }
+  },
+  "first_diagnostic": null,
+  "items": []
+}

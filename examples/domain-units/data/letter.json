@@ -1,0 +1,16 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {"authority": "example", "identity": "domain-units/letter"},
+  "observation": "current",
+  "anchor": {"kind": "handler", "name": "validate"},
+  "model": {"identity": "example/shipping"},
+  "populations": [{
+    "population": "ix://example/shipping/letters",
+    "complete": true,
+    "objects": [{
+      "key": "l1",
+      "type": "ix://example/shipping/Letter",
+      "fields": {"id": {"integer": "2"}, "weight": {"integer": "5"}, "labels": {"set": []}}
+    }]
+  }]
+}

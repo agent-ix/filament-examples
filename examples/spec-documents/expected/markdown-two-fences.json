@@ -1,0 +1,140 @@
+{
+  "category": "refusal",
+  "last_stage": "S4",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "category": "refusal",
+      "details": {
+        "actual": 2
+      },
+      "diagnostics": [
+        {
+          "cause": "extraction-clause-count",
+          "code": "extraction-clause-count",
+          "details": null,
+          "locus": {
+            "end": 0,
+            "kind": "region",
+            "source": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing#lineTotal"
+            },
+            "start": 0
+          },
+          "message": "clause heading owns multiple native fences",
+          "original_regions": [
+            {
+              "file": "markdown/pricing-two-fences.md",
+              "kind": "located",
+              "span": {
+                "end": {
+                  "byte": 102,
+                  "column": 1,
+                  "line": 10
+                },
+                "start": {
+                  "byte": 102,
+                  "column": 1,
+                  "line": 10
+                }
+              }
+            }
+          ],
+          "unit": {
+            "body": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing#lineTotal"
+            },
+            "clause": "lineTotal",
+            "document": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing"
+            },
+            "path": "markdown/pricing-two-fences.md"
+          }
+        }
+      ],
+      "first_line": 10,
+      "unit": {
+        "body": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing#lineTotal"
+        },
+        "clause": "lineTotal",
+        "document": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing"
+        },
+        "path": "markdown/pricing-two-fences.md"
+      }
+    },
+    {
+      "category": "refusal",
+      "details": {
+        "actual": 2
+      },
+      "diagnostics": [
+        {
+          "cause": "extraction-clause-count",
+          "code": "extraction-clause-count",
+          "details": null,
+          "locus": {
+            "end": 0,
+            "kind": "region",
+            "source": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing#lineTotal"
+            },
+            "start": 0
+          },
+          "message": "clause heading owns multiple native fences",
+          "original_regions": [
+            {
+              "file": "markdown/pricing-two-fences.md",
+              "kind": "located",
+              "span": {
+                "end": {
+                  "byte": 300,
+                  "column": 1,
+                  "line": 17
+                },
+                "start": {
+                  "byte": 300,
+                  "column": 1,
+                  "line": 17
+                }
+              }
+            }
+          ],
+          "unit": {
+            "body": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing#lineTotal"
+            },
+            "clause": "lineTotal",
+            "document": {
+              "authority": "example",
+              "identity": "example:spec-documents/pricing"
+            },
+            "path": "markdown/pricing-two-fences.md"
+          }
+        }
+      ],
+      "first_line": 17,
+      "unit": {
+        "body": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing#lineTotal"
+        },
+        "clause": "lineTotal",
+        "document": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing"
+        },
+        "path": "markdown/pricing-two-fences.md"
+      }
+    }
+  ]
+}

@@ -305,3 +305,14 @@ status = "running"
 expect_exit = 0
 expect_verdict = "holds"
 serves = "Protocols reference (composition)"
+
+[[case]]
+id = "protocol-composition-analysis"
+rule = ""
+statement = "Analyzing the composition decides the premise it can check alone and reports the composition itself unsupported."
+file = "rules/protocols/handover-composition.fsl"
+command = "analyze requests/protocols/protocol-composition-analysis.json"
+status = "running"
+expect_exit = 21
+expect_verdict = "composition unsupported; OwnerValid proved"
+serves = "Protocols reference (composition)"

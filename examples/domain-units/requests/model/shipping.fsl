@@ -1,0 +1,20 @@
+language "ix:native" edition "1-draft";
+domain "example/shipping";
+
+abstract object Order identity (id) {
+  id: Int[0, 999];
+  weight: Int[0, 99];
+  labels: Integer [0, 4] unique;
+  operation measure(n: Integer): Integer;
+}
+
+object Parcel extends Order {
+  weight: Int[0, 20] redefines Order::weight;
+  warnings: Integer [0, 2] unique subsets labels;
+  operation measure(n: Integer): Integer redefines Order::measure;
+}
+
+object Letter extends Order { }
+
+population parcels: Parcel;
+population letters: Letter;

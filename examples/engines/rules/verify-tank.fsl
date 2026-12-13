@@ -1,0 +1,26 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+profile inf = "filament.temporal.infinite-trace/v1";
+model K = "example/tank";
+
+// A tank holds 0 to 3 units: fill adds one below the top, drain takes one above zero.
+pre FillBelowTop using v on K::Tank::fill { self.level < 3 }
+post FillAddsOne using v on K::Tank::fill { self.level = pre(self.level) + 1 }
+pre DrainAboveZero using v on K::Tank::drain { self.level > 0 }
+post DrainSubtractsOne using v on K::Tank::drain { self.level = pre(self.level) - 1 }
+
+temporal LevelNonNegative using inf over (t: K::Tank) clock "model-steps" on origin { always holds(t.level >= 0) }
+temporal LevelAtMostThree using inf over (t: K::Tank) clock "model-steps" on origin { always holds(t.level <= 3) }
+temporal LevelAtMostTwo using inf over (t: K::Tank) clock "model-steps" on origin { always holds(t.level <= 2) }
+
+// Both bounds hold, so both steps are proved.
+verify TankBounds using v {
+  check floor claim LevelNonNegative method model_check domain K::Tank;
+  check ceiling claim LevelAtMostThree method model_check domain K::Tank depends [floor];
+}
+
+// Three fills reach level 3, so the first step is refuted and the step that depends on it is blocked.
+verify TankTooLow using v {
+  check low claim LevelAtMostTwo method model_check domain K::Tank;
+  check floor claim LevelNonNegative method model_check domain K::Tank depends [low];
+}
