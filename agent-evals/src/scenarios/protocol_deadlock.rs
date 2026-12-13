@@ -7,8 +7,9 @@ use std::process::Command;
 use std::time::{Duration, Instant};
 
 use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
-use fsl_cst::{CstElement, CstNode, ParsedSource, Production, TokenKind};
+use fsl_cst::{CstElement, CstNode, ParsedSource, ParserContext, Production, SyntaxLimits, TokenKind};
 use fsl_foundation::SourceIdentity;
+use ix_trace_rs::implements;
 use serde_json::{Value, json};
 
 use crate::capture::{CaptureCode, CaptureError, before_deadline, capture_command};
@@ -184,12 +185,14 @@ fn direct_nodes<'a>(
         .collect()
 }
 
+#[implements("FR-004-AC-8")]
 fn parse_protocol(source: &str) -> Checked<(ParsedSource, CstNode)> {
     let parsed = fsl_cst::parse(
+        &ParserContext::new(),
         SourceIdentity::new("eval", "protocol-deadlock"),
         "protocol.native",
         source.as_bytes(),
-        fsl_cst::Limits::default(),
+        SyntaxLimits::default(),
     )
     .map_err(|_| {
         Fault::new(
