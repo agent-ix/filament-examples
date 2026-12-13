@@ -5,7 +5,7 @@ type: tutorial
 
 Run from the repository root with `make tutorial-pump-and-valve-test FSL=/absolute/path/to/fsl`.
 The steps use a temporary copy of `examples/plant` and check real native results.
-Use the latest driver from the setup guide. The recorded results were obtained with driver 0.2.0, FSL revision 3243b38f6a5eaab3d05705817a9a3b4d1ce34109.
+Use the latest driver from the setup guide.
 
 ## pump-open-valve
 

@@ -5,7 +5,7 @@ type: tutorial
 
 Run the typed `Price` and `Money` example from [Values and types](https://github.com/agent-ix/filament-docs/blob/main/src/content/docs/fsl/learn/values-and-types.md).
 From the repository root, run `make tutorial-values-and-types-test FSL=/absolute/path/to/fsl`.
-The steps use a temporary copy of `examples/shop` and check real native results. Use the latest driver; the recorded results were obtained with FSL revision `3243b38f6a5eaab3d05705817a9a3b4d1ce34109`.
+The steps use a temporary copy of `examples/shop` and check real native results. Use the latest driver.
 
 ## A two-item total fits Money
 

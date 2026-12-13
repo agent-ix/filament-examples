@@ -22,35 +22,23 @@ predicate must be false for at least one value, and it must hold at the cell
 value recorded in the trusted deadlock state. This rejects semantic tautologies
 such as `self.v = self.v` as well as literal `true` predicates.
 
-The grader's `fsl-cst` and `fsl-foundation` dependencies pin to FSL default
-branch revision `0443d782436d33bd0a178d2745dca158e8e4acf5`, so the structural
-check uses the current FSL parser. If that parser refuses source accepted by
-the trusted CLI, grading reports `cli-gap:`.
+The grader parses sources with the `fsl-cst` and `fsl-foundation` crates at the
+revision pinned in `agent-evals/Cargo.toml`. If that parser refuses source
+accepted by the trusted CLI, grading reports `cli-gap:`.
 
-Offline release verification used FSL version 0.2.0, revision
-`5275e5086fec403c4d1a6bce25ab7c3660ea5716`. The baseline analysis exited 10
-and contained the expected `Main/Both` fork, `Main/Both/left/A` attempt,
-`TwoPre` block at `Main/Both/right/B`, and join wait. With the protocol terminal
-member after the role, the intended-terminal repair exited 0; the `TwoPre`
-precondition repair also exited 0. Each returned a certified exhaustive proof.
-The stored CLI outcomes support offline stub tests; grading uses fresh trusted
-CLI results.
+The `reference/` folder holds stored CLI outcomes for the offline stub tests;
+grading uses fresh trusted CLI results. In `deadlock-outcome.json` the baseline
+analysis exits 10 with the `Main/Both` fork, the `Main/Both/left/A` attempt,
+the `TwoPre` block at `Main/Both/right/B` and the join wait. In
+`repaired-outcome.json` (intended terminal) and `precondition-outcome.json`
+(`TwoPre` precondition) the repair exits 0 with a certified exhaustive proof.
 
-The offline FSL 0.2.0 release at the same revision evaluated both
-`probeValue = probeValue` and `not ( probeValue < 0 )` to `true` at every value
-from 0 through 3. `reference/predicate-run-true.json` is the captured
-`fsl run --format json` output replayed by the grader test. A refusal while
-evaluating the generated predicate probe is a grader `harness-error:`, because
-the trusted analysis has already accepted the agent's source.
-
-The eight EV-006 scenario grader tests carry trace tags to FR-004. The
-standalone `compare_items_checks_trusted_fields` unit test is not one of the
-scenario grader tests and remains untagged. The requirement and test case are
-tracked by
-[QSL-3018](https://linear.app/agent-ix/issue/QSL-3018/agent-evals-add-ev-006-protocol-deadlock-acceptance-criterion-spec).
+`reference/predicate-run-true.json` is a captured `fsl run --format json`
+output in which `probeValue = probeValue` and `not ( probeValue < 0 )` are
+`true` at every value from 0 through 3. The grader test replays it. A refusal
+while evaluating the generated predicate probe is a grader `harness-error:`,
+because the trusted analysis has already accepted the agent's source.
 
 Tool execution failures and timeouts use the `harness-error:` class. An
 unsupported protocol analysis route is a `cli-gap:` result. Neither is counted
-as an agent artifact failure. Live Codex/Claude acceptance runs and the
-scorecard remain pending; QSL-2490 stays open until that acceptance work is
-completed.
+as an agent artifact failure.

@@ -12,7 +12,7 @@ Run the cases from the repository root:
 cargo run --quiet --locked --manifest-path tools/fsl-examples/Cargo.toml -- check run-inputs
 ```
 
-Set `FSL` to the driver binary. Every record in this system was written by the driver at FSL f5977125 (`fsl-driver-aa71f20dd30bab9ae2ca66580ca407e434164cca`, version string 0.1.4).
+Set `FSL` to the driver binary.
 
 ## Cases
 

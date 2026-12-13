@@ -69,7 +69,7 @@ The invariants above check one snapshot. The model [model/plant-line.semantic-ir
 $FSL analyze requests/analyze/close-guarded.json --format json
 ```
 
-All eight cases run today, and none is staged.
+All eight cases run, and none is staged.
 
 ## Run the tutorial
 

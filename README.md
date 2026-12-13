@@ -12,7 +12,7 @@ You can read a rule, run it against a passing and a failing case, and compare yo
 
 ## Systems
 
-The table lists each system with the number of cases that run today and the number that are staged.
+The table lists each system with its number of running cases and staged cases.
 
 | System | Family | Running | Staged |
 | --- | --- | --- | --- |
@@ -123,15 +123,15 @@ cargo run --quiet --manifest-path tools/fsl-examples/Cargo.toml -- check --case 
 cargo run --quiet --manifest-path tools/fsl-examples/Cargo.toml -- regenerate shop --case 'paid-*' --dry-run
 ```
 
-Each case prints a line such as `shop/paid-short: exit 10 ok`. The exit code is the verdict: 0 holds, 10 violated, 20 refused, 22 incomplete data, 21 not available yet.
+Each case prints a line such as `shop/paid-short: exit 10 ok`. The exit code is the verdict: 0 holds, 10 violated, 11 undecided in a finite observation window, 20 refused, 21 unsupported, 22 incomplete or inconclusive, 30 internal failure.
 
 A case passes when its exit code and the structure of its outcome match the record: the category, the result value (a packaged compile result by its kind only, since its byte count depends on the build), the last stage, the code and cause of the first diagnostic, and the items with their witness fields. The message text of the diagnostics is kept apart and is not compared, so a reworded message does not fail a case.
 
 ## How staging works
 
-A staged case is an example for a feature the language does not support yet. It is written anyway, kept in the repository and run in CI, and the docs and landing page do not show it until it passes.
+A staged case is an example whose driver result differs from its intended result. It is kept in the repository and run, and the docs and landing page show it only after it passes.
 
-Every case has an entry in its system's `example.toml`. A staged entry records the exit code it gives today and the exit code it should give when the feature exists. It also records the ticket it waits on, a short phrase for what it needs, and a one-line reason.
+Every case has an entry in its system's `example.toml`. A staged entry records the exit code the driver gives (`expect_exit`) and the exit code of the intended result (`ready_exit`). It also records the ticket it waits on, a short phrase for what it needs, and a one-line reason.
 
 - `make staged` fails a staged case that no longer fails as recorded.
 - A staged case that now gives its ready exit code makes the target fail with `promote <case>`.
@@ -159,7 +159,7 @@ Each system folder holds the following.
 
 ## Models
 
-The models are Semantic IR JSON documents, and no tool in the language can author them yet. The generator in [tools](tools/README.md) writes them from short descriptions. The generated models are committed, so you do not need the generator to run an example.
+The models are Semantic IR JSON documents. The generator in [tools](tools/README.md) writes them from short descriptions. The generated models are committed, so you do not need the generator to run an example.
 
 ## Building and testing
 
@@ -195,7 +195,7 @@ The Quire library test builds and runs the programs of [quire-library/steps.md](
 make quire-library-test
 ```
 
-The Python page of the same documentation has its own test, which builds the `quire` wheel from the `v0.60.0` tag of quire-rs (a few minutes, and it needs Python, Rust and git as well):
+The Python page of the same documentation has its own test, which builds the `quire` wheel from the quire-rs tag that its [steps](quire-library/python/steps.md) pin (a few minutes, and it needs Python, Rust and git as well):
 
 ```
 make quire-library-python-test
