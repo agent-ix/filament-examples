@@ -82,20 +82,24 @@ Add `export PATH="$HOME/.local/bin:$PATH"` to your shell profile to keep `fsl` o
 
 ## Install the FSL driver from source
 
-The source install is the second path. Skip this section if you installed the release. It installs both driver programs from the same revision, beside each other in Cargo's bin directory.
+The source install is the second path. Skip this section if you installed the release. It builds both driver programs from the newest release tag and installs them beside each other in Cargo's bin directory.
 
 The five Cargo overrides turn off link-time optimization, use 16 code-generation units, and turn off debug information and incremental builds. The driver's own release profile needs more than 8 GB of memory and does not finish on a small machine. This step takes several minutes.
 
-`FSL_REVISION` is the driver release revision. At release time it must be the frozen release-candidate commit: the full 40-character SHA that the driver `RELEASE.md` calls `DRIVER_SHA`, never a branch name.
-
 ```bash step=driver-source
-FSL_REVISION=50f2e724990177d32095b6c61222756a725eb0f9
+repo=https://github.com/agent-ix/filament-driver
+tag=$(curl -sSf --location --output /dev/null --write-out '%{url_effective}' "$repo/releases/latest")
+tag=${tag##*/}
+case "$tag" in
+  v*) ;;
+  *) echo "No release of the FSL driver was found at $repo/releases" >&2; false ;;
+esac
 CARGO_INCREMENTAL=0 CARGO_PROFILE_RELEASE_DEBUG=0 CARGO_PROFILE_RELEASE_INCREMENTAL=false \
   CARGO_PROFILE_RELEASE_LTO=off CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 \
-  cargo install --git https://github.com/agent-ix/filament-driver --rev "$FSL_REVISION" --locked fsl-cli
+  cargo install --git "$repo" --tag "$tag" --locked fsl-cli
 CARGO_INCREMENTAL=0 CARGO_PROFILE_RELEASE_DEBUG=0 CARGO_PROFILE_RELEASE_INCREMENTAL=false \
   CARGO_PROFILE_RELEASE_LTO=off CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 \
-  cargo install --git https://github.com/agent-ix/filament-driver --rev "$FSL_REVISION" --locked filament-plugin-host
+  cargo install --git "$repo" --tag "$tag" --locked filament-plugin-host
 fsl --version
 command -v fsl-plugin-launch
 ```

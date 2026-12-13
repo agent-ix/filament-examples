@@ -86,7 +86,7 @@ The existing `safe-stop-in-time` and `safe-stop-late` cases measure control step
 FSL="$(command -v fsl)" cargo run --quiet --locked --manifest-path tools/fsl-examples/Cargo.toml -- check rover --case safe-stop-200ms --case safe-stop-late-200ms
 ```
 
-The recorded run used `fsl` 0.2.0, reporting FSL revision `b9b95d3e4999b68859cd81345065fb49a43b9537`; the driver source was filament-driver commit `fd90460f86c51f113cb1e74f71bbeff47853c361`, built with Rust 1.100.0. Its results are checked from `expected/safe-stop-200ms.json` and `expected/safe-stop-late-200ms.json` by the last command.
+The recorded results are checked from `expected/safe-stop-200ms.json` and `expected/safe-stop-late-200ms.json` by the last command.
 
 `safe-stop-200ms` holds:
 

@@ -3,7 +3,7 @@ title: Check control-loop timing
 type: tutorial
 ---
 
-From the repository root run `make tutorial-control-loop-timing-test FSL=/absolute/path/to/fsl`. The steps run in a temporary copy of `examples/rover`. Install the latest driver using the docs setup guide. These recorded results use driver 0.2.0, FSL revision 3243b38f6a5eaab3d05705817a9a3b4d1ce34109, with fsl-analyze 0.3.0 for the task set.
+From the repository root run `make tutorial-control-loop-timing-test FSL=/absolute/path/to/fsl`. The steps run in a temporary copy of `examples/rover`. Install the latest driver using the docs setup guide.
 
 ## Check the paired inputs
 
