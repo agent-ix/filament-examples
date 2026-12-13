@@ -1,7 +1,7 @@
 language "ix:native" edition "1-draft";
 profile v = "filament.value.complete/v1";
 
-// A box is two digits wide and high.
+// Width and height are single digits.
 record Box { w: Int[0, 9]; h: Int[0, 9]; }
 
 function MakeBox using v(): Box pure { Box { w: 2, h: 3 } }
