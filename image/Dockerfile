@@ -2,10 +2,10 @@
 #   docker build -f image/Dockerfile -t filament-toolchain .
 #   docker run --rm filament-toolchain smoke.sh
 #
-# The driver is downloaded from the v0.2.0 release by default. The source
+# The driver is downloaded from the newest release by default. The source
 # option requires an explicit driver revision.
 # Build arguments:
-#   FSL_VERSION  release to download, such as 0.2.0; "latest" is the newest release
+#   FSL_VERSION  release to download, such as 0.3.0; "latest" (default) is the newest release
 #   FSL_SOURCE   "release" (default) or "source" to build a source revision
 #   FSL_REVISION exact filament-driver commit built when FSL_SOURCE=source
 #   FSL_REPO     the driver repository
@@ -17,7 +17,7 @@ ARG NODE_MAJOR=24
 # ------------------------------------------------------------ driver stage
 FROM ubuntu:${UBUNTU} AS driver
 ARG FSL_SOURCE=release
-ARG FSL_VERSION=0.2.0
+ARG FSL_VERSION=latest
 ARG FSL_REVISION
 ARG FSL_REPO=https://github.com/agent-ix/filament-driver
 ARG RUST_VERSION
