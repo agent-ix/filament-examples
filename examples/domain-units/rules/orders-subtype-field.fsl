@@ -1,0 +1,6 @@
+language "ix:native" edition "1-draft";
+profile P = "filament.model.complete/v1";
+model M = "example/orders";
+
+// Order is the supertype, so it has no clicks field.
+invariant Clicked using P on M::Order at current { self.clicks >= 1 }

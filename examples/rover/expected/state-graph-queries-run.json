@@ -1,0 +1,1957 @@
+{
+  "category": "success",
+  "last_stage": "S7",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000,
+          "max_walk_steps": 4096,
+          "retained_bytes": 4294967296
+        },
+        "method": "exploration",
+        "request_index": 0,
+        "seed": "0",
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        },
+        "witness_samples": 64
+      },
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "decisive-witness",
+        "truth": "true"
+      },
+      "category": "success",
+      "claim_name": "FailsafeReachable",
+      "exploration": {
+        "automaton_states": "0",
+        "states": "810",
+        "transitions": "57972"
+      },
+      "record": {
+        "backend": "en-1",
+        "basis": {
+          "sources": [
+            {
+              "seed": "0",
+              "trace_index": "0",
+              "type": "sampled"
+            }
+          ],
+          "type": "witnessed"
+        },
+        "cause": null,
+        "certification": "certified",
+        "evidence": {
+          "arm": "witness",
+          "instance": {
+            "key": {
+              "identity": "7231",
+              "object_type": {
+                "original": {
+                  "node": "ix://example/rover/Rover",
+                  "package": "example/rover"
+                },
+                "owner_effective_type": null
+              },
+              "type": "reference",
+              "universe": {
+                "ordinal": 0,
+                "package": "example/rover",
+                "path": [
+                  "model",
+                  "object_type",
+                  "ix://example/rover/Rover"
+                ]
+              }
+            },
+            "parameter": "r",
+            "type": "instance"
+          },
+          "paths": [
+            {
+              "path": {
+                "initial": "0",
+                "steps": [
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiRGVncmFkZWQiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1OCJ9fSx7Im5hbWUiOiJzdG9wcGVkIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6ZmFsc2V9fSx7Im5hbWUiOiJsaWRhck9rIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6ZmFsc2V9fSx7Im5hbWUiOiJyYW5nZUEiLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiNTAwMCJ9fSx7Im5hbWUiOiJyYW5nZUIiLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiNTAwMCJ9fSx7Im5hbWUiOiJyYW5nZUMiLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiNTAwMCJ9fSx7Im5hbWUiOiJjbG9jayIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InZvdGVXcm9uZyIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [],
+                      "operation": "ix://example/rover/Rover/loseLidar",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6ZmFsc2V9fV0sIm5hbWUiOiJ7XCJub2RlXCI6XCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXJcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fV0sInR5cGUiOiJtYXAifSwidHlwZSI6InNpbXVsYXRpb24tc3RhdGUifQ"
+                    },
+                    "transition": {
+                      "arguments": [],
+                      "operation": "ix://example/rover/Rover/brake",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6ZmFsc2V9fV0sIm5hbWUiOiJ7XCJub2RlXCI6XCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXJcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fV0sInR5cGUiOiJtYXAifSwidHlwZSI6InNpbXVsYXRpb24tc3RhdGUifQ"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6ZmFsc2V9fV0sIm5hbWUiOiJ7XCJub2RlXCI6XCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXJcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fV0sInR5cGUiOiJtYXAifSwidHlwZSI6InNpbXVsYXRpb24tc3RhdGUifQ"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI4In19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6ImxpZGFyT2siLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19LHsibmFtZSI6InJhbmdlQSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQiIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6InJhbmdlQyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI1MDAwIn19LHsibmFtZSI6ImNsb2NrIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjAifX0seyJuYW1lIjoidm90ZVdyb25nIiwidmFsdWUiOnsidHlwZSI6ImJvb2xlYW4iLCJ2YWx1ZSI6dHJ1ZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [],
+                      "operation": "ix://example/rover/Rover/halt",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9Sb3ZlclwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9yb3ZlclwifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": false
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiU2FmZVN0b3AiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        },
+                        {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      ],
+                      "operation": "ix://example/rover/Rover/sample",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  },
+                  {
+                    "post_state": {
+                      "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwiY29udHJvbCI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9yb3Zlci9yb3ZlcnNcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoicjEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyIiwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcm92ZXIiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcm92ZXIvUm92ZXIiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJtb2RlIiwidmFsdWUiOnsibWVtYmVyIjoiRmFpbHNhZmUiLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL01vZGVcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcm92ZXJcIn0iLCJ0eXBlIjoiZW51bSJ9fSx7Im5hbWUiOiJzcGVlZCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19LHsibmFtZSI6InN0b3BwZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX0seyJuYW1lIjoibGlkYXJPayIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoicmFuZ2VBIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VCIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoicmFuZ2VDIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjUwMDAifX0seyJuYW1lIjoiY2xvY2siLCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMCJ9fSx7Im5hbWUiOiJ2b3RlV3JvbmciLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjp0cnVlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3JvdmVyL1JvdmVyXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3JvdmVyXCJ9IiwidHlwZSI6InJlY29yZCJ9fV0sInR5cGUiOiJtYXAifX1dLCJ0eXBlIjoibWFwIn0sInR5cGUiOiJzaW11bGF0aW9uLXN0YXRlIn0"
+                    },
+                    "transition": {
+                      "arguments": [],
+                      "operation": "ix://example/rover/Rover/enterFailsafe",
+                      "receiver": {
+                        "identity": "7231",
+                        "object_type": {
+                          "original": {
+                            "node": "ix://example/rover/Rover",
+                            "package": "example/rover"
+                          },
+                          "owner_effective_type": null
+                        },
+                        "type": "reference",
+                        "universe": {
+                          "ordinal": 0,
+                          "package": "example/rover",
+                          "path": [
+                            "model",
+                            "object_type",
+                            "ix://example/rover/Rover"
+                          ]
+                        }
+                      },
+                      "type": "transition"
+                    },
+                    "type": "step"
+                  }
+                ],
+                "type": "model-path"
+              },
+              "source": {
+                "seed": "0",
+                "trace_index": "0",
+                "type": "sampled"
+              }
+            }
+          ],
+          "type": "graph-evidence"
+        },
+        "result": "proved",
+        "seed": "0",
+        "settled_by": "result",
+        "witness_samples": 64
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-1"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example:rover/mode-machine",
+            "path": [
+              "claim",
+              "state_graph"
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 0,
+                  "package": "example:rover/mode-machine",
+                  "path": [
+                    "claim",
+                    "state_graph"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
+          "finite_bound_available": false
+        },
+        "kind": "temporal-satisfaction",
+        "request_index": 0,
+        "temporal": {
+          "fairness": [],
+          "item_kind": "formula",
+          "limits": {
+            "max_automaton_states": 1048576,
+            "max_relation_tuples": 16777216,
+            "max_states": 10000000,
+            "max_transitions": 100000000,
+            "max_walk_steps": 4096,
+            "max_witness_set": 65536
+          },
+          "subject": {
+            "initial_states": [
+              {
+                "authority": "example",
+                "identity": "ix://example/rover/data/start-driving"
+              }
+            ],
+            "proof_bounds": [],
+            "universes": [
+              {
+                "authority": "example",
+                "identity": "ix://example/rover/data/start-driving"
+              }
+            ]
+          }
+        }
+      },
+      "request_index": 0
+    },
+    {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000,
+          "retained_bytes": 4294967296
+        },
+        "method": "exploration",
+        "request_index": 1,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.0"
+        }
+      },
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "closed-scope",
+        "truth": "true"
+      },
+      "category": "success",
+      "claim_name": "DegradedCanStop",
+      "exploration": {
+        "automaton_states": "0",
+        "states": "810",
+        "transitions": "57972"
+      },
+      "record": {
+        "backend": "en-1",
+        "basis": {
+          "type": "exhaustive"
+        },
+        "cause": null,
+        "certification": "certified",
+        "result": "proved",
+        "seed": "0",
+        "settled_by": "result",
+        "witness_samples": 64
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "en-1"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 1,
+            "package": "example:rover/mode-machine",
+            "path": [
+              "claim",
+              "state_graph"
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "domains": [
+            {
+              "domain": {
+                "node": {
+                  "ordinal": 1,
+                  "package": "example:rover/mode-machine",
+                  "path": [
+                    "claim",
+                    "state_graph"
+                  ]
+                },
+                "path": [],
+                "type": "node"
+              },
+              "kind": "infinite-trace"
+            }
+          ],
+          "finite_bound_available": false
+        },
+        "kind": "temporal-satisfaction",
+        "request_index": 1,
+        "temporal": {
+          "fairness": [],
+          "item_kind": "formula",
+          "limits": {
+            "max_automaton_states": 1048576,
+            "max_relation_tuples": 16777216,
+            "max_states": 10000000,
+            "max_transitions": 100000000,
+            "max_walk_steps": 4096,
+            "max_witness_set": 65536
+          },
+          "subject": {
+            "initial_states": [
+              {
+                "authority": "example",
+                "identity": "ix://example/rover/data/start-driving"
+              }
+            ],
+            "proof_bounds": [],
+            "universes": [
+              {
+                "authority": "example",
+                "identity": "ix://example/rover/data/start-driving"
+              }
+            ]
+          }
+        }
+      },
+      "request_index": 1
+    }
+  ]
+}

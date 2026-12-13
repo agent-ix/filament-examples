@@ -1,0 +1,37 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "native-model-unit/1",
+        "source": {
+          "file": "model/shipping.fsl",
+          "authority": "example",
+          "identity": "example:domain-units/model/shipping",
+          "document": "shipping",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/dispatch.fsl",
+        "authority": "example",
+        "identity": "example:domain-units/rules/dispatch",
+        "document": "dispatch",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "clause": {
+          "name": "MeasureDispatches",
+          "observation": "current",
+          "self": { "population": "ix://example/shipping/parcels", "key": "p1" },
+          "anchor": { "kind": "handler", "name": "validate" }
+        }
+      },
+      "observations": { "current": "../data/parcel-heavy.json" }
+    }
+  }
+}

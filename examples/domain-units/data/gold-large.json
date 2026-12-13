@@ -1,0 +1,21 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {"authority": "example", "identity": "domain-units/gold-large"},
+  "observation": "current",
+  "anchor": {"kind": "handler", "name": "validate"},
+  "model": {"identity": "example/orders"},
+  "populations": [{
+    "population": "ix://example/orders/webOrders",
+    "complete": true,
+    "objects": [{
+      "key": "w1",
+      "type": "ix://example/orders/WebOrder",
+      "fields": {
+        "id": {"integer": "1"},
+        "total": {"record": {"type": "ix://example/orders/Money", "fields": {"cents": {"integer": "12000"}}}},
+        "tier": {"variant": {"type": "ix://example/orders/Tier", "case": "Gold"}},
+        "clicks": {"integer": "4"}
+      }
+    }]
+  }]
+}

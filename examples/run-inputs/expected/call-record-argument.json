@@ -1,0 +1,29 @@
+{
+  "category": "success",
+  "last_stage": "S6a",
+  "result": {
+    "kind": "completed",
+    "value": {
+      "fields": [
+        {
+          "name": "w",
+          "value": {
+            "type": "integer",
+            "value": "4"
+          }
+        },
+        {
+          "name": "h",
+          "value": {
+            "type": "integer",
+            "value": "5"
+          }
+        }
+      ],
+      "name": "{\"node\":\"Box\",\"package\":\"example:run-inputs/value-forms\"}",
+      "type": "record"
+    }
+  },
+  "first_diagnostic": null,
+  "items": []
+}

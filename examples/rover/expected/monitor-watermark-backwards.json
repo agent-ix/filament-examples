@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "basis": "unsettled",
+      "category": "pending",
+      "clause": "ReachesWithin200ms",
+      "disposition": {
+        "category": "pending",
+        "stage": "evaluate",
+        "temporal": {
+          "deadline": 200,
+          "kind": "pending-window",
+          "position": 0
+        }
+      },
+      "format": "filament.monitor-event/1",
+      "position": 0,
+      "record": 0,
+      "settled": false
+    },
+    {
+      "basis": "unavailable",
+      "category": "refusal",
+      "clause": null,
+      "disposition": {
+        "artifacts": [],
+        "category": "refusal",
+        "diagnostics": [
+          {
+            "cause": "invalid-value",
+            "code": "invalid_runtime_input",
+            "details": null,
+            "locus": null,
+            "message": "the supplied progress contradicts the retained ledger"
+          }
+        ],
+        "format": "filament-outcome/1",
+        "items": [],
+        "last_stage": "S6a",
+        "operation": "monitor",
+        "result": null
+      },
+      "format": "filament.monitor-event/1",
+      "position": 0,
+      "record": 2,
+      "settled": false
+    },
+    {
+      "basis": "closed-scope",
+      "category": "success",
+      "clause": "ReachesWithin200ms",
+      "disposition": {
+        "category": "success",
+        "stage": "evaluate",
+        "temporal": {
+          "kind": "holds"
+        },
+        "truth": true
+      },
+      "format": "filament.monitor-event/1",
+      "position": 1,
+      "record": 3,
+      "settled": true,
+      "settlement": {
+        "basis": "decisive-witness",
+        "horizon": "100",
+        "position": "1",
+        "step": "3",
+        "trigger": "decided"
+      }
+    }
+  ],
+  "summary": {
+    "clauses": [
+      {
+        "basis": "closed-scope",
+        "category": "success",
+        "clause": "ReachesWithin200ms",
+        "disposition": {
+          "category": "success",
+          "stage": "evaluate",
+          "temporal": {
+            "kind": "holds"
+          },
+          "truth": true
+        },
+        "settled": true,
+        "settlement": {
+          "basis": "decisive-witness",
+          "horizon": "100",
+          "position": "1",
+          "step": "3",
+          "trigger": "decided"
+        }
+      }
+    ],
+    "format": "filament.monitor-summary/1",
+    "ledger": {
+      "entries": [
+        {
+          "binding": {
+            "clause": "{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"Reading\"]}]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"text\"]},\"origin\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"Reading\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"Reading\"]},\"level\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]}]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"expression\",\"conversion\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"value\",\"literal\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"2\"]},\"filament.op.numeric.narrow\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]},\"convert\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]}]},\"filament.op.integer.eq\",\"binary\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.eventually\",\"steps:0..200\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/monitor-timestamped\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+            "clock": "plant-ms",
+            "occurrence": 0,
+            "package": "example:rover/monitor-timestamped",
+            "profile": "filament.temporal.timestamped-event.finite-window/v1"
+          },
+          "completeness": {
+            "complete": {
+              "through": 100
+            }
+          },
+          "covered": [
+            {
+              "fingerprint": "sha256:220c60867f915faa7fbce842d1498b75f3266528bc0fc72561b66cebe67b14be",
+              "identity": "13:record-sample1:0",
+              "stamp": 0
+            }
+          ],
+          "execution": "open",
+          "scope": "open",
+          "watermark": 100
+        }
+      ],
+      "format": "filament.progress-ledger/1"
+    },
+    "records": 5,
+    "refused": 1
+  }
+}

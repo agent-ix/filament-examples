@@ -1,0 +1,18 @@
+language "ix:native" edition "1-draft";
+domain "example/orders";
+
+enum Tier { Gold, Standard }
+record Money { cents: Int[0, 99999]; }
+
+abstract object Order identity (id) {
+  id: Int[0, 999];
+  total: Money;
+  tier: Tier;
+  invariant TotalBounded { self.total.cents <= 50000 };
+}
+
+object WebOrder extends Order {
+  clicks: Int[0, 99];
+}
+
+population webOrders: WebOrder;

@@ -1,0 +1,8 @@
+language "ix:native" edition "1-draft";
+profile P = "filament.model.complete/v1";
+model M = "example/shipping";
+
+body OrderMeasure using P on M::Order::measure(n) { self.weight + n }
+body ParcelMeasure using P on M::Parcel::measure(n) { 2 * self.weight + n }
+
+invariant MeasureDispatches using P on M::Order at current { self.measure(0) = 2 * self.weight }

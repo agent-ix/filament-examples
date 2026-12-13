@@ -1,0 +1,35 @@
+{
+  "plan_outcome": {
+    "plan": "TankTooLow",
+    "status": "failed",
+    "failed_steps": [
+      "low"
+    ],
+    "steps": [
+      {
+        "id": "floor",
+        "status": "blocked",
+        "blocked_by": "low",
+        "evidence": null,
+        "method": "model_check",
+        "category": null,
+        "result": null,
+        "cause": null,
+        "basis": null,
+        "certification": null
+      },
+      {
+        "id": "low",
+        "status": "refuted",
+        "blocked_by": null,
+        "evidence": "refutation",
+        "method": "model_check",
+        "category": "violation",
+        "result": "refuted",
+        "cause": null,
+        "basis": null,
+        "certification": null
+      }
+    ]
+  }
+}

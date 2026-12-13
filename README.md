@@ -19,26 +19,28 @@ The table lists each system with its number of running cases and staged cases.
 | [grammar](examples/grammar) | Language | 215 | 0 |
 | [types-checking](examples/types-checking) | Language | 204 | 0 |
 | [operations-arithmetic](examples/operations-arithmetic) | Language | 312 | 0 |
-| [declarations-models](examples/declarations-models) | Language | 119 | 2 |
+| [declarations-models](examples/declarations-models) | Language | 126 | 2 |
 | [claims](examples/claims) | Language | 157 | 2 |
 | [docs-captures](examples/docs-captures) | Language | 7 | 0 |
 | [docs-values](examples/docs-values) | Language | 15 | 0 |
 | [language-values](examples/language-values) | Language | 44 | 0 |
-| [engines](examples/engines) | Language | 48 | 5 |
+| [engines](examples/engines) | Language | 54 | 5 |
 | [shop](examples/shop) | Shop | 163 | 2 |
-| [architecture](examples/architecture) | Enterprise | 52 | 2 |
+| [architecture](examples/architecture) | Enterprise | 54 | 1 |
 | [parts-saga](examples/parts-saga) | Distributed | 32 | 3 |
 | [cell](examples/cell) | Safety | 15 | 0 |
-| [rover](examples/rover) | Safety | 76 | 3 |
-| [run-inputs](examples/run-inputs) | Language | 32 | 0 |
-| [lock](examples/lock) | Safety | 23 | 3 |
+| [rover](examples/rover) | Safety | 85 | 3 |
+| [run-inputs](examples/run-inputs) | Language | 38 | 0 |
+| [lock](examples/lock) | Safety | 24 | 3 |
 | [plant](examples/plant) | Safety | 8 | 0 |
-| [library](examples/library) | Shop | 6 | 0 |
+| [library](examples/library) | Shop | 8 | 0 |
 | [robot-routes](examples/robot-routes) | Planning | 4 | 0 |
 | [cloud-bills](examples/cloud-bills) | Planning | 5 | 0 |
 | [cold-chain-fulfillment](examples/cold-chain-fulfillment) | Planning | 2 | 1 |
 | [production-schedule](examples/production-schedule) | Planning | 2 | 1 |
 | [site-battery](examples/site-battery) | Planning | 3 | 1 |
+| [domain-units](examples/domain-units) | Language | 11 | 0 |
+| [spec-documents](examples/spec-documents) | Language | 5 | 0 |
 
 ## Beyond FSL
 

@@ -66,3 +66,25 @@ status = "running"
 expect_exit = 20
 expect_verdict = "refused: conflicting definition"
 serves = "Checks: packages"
+
+[[case]]
+id = "packages-handoff-inspect"
+rule = "OnLoanHasCopies"
+statement = "A checked-package handoff written by a compile with a handoff member passes inspect: its unit compiles again from the copied sources and the package reads back against it."
+file = "rules/library.fsl"
+command = "inspect --handoff handoff"
+status = "running"
+expect_exit = 0
+expect_verdict = "verified"
+serves = "Checks: packages"
+
+[[case]]
+id = "packages-handoff-source-changed"
+rule = "OnLoanHasCopies"
+statement = "A copy of the handoff whose source names the field copiez, which the model does not have, is refused by inspect with handoff-compile."
+file = "rules/library.fsl"
+command = "inspect --handoff handoff-changed"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: handoff-compile"
+serves = "Checks: packages"

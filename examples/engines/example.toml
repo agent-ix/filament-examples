@@ -597,3 +597,69 @@ waits_on = "QSL-1978"
 why = "analyze refuses the item kind synthesis (invalid-request: unknown variant, expected one of formula, deadlock-freedom, time-lock-freedom, race-freedom, refinement, loop-invariant, loop-termination)"
 needs = "a synthesis item"
 serves = "FR-194, FR-823 (synthesis)"
+
+[[case]]
+id = "limits-check-source-bytes"
+statement = "Under check, a source larger than the source byte limit ends with a stage_limit_exceeded diagnostic at the syntax stage."
+file = "rules/division.fsl"
+command = "check --integer-division floor rules/division.fsl --limit s1.input_bytes=10"
+status = "running"
+expect_exit = 22
+expect_verdict = "incomplete: stage_limit_exceeded input-bytes-exceeded"
+serves = "Checks: limits"
+
+[[case]]
+id = "limits-model-check-states"
+statement = "A model check allowed one stored state stops before it decides deadlock freedom, and its cause names the limit, the setting and the value."
+file = "rules/tank-no-terminal.fsl"
+command = "analyze requests/deadlock-no-terminal-refuted.json --limit model_check.max_states=1"
+engine = "model-checking"
+status = "running"
+expect_exit = 22
+expect_verdict = "incomplete: limit-reached max_states"
+serves = "Checks: limits"
+
+[[case]]
+id = "hyperproperty-any-steps-refuted"
+rule = "AnyStepsSameLevel"
+statement = "With no match block two runs of the tank may take different steps, so their levels can differ: the hyperproperty is refuted with one trace for each run."
+file = "rules/hyper-tank-any-steps.fsl"
+command = "analyze requests/hyperproperty-tank-any-steps.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 10
+expect_verdict = "refuted"
+serves = "Hyperproperties reference (run the check)"
+
+[[case]]
+id = "provider-config-no-providers"
+rule = "AtMostEight"
+statement = "A provider configuration with an empty providers list starts no plugin, so the linked hybrid solver settles the claim as before; a provider limit is accepted beside it."
+file = "rules/hybrid.fsl"
+command = "analyze requests/hybrid-at-most-eight.json --provider-config requests/providers-none.json --provider-limit deadline_ms=60000"
+status = "running"
+expect_exit = 0
+expect_verdict = "proved"
+serves = "Running analyses reference (providers)"
+
+[[case]]
+id = "verification-plan-passes"
+rule = "TankBounds"
+statement = "Both steps of the plan are model checks that prove their bound, so the plan passes."
+file = "rules/verify-tank.fsl"
+command = "run requests/verify-tank-bounds.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "passed"
+serves = "Verification plans reference"
+
+[[case]]
+id = "verification-plan-blocked-step"
+rule = "TankTooLow"
+statement = "Three fills reach level 3, so the first step is refuted and the step that depends on it is blocked and never runs."
+file = "rules/verify-tank.fsl"
+command = "run requests/verify-tank-too-low.json"
+status = "running"
+expect_exit = 22
+expect_verdict = "failed: low refuted, floor blocked"
+serves = "Verification plans reference"

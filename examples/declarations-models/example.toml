@@ -1097,3 +1097,67 @@ command = "compile requests/qsl-2755-different-root-conversion-admitted.json"
 status = "running"
 expect_exit = 0
 expect_verdict = "holds"
+
+[[case]]
+id = "induction-count-up"
+statement = "An induction names its property, base, step and order; each name resolves to a declaration of the right shape, so the unit checks."
+file = "rules/induction-count-up.fsl"
+command = "check rules/induction-count-up.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "induction-not-proved"
+statement = "Check admits an induction whose property is false at its base: it checks the declaration, not the proof."
+file = "rules/induction-not-proved.fsl"
+command = "check rules/induction-not-proved.fsl"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "induction-run"
+rule = "AtLeastZero"
+statement = "A run calls a predicate of a unit that declares an induction; the result carries only the call's value."
+file = "rules/induction-count-up.fsl"
+command = "run requests/induction-run.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "true"
+
+[[case]]
+id = "induction-missing-order"
+statement = "An induction without an order member is refused as a malformed declaration."
+file = "rules/induction-missing-order.fsl"
+command = "check rules/induction-missing-order.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: invalid_model_binding malformed-declaration"
+
+[[case]]
+id = "induction-unknown-name"
+statement = "A base that names no declaration is refused as a missing name."
+file = "rules/induction-unknown-name.fsl"
+command = "check rules/induction-unknown-name.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: missing_declaration missing-name"
+
+[[case]]
+id = "induction-order-not-integer"
+statement = "An order that returns a Boolean instead of an integer rank is refused."
+file = "rules/induction-order-not-integer.fsl"
+command = "check rules/induction-order-not-integer.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: invalid_model_binding malformed-declaration"
+
+[[case]]
+id = "induction-step-one-parameter"
+statement = "A step must relate two values; a predicate of one parameter is refused."
+file = "rules/induction-step-one-parameter.fsl"
+command = "check rules/induction-step-one-parameter.fsl"
+status = "running"
+expect_exit = 20
+expect_verdict = "refused: invalid_model_binding malformed-declaration"

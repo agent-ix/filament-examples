@@ -15,6 +15,6 @@ taskset Over {
 }
 schedulable FullEdf on Full under edf;
 schedulable OverEdf on Over under edf;
-// Task a has the higher priority (the smaller value, FR-419: 1 against 2), so it is never preempted and responds in its own 5 ms.
+// Task a has the higher priority (the smaller value: 1 against 2), so it is never preempted and responds in its own 5 ms.
 response AResponse5 on Full.a <= 5 ms under fixed_priority;
 response AResponse4 on Full.a <= 4 ms under fixed_priority;

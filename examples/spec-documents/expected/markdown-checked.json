@@ -1,0 +1,42 @@
+{
+  "category": "success",
+  "last_stage": "S4",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "category": "success",
+      "diagnostics": [],
+      "first_line": 10,
+      "unit": {
+        "body": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing#lineTotal"
+        },
+        "clause": "lineTotal",
+        "document": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing"
+        },
+        "path": "markdown/pricing.md"
+      }
+    },
+    {
+      "category": "success",
+      "diagnostics": [],
+      "first_line": 21,
+      "unit": {
+        "body": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing#discountNeverRaises"
+        },
+        "clause": "discountNeverRaises",
+        "document": {
+          "authority": "example",
+          "identity": "example:spec-documents/pricing"
+        },
+        "path": "markdown/pricing.md"
+      }
+    }
+  ]
+}

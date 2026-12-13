@@ -1,0 +1,37 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "native-model-unit/1",
+        "source": {
+          "file": "model/orders.fsl",
+          "authority": "example",
+          "identity": "example:domain-units/model/orders",
+          "document": "orders",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/orders.fsl",
+        "authority": "example",
+        "identity": "example:domain-units/rules/orders",
+        "document": "orders",
+        "formal_revision": 1
+      }
+    },
+    "clause": {
+      "selection": {
+        "clause": {
+          "name": "GoldIsLarge",
+          "observation": "current",
+          "self": { "population": "ix://example/orders/webOrders", "key": "w1" },
+          "anchor": { "kind": "handler", "name": "validate" }
+        }
+      },
+      "observations": { "current": "../data/gold-small.json" }
+    }
+  }
+}

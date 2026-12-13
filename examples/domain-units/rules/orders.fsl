@@ -1,0 +1,7 @@
+language "ix:native" edition "1-draft";
+profile P = "filament.model.complete/v1";
+model M = "example/orders";
+
+invariant GoldIsLarge using P on M::WebOrder at current {
+  self.tier = M::Tier::Gold implies self.total.cents >= 10000
+}

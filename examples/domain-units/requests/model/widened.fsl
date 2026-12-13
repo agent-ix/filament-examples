@@ -1,0 +1,9 @@
+language "ix:native" edition "1-draft";
+domain "example/widened";
+
+object Order { weight: Int[0, 9]; }
+
+// A redefinition may narrow the field type, never widen it.
+object Parcel extends Order { weight: Int[0, 50] redefines Order::weight; }
+
+population parcels: Parcel;

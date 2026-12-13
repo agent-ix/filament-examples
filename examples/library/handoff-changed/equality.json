@@ -1,0 +1,824 @@
+{
+  "format": "filament.checked-handoff.equality/1",
+  "applications": [
+    {
+      "application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "occurrence": {
+        "role": "expression",
+        "ordinal": 0
+      },
+      "source_map_entry": {
+        "node_id": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "role": "expression",
+        "ordinal": 0,
+        "regions": [
+          {
+            "source": {
+              "authority": "example",
+              "identity": "example:library/rules"
+            },
+            "start": 220,
+            "end": 257
+          }
+        ]
+      },
+      "node_key": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "location": {
+        "node": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "occurrence": {
+          "role": "expression",
+          "ordinal": 0
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "checked_application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "occurrence": {
+        "role": "expression",
+        "ordinal": 0
+      },
+      "source_map_entry": {
+        "node_id": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "role": "expression",
+        "ordinal": 0,
+        "regions": [
+          {
+            "source": {
+              "authority": "example",
+              "identity": "example:library/rules"
+            },
+            "start": 220,
+            "end": 257
+          }
+        ]
+      },
+      "structural_key": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "structural_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "owner": {
+        "kind": "model",
+        "identity": "my/library",
+        "node": "ix://my/library/Status"
+      },
+      "value_type": {
+        "kind": "enum",
+        "ordered": false,
+        "variants": [
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "Available"
+          },
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "OnLoan"
+          }
+        ]
+      },
+      "fact": {
+        "kind": "operand_type",
+        "position": 0,
+        "role": "source"
+      }
+    },
+    {
+      "application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "checked_application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "occurrence": {
+        "role": "expression",
+        "ordinal": 0
+      },
+      "source_map_entry": {
+        "node_id": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "role": "expression",
+        "ordinal": 0,
+        "regions": [
+          {
+            "source": {
+              "authority": "example",
+              "identity": "example:library/rules"
+            },
+            "start": 220,
+            "end": 257
+          }
+        ]
+      },
+      "structural_key": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "structural_node": {
+        "package": "my/library",
+        "path": [
+          "model",
+          "variant_type",
+          "ix://my/library/Status"
+        ],
+        "ordinal": 0
+      },
+      "owner": {
+        "kind": "model",
+        "identity": "my/library",
+        "node": "ix://my/library/Status"
+      },
+      "value_type": {
+        "kind": "enum",
+        "ordered": false,
+        "variants": [
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "Available"
+          },
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "OnLoan"
+          }
+        ]
+      },
+      "fact": {
+        "kind": "operand_type",
+        "position": 1,
+        "role": "source"
+      }
+    },
+    {
+      "application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "checked_application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "occurrence": {
+        "role": "expression",
+        "ordinal": 0
+      },
+      "source_map_entry": {
+        "node_id": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "role": "expression",
+        "ordinal": 0,
+        "regions": [
+          {
+            "source": {
+              "authority": "example",
+              "identity": "example:library/rules"
+            },
+            "start": 220,
+            "end": 257
+          }
+        ]
+      },
+      "structural_key": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "Available"
+        ],
+        "ordinal": 0
+      },
+      "structural_node": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "Available"
+        ],
+        "ordinal": 0
+      },
+      "owner": null,
+      "value_type": {
+        "kind": "enum",
+        "ordered": false,
+        "variants": [
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "Available"
+          },
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "OnLoan"
+          }
+        ]
+      },
+      "fact": {
+        "kind": "enum_member",
+        "source_declaration": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "source_declaration_node": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "declaration": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "declaration_node": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "member": {
+          "package": "library",
+          "path": [
+            "value",
+            "enum_value",
+            {
+              "node": 11
+            },
+            "Available"
+          ],
+          "ordinal": 0
+        },
+        "member_node": {
+          "package": "library",
+          "path": [
+            "value",
+            "enum_value",
+            {
+              "node": 11
+            },
+            "Available"
+          ],
+          "ordinal": 0
+        },
+        "case": "Available",
+        "ordinal": 0,
+        "ordered": false
+      }
+    },
+    {
+      "application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "checked_application": {
+        "package": "library",
+        "path": [
+          "expression",
+          "binary",
+          {
+            "node": 12
+          },
+          {
+            "node": 14
+          },
+          "filament.op.enum.eq",
+          "binary",
+          {
+            "node": 0
+          },
+          {
+            "node": 0
+          }
+        ],
+        "ordinal": 0
+      },
+      "occurrence": {
+        "role": "expression",
+        "ordinal": 0
+      },
+      "source_map_entry": {
+        "node_id": {
+          "package": "library",
+          "path": [
+            "expression",
+            "binary",
+            {
+              "node": 12
+            },
+            {
+              "node": 14
+            },
+            "filament.op.enum.eq",
+            "binary",
+            {
+              "node": 0
+            },
+            {
+              "node": 0
+            }
+          ],
+          "ordinal": 0
+        },
+        "role": "expression",
+        "ordinal": 0,
+        "regions": [
+          {
+            "source": {
+              "authority": "example",
+              "identity": "example:library/rules"
+            },
+            "start": 220,
+            "end": 257
+          }
+        ]
+      },
+      "structural_key": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "OnLoan"
+        ],
+        "ordinal": 0
+      },
+      "structural_node": {
+        "package": "library",
+        "path": [
+          "value",
+          "enum_value",
+          {
+            "node": 11
+          },
+          "OnLoan"
+        ],
+        "ordinal": 0
+      },
+      "owner": null,
+      "value_type": {
+        "kind": "enum",
+        "ordered": false,
+        "variants": [
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "Available"
+          },
+          {
+            "owner": {
+              "package": "my/library",
+              "path": [
+                "model",
+                "variant_type",
+                "ix://my/library/Status"
+              ],
+              "ordinal": 0
+            },
+            "case": "OnLoan"
+          }
+        ]
+      },
+      "fact": {
+        "kind": "enum_member",
+        "source_declaration": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "source_declaration_node": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "declaration": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "declaration_node": {
+          "package": "my/library",
+          "path": [
+            "model",
+            "variant_type",
+            "ix://my/library/Status"
+          ],
+          "ordinal": 0
+        },
+        "member": {
+          "package": "library",
+          "path": [
+            "value",
+            "enum_value",
+            {
+              "node": 11
+            },
+            "OnLoan"
+          ],
+          "ordinal": 0
+        },
+        "member_node": {
+          "package": "library",
+          "path": [
+            "value",
+            "enum_value",
+            {
+              "node": 11
+            },
+            "OnLoan"
+          ],
+          "ordinal": 0
+        },
+        "case": "OnLoan",
+        "ordinal": 1,
+        "ordered": false
+      }
+    }
+  ],
+  "source_units": []
+}

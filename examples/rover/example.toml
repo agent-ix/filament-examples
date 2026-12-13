@@ -913,3 +913,113 @@ status = "running"
 expect_exit = 10
 expect_verdict = "violated"
 serves = "Timing guarantees tutorial; landing timing card"
+
+[[case]]
+id = "monitor-watermark-backwards"
+rule = "ReachesWithin200ms"
+statement = "A progress record whose watermark moves backwards is refused, and the monitor goes on to settle the rule from the next reading."
+file = "rules/monitor-timestamped.fsl"
+command = "monitor requests/monitor-timestamped.json --input records/monitor-watermark-backwards.jsonl"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "success; one record refused"
+serves = "Time reference (monitoring)"
+
+[[case]]
+id = "monitor-retained-identities-limit"
+rule = "ReachesWithin2Events"
+statement = "A monitor that may retain one record identity stops with incomplete at the second record and names the setting."
+file = "rules/monitor-event-position.fsl"
+command = "monitor requests/monitor-event-position.json --input records/monitor-event-position.jsonl --limit monitor.retained_identities=1"
+engine = "timed"
+clock = "steps"
+status = "running"
+expect_exit = 22
+expect_verdict = "incomplete: monitor.retained_identities"
+serves = "Time reference (monitoring limits)"
+
+[[case]]
+id = "model-subjects-no-initial-state"
+rule = "StopsAfterLidarLoss"
+statement = "A model check whose request lists no initial state has no finite extent, so the rule settles unsupported with the cause unbounded-extent."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/model-subjects-no-initial-state.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 21
+expect_verdict = "unsupported: unbounded-extent"
+serves = "Model checking reference (model subjects)"
+
+[[case]]
+id = "state-graph-queries-run"
+rule = "FailsafeReachable"
+statement = "From a driving rover, a sampled walk reaches failsafe, so the possible query is proved on a witness; every degraded state can still reach a stopped rover, which the full exploration proves."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/state-graph-queries-run.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Model checking reference (state-graph queries)"
+
+[[case]]
+id = "state-graph-queries-run-unique-path"
+rule = "OneRouteToFailsafe"
+statement = "Two distinct paths lead from driving to failsafe, so the unique-path query is refuted with the pair of paths."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/state-graph-queries-run-unique-path.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "Model checking reference (state-graph queries)"
+
+[[case]]
+id = "reductions-partial-order"
+rule = "StopsAfterLidarLoss"
+statement = "With partial-order reduction selected, the stop rule is proved on a reduced search, and the proof is uncertified."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/reductions-partial-order.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Model checking reference (reductions)"
+
+[[case]]
+id = "reductions-constraint-run"
+rule = "StopsAfterLidarLoss"
+statement = "Cut to the states where the rover drives at 800 mm/s or less, the search reaches no boundary state, so the stop rule is proved exhaustively and certified."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/reductions-constraint-run.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Model checking reference (reductions)"
+
+[[case]]
+id = "verdicts-max-states"
+rule = "StopsAfterLidarLoss"
+statement = "A model check allowed to store 10 states stops before it decides the stop rule, and names the setting that raises the limit."
+file = "rules/model-checking/mode-machine.fsl"
+command = "analyze requests/analyze/mode-machine.json --limit model_check.max_states=10"
+engine = "model-checking"
+status = "running"
+expect_exit = 22
+expect_verdict = "incomplete: model_check.max_states"
+serves = "Model checking reference (verdicts and budgets)"
+
+[[case]]
+id = "verdicts-require-certified"
+rule = "StopsAfterLidarLoss"
+statement = "A proof under partial-order reduction is uncertified, so prove with --require-certified settles it inconclusive."
+file = "rules/model-checking/mode-machine.fsl"
+command = "prove requests/prove/verdicts-require-certified.json --require-certified"
+engine = "model-checking"
+status = "running"
+expect_exit = 22
+expect_verdict = "inconclusive: proof-not-certified"
+serves = "Model checking reference (verdicts and budgets)"
