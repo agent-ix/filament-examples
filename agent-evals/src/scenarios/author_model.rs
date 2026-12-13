@@ -1,6 +1,6 @@
 //! EV-001: independently grade a source-owned object model authored from English.
 use crate::{Assertion, ScenarioResult, Tools};
-use fsl_cst::{CstElement, CstNode, ParsedSource, Production, TokenKind};
+use fsl_cst::{CstElement, CstNode, ParsedSource, ParserContext, Production, SyntaxLimits, TokenKind};
 use fsl_foundation::SourceIdentity;
 use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet};
@@ -189,10 +189,11 @@ pub fn grade(workspace: &Path, tools: &Tools) -> ScenarioResult<Assertion> {
         "agent's saved check outcome is not check/success",
     );
     let parsed = fsl_cst::parse(
+        &ParserContext::new(),
         SourceIdentity::new("eval", "authored-model"),
         "model.fsl",
         source.as_bytes(),
-        fsl_cst::Limits::default(),
+        SyntaxLimits::default(),
     )?;
     mismatch(
         &mut failures,
