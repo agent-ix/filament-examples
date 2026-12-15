@@ -1,34 +1,62 @@
 {
-  "category": "internal-failure",
-  "last_stage": null,
+  "category": "unsupported",
+  "last_stage": "S5",
   "result": null,
   "first_diagnostic": null,
   "items": [
     {
       "artifacts": [],
-      "category": "internal-failure",
+      "category": "unsupported",
       "diagnostics": [
         {
-          "cause": "established-invariant-broken",
-          "code": "runtime_invariant",
-          "details": null,
-          "locus": null,
-          "message": "CG refused the strict checked package item before FR-290 negotiation"
+          "cause": "unsupported-requested-capability",
+          "code": "unsupported_projection",
+          "details": {
+            "backend": null,
+            "claim": "AtMostEight",
+            "claim_occurrence": {
+              "node": "example:engines/hybrid:[\"temporal\",\"temporal_clause\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"r\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"RadioEnergyCycle\",]:0),]:0),node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"model-time\",\"kind\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"origin\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"expression\",\"binary\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"charge\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),]:0),node(example:engines/hybrid:[\"value\",\"literal\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),\"8\",]:0),\"filament.op.rational.le\",\"binary\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.holds\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.always\",\"steps:0..12\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.clause\",\"filament.temporal.infinite-trace/v1\",\"temporal\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0",
+              "ordinal": 0,
+              "role": "claim"
+            },
+            "kind": "temporal-satisfaction",
+            "request_index": 0,
+            "target": "runtime-monitor"
+          },
+          "locus": {
+            "kind": "occurrence",
+            "occurrence": "(example:engines/hybrid:[\"temporal\",\"temporal_clause\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"r\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"RadioEnergyCycle\",]:0),]:0),node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"model-time\",\"kind\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"origin\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"expression\",\"binary\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"charge\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),]:0),node(example:engines/hybrid:[\"value\",\"literal\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),\"8\",]:0),\"filament.op.rational.le\",\"binary\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.holds\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.always\",\"steps:0..12\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.clause\",\"filament.temporal.infinite-trace/v1\",\"temporal\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0, claim, 0)"
+          },
+          "message": "the code generator could not lower claim `AtMostEight` for target `runtime-monitor` into its contract model, so no backend was chosen"
         }
       ],
       "record": {
         "diagnostic": {
-          "cause": "established-invariant-broken",
-          "code": "runtime_invariant",
-          "details": null,
-          "locus": null,
-          "message": "CG refused the strict checked package item before FR-290 negotiation"
+          "cause": "unsupported-requested-capability",
+          "code": "unsupported_projection",
+          "details": {
+            "backend": null,
+            "claim": "AtMostEight",
+            "claim_occurrence": {
+              "node": "example:engines/hybrid:[\"temporal\",\"temporal_clause\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"r\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"RadioEnergyCycle\",]:0),]:0),node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"model-time\",\"kind\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"origin\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"expression\",\"binary\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"charge\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),]:0),node(example:engines/hybrid:[\"value\",\"literal\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),\"8\",]:0),\"filament.op.rational.le\",\"binary\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.holds\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.always\",\"steps:0..12\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.clause\",\"filament.temporal.infinite-trace/v1\",\"temporal\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0",
+              "ordinal": 0,
+              "role": "claim"
+            },
+            "kind": "temporal-satisfaction",
+            "request_index": 0,
+            "target": "runtime-monitor"
+          },
+          "locus": {
+            "kind": "occurrence",
+            "occurrence": "(example:engines/hybrid:[\"temporal\",\"temporal_clause\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"r\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"RadioEnergyCycle\",]:0),]:0),node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"model-time\",\"kind\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"origin\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"temporal\",\"formula\",node(example:engines/hybrid:[\"expression\",\"binary\",node(example:engines/hybrid:[\"value\",\"parameter\",\"name\",node(example:engines/hybrid:[\"scalar_type\",\"text\",]:0),\"charge\",\"level\",node(example:engines/hybrid:[\"scalar_type\",\"integer\",]:0),\"0\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),]:0),node(example:engines/hybrid:[\"value\",\"literal\",node(example:engines/hybrid:[\"scalar_type\",\"rational\",]:0),\"8\",]:0),\"filament.op.rational.le\",\"binary\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.holds\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.always\",\"steps:0..12\",\"temporal_formula\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0),\"filament.op.temporal.clause\",\"filament.temporal.infinite-trace/v1\",\"temporal\",node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),node(example:engines/hybrid:[\"scalar_type\",\"boolean\",]:0),]:0, claim, 0)"
+          },
+          "message": "the code generator could not lower claim `AtMostEight` for target `runtime-monitor` into its contract model, so no backend was chosen"
         },
         "settled_by": "disposition"
       },
       "request_index": 0,
       "required": true,
-      "result": "internal-failure",
+      "result": "unsupported",
       "target": "runtime-monitor"
     }
   ]
