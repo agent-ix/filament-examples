@@ -1,2 +1,2 @@
-execute: success (exit 0) at S6a
-result: completed {"value":{"integer":"3750"}}
+run: success (exit 0) at stage execution
+result: completed 3750

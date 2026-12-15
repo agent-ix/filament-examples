@@ -36,14 +36,14 @@ serves = "FR-833-AC-1"
 [[case]]
 id = "verb-generate-hybrid-at-most-eight"
 rule = "AtMostEight"
-statement = "The generate verb reads a native-generate/1 request for a runtime-monitor of the radio claim charge <= 8, but contract lowering marks the temporal clause unsupported, so the item settles internal-failure, no artifact is generated and the exit is 30."
+statement = "The generate verb reads a native-generate/1 request for a runtime-monitor of the radio claim charge <= 8, but contract lowering marks the temporal clause unsupported, so the item settles unsupported, no artifact is generated and the exit is 21."
 file = "rules/hybrid.fsl"
 command = "generate requests/hybrid-generate-at-most-eight.json"
 status = "staged"
-expect_exit = 30
+expect_exit = 21
 ready_exit = 0
 waits_on = "QSL-4203"
-why = "generate settles the item internal-failure (runtime_invariant/established-invariant-broken: CG refused the strict checked package item before FR-290 negotiation)"
+why = "generate settles the item unsupported (unsupported_projection/unsupported-requested-capability: the code generator could not lower claim AtMostEight for target runtime-monitor into its contract model, so no backend was chosen)"
 needs = "contract lowering of a temporal clause so generate can negotiate and emit a runtime monitor"
 serves = "FR-834-AC-1"
 
