@@ -26,9 +26,9 @@
         "used": "16"
       },
       {
-        "bound": "288",
+        "bound": "9216",
         "setting": "s1.work_units",
-        "used": "401"
+        "used": "375"
       }
     ]
   },

@@ -1,1 +1,1 @@
-invalid_package (invalid-value): the join of `Both` is unsound (NoOutstandingRule)
+invalid_package (invalid-value): the join of `Both` is unsound: it has no rule for outstanding branches

@@ -1,1 +1,1 @@
-invalid_probabilistic_model (random-read-in-precondition): precondition Clause("NeedsOk") of `call` reads its random parameter `ok`
+invalid_probabilistic_model (random-read-in-precondition): precondition `NeedsOk` of `call` reads its random parameter `ok`

@@ -1,1 +1,1 @@
-invalid_model_binding (malformed-declaration): in an `abstraction` declaration: Induction(OrderNotWellFounded { name: "IsZero", span: Span { start: 450, end: 456 } })
+invalid_model_binding (malformed-declaration): in the `induction` declaration `CountUp`: the order `IsZero` is not well-founded

@@ -17,7 +17,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {
@@ -29,7 +29,22 @@
       "category": "violation",
       "claim_name": "TankRefinesSpec",
       "counterexample": {
-        "fairness": [],
+        "fairness": [
+          {
+            "granularity": "each",
+            "kind": "weak",
+            "operation": {
+              "declaring_type": {
+                "original": {
+                  "node": "ix://example/tank/Tank",
+                  "package": "example/tank"
+                },
+                "owner_effective_type": null
+              },
+              "name": "fill"
+            }
+          }
+        ],
         "initial_state": 0,
         "interval": null,
         "kind": "formula",

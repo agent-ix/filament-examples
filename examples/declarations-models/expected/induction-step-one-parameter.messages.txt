@@ -1,1 +1,1 @@
-invalid_model_binding (malformed-declaration): in an `abstraction` declaration: Induction(Shape { what: Step, name: "IsZero", span: Span { start: 438, end: 444 } })
+invalid_model_binding (malformed-declaration): in the `induction` declaration `CountUp`: the step `IsZero` does not have the shape the induction needs

@@ -1,1 +1,1 @@
-invalid_model_binding (malformed-declaration): in an `abstraction` declaration: Induction(MissingMember { kind: Order, span: Span { start: 395, end: 402 } })
+invalid_model_binding (malformed-declaration): in the `induction` declaration `CountUp`: the induction has no `order` member

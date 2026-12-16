@@ -29,7 +29,6 @@ The running case `model-possible-trap-cyclic` refutes a possible claim whose tar
 ## Staged
 
 - `window-absent-valuation` waits on QSL-2750: the stepping wire refuses a sample that omits a field (`invalid_runtime_input`/`missing-member`), where FR-091-AC-13 reads the absent atom as a missing valuation and settles indeterminate (exit 11).
-- `window-order-keys-admit-until` waits on QSL-2750: two observations stamped 1 with distinct keys from one authority are read as one instant and give a conflicting valuation (exit 11), where FR-091-AC-16 orders them and until is true (exit 0).
 
 Not assertable: FR-091-AC-12 says a pending result carries its deadline (5) and AC-16 says the refusal is at the third position. The recorded outcome carries neither, and a staged case needs an exit that differs from the required one, so no case can state them.
 
@@ -44,7 +43,7 @@ Not assertable: FR-091-AC-12 says a pending result carries its deadline (5) and 
 | FR-091-AC-10, AC-11 window truth tables and empty windows | `window-always-*`, `window-eventually-*`, `window-stamp-*`, `window-single-*`, `window-empty-*` |
 | FR-091-AC-12 pending and decisive early settlement (the deadline value is not in the outcome) | `window-pending-before-deadline`, `window-settled-at-deadline`, `window-open-scope-*` |
 | FR-091-AC-14, AC-15 completeness, the inclusive deadline and the half-open watermark | `window-half-open-watermark`, `window-incomplete-*`, `window-complete-*`, `window-deadline-instant-participates`, `window-after-deadline-ignored` |
-| FR-091-AC-13 conflicting valuation; AC-16 unkeyed ties and order keys | `window-unkeyed-ties-until`, `window-conflicting-same-stamp`, `window-agreeing-same-stamp`, `window-order-keys-two-authorities`, `window-order-keys-admit-until` (staged) |
+| FR-091-AC-13 conflicting valuation; AC-16 unkeyed ties and order keys | `window-unkeyed-ties-until`, `window-conflicting-same-stamp`, `window-agreeing-same-stamp`, `window-order-keys-two-authorities`, `window-order-keys-admit-until`, `window-order-keys-agreeing-until`, `window-unkeyed-agreeing-until` |
 | FR-091-AC-13 absent valuation | `window-absent-valuation` (staged) |
 | FR-091-AC-18, AC-20, AC-25 counter, exact and default cover | `window-cover-*` |
 | FR-091-AC-17 look-back boundary | `window-once-*` |

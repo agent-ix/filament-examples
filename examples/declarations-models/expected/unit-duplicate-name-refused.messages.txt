@@ -1,3 +1,2 @@
-the dimension or unit `m` is declared more than once
-no unit is named `m`
-no unit is named `m`
+`m` names more than one candidate
+`m` names more than one candidate

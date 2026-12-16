@@ -18,7 +18,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {
@@ -97,6 +97,26 @@
                 "type": "message-occurrence"
               },
               "node": "Main/Released",
+              "record": {
+                "fields": [
+                  {
+                    "name": "ok",
+                    "value": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  },
+                  {
+                    "name": "part",
+                    "value": {
+                      "type": "integer",
+                      "value": "4711"
+                    }
+                  }
+                ],
+                "name": "{\"node\":\"ix://example/parts/WorkOrder\",\"package\":\"example/parts\"}",
+                "type": "record"
+              },
               "step": "send",
               "thread": {
                 "instance": "0",
@@ -111,22 +131,39 @@
               "key": "eyJib3VuZHMiOnsiZW50cmllcyI6W3sia2V5Ijp7Im1lc3NhZ2UiOnsiaW5zdGFuY2UiOiIwIiwibm9kZSI6Ik1haW4vUmVsZWFzZWQiLCJvcmRpbmFsIjoiMCIsInBhdGgiOnsiaW5zdGFuY2UiOiIwIiwic3RlcHMiOltdLCJ0eXBlIjoidGhyZWFkLXBhdGgifSwidHlwZSI6Im1lc3NhZ2Utb2NjdXJyZW5jZSJ9LCJ0eXBlIjoibmV4dC1kZWxpdmVyeSJ9LCJ2YWx1ZSI6eyJ0eXBlIjoiaW50ZWdlciIsInZhbHVlIjoiMSJ9fSx7ImtleSI6eyJub2RlIjoiTWFpbi9SZWxlYXNlZCIsInRocmVhZCI6eyJpbnN0YW5jZSI6IjAiLCJzdGVwcyI6W10sInR5cGUiOiJ0aHJlYWQtcGF0aCJ9LCJ0eXBlIjoibWVzc2FnZS1vcmRpbmFsIn0sInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIxIn19XSwidHlwZSI6Im1hcCJ9LCJjb250cm9sIjp7ImVudHJpZXMiOlt7ImtleSI6eyJpbnN0YW5jZSI6IjAiLCJzdGVwcyI6W10sInR5cGUiOiJ0aHJlYWQtcGF0aCJ9LCJ2YWx1ZSI6eyJkaXNwb3NpdGlvbiI6InJ1bm5pbmciLCJyZXN0Ijp7ImtpbmQiOiJub2RlIiwibm9kZSI6Ik1haW4vUmVzZXJ2ZWQiLCJ0eXBlIjoicmVzdCJ9LCJ0eXBlIjoidGhyZWFkLXN0YXRlIn19LHsia2V5Ijp7Im9yZGluYWwiOiIwIiwidHlwZSI6InByb3RvY29sLWluc3RhbmNlIn0sInZhbHVlIjp7ImZpbmlzaGVkIjpmYWxzZSwicmVjb3Zlcnlfc3VtbWFyeSI6InVudHJpZ2dlcmVkIiwidHlwZSI6Imluc3RhbmNlLXN0YXRlIn19XSwidHlwZSI6Im1hcCJ9LCJtZW1vcnkiOnsiZW50cmllcyI6W10sInR5cGUiOiJtYXAifSwib2JzZXJ2YXRpb25zIjp7ImVudHJpZXMiOltdLCJ0eXBlIjoibWFwIn0sInF1ZXVlcyI6eyJlbnRyaWVzIjpbXSwidHlwZSI6Im1hcCJ9LCJyb2xlcyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsiaW5zdGFuY2UiOiIwIiwicm9sZSI6IkFzc2VtYmx5IiwidHlwZSI6InJvbGUifSwidmFsdWUiOnsic2VsZWN0aW9uIjoiZXhhbXBsZS9wYXJ0cyIsInR5cGUiOiJtb2RlbC1iaW5kaW5nIn19LHsia2V5Ijp7Imluc3RhbmNlIjoiMCIsInJvbGUiOiJJbnNwZWN0aW9uIiwidHlwZSI6InJvbGUifSwidmFsdWUiOnsic2VsZWN0aW9uIjoiZXhhbXBsZS9wYXJ0cyIsInR5cGUiOiJtb2RlbC1iaW5kaW5nIn19LHsia2V5Ijp7Imluc3RhbmNlIjoiMCIsInJvbGUiOiJNYWNoaW5pbmciLCJ0eXBlIjoicm9sZSJ9LCJ2YWx1ZSI6eyJzZWxlY3Rpb24iOiJleGFtcGxlL3BhcnRzIiwidHlwZSI6Im1vZGVsLWJpbmRpbmcifX0seyJrZXkiOnsiaW5zdGFuY2UiOiIwIiwicm9sZSI6IlBsYW5uaW5nIiwidHlwZSI6InJvbGUifSwidmFsdWUiOnsic2VsZWN0aW9uIjoiZXhhbXBsZS9wYXJ0cyIsInR5cGUiOiJtb2RlbC1iaW5kaW5nIn19XSwidHlwZSI6Im1hcCJ9LCJzZW1hbnRpYyI6eyJlbnRyaWVzIjpbeyJrZXkiOnsidHlwZSI6InRleHQiLCJ2YWx1ZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wYXJ0cy9hc3NlbWJseVwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wYXJ0c1wifSJ9LCJ2YWx1ZSI6eyJlbnRyaWVzIjpbeyJrZXkiOnsiaWRlbnRpdHkiOiJhMSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvcGFydHMvQXNzZW1ibHlTdGF0aW9uIiwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcGFydHMvQXNzZW1ibHlTdGF0aW9uIl19fSwidmFsdWUiOnsiZmllbGRzIjpbeyJuYW1lIjoicmVzZXJ2ZWQiLCJ2YWx1ZSI6eyJ0eXBlIjoiYm9vbGVhbiIsInZhbHVlIjpmYWxzZX19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wYXJ0cy9Bc3NlbWJseVN0YXRpb25cIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGFydHNcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fSx7ImtleSI6eyJ0eXBlIjoidGV4dCIsInZhbHVlIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BhcnRzL2luc3BlY3Rpb25cIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGFydHNcIn0ifSwidmFsdWUiOnsiZW50cmllcyI6W3sia2V5Ijp7ImlkZW50aXR5IjoiaTEiLCJvYmplY3RfdHlwZSI6eyJvcmlnaW5hbCI6eyJub2RlIjoiaXg6Ly9leGFtcGxlL3BhcnRzL0luc3BlY3Rpb25TdGF0aW9uIiwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcGFydHMvSW5zcGVjdGlvblN0YXRpb24iXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJxdWV1ZSIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wYXJ0cy9JbnNwZWN0aW9uU3RhdGlvblwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wYXJ0c1wifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19LHsia2V5Ijp7InR5cGUiOiJ0ZXh0IiwidmFsdWUiOiJ7XCJub2RlXCI6XCJpeDovL2V4YW1wbGUvcGFydHMvam9ic1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wYXJ0c1wifSJ9LCJ2YWx1ZSI6eyJlbnRyaWVzIjpbeyJrZXkiOnsiaWRlbnRpdHkiOiJqMSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvcGFydHMvSm9iIiwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMifSwib3duZXJfZWZmZWN0aXZlX3R5cGUiOm51bGx9LCJ0eXBlIjoicmVmZXJlbmNlIiwidW5pdmVyc2UiOnsib3JkaW5hbCI6MCwicGFja2FnZSI6ImV4YW1wbGUvcGFydHMiLCJwYXRoIjpbIm1vZGVsIiwib2JqZWN0X3R5cGUiLCJpeDovL2V4YW1wbGUvcGFydHMvSm9iIl19fSwidmFsdWUiOnsiZmllbGRzIjpbeyJuYW1lIjoicGFydCIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiI0NzExIn19LHsibmFtZSI6InN0YXR1cyIsInZhbHVlIjp7Im1lbWJlciI6IlJlbGVhc2VkIiwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wYXJ0cy9QYXJ0U3RhdHVzXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BhcnRzXCJ9IiwidHlwZSI6ImVudW0ifX0seyJuYW1lIjoicmV3b3JrcyIsInZhbHVlIjp7InR5cGUiOiJpbnRlZ2VyIiwidmFsdWUiOiIwIn19XSwibmFtZSI6IntcIm5vZGVcIjpcIml4Oi8vZXhhbXBsZS9wYXJ0cy9Kb2JcIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGFydHNcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fSx7ImtleSI6eyJ0eXBlIjoidGV4dCIsInZhbHVlIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BhcnRzL21hY2hpbmluZ1wiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wYXJ0c1wifSJ9LCJ2YWx1ZSI6eyJlbnRyaWVzIjpbeyJrZXkiOnsiaWRlbnRpdHkiOiJtMSIsIm9iamVjdF90eXBlIjp7Im9yaWdpbmFsIjp7Im5vZGUiOiJpeDovL2V4YW1wbGUvcGFydHMvTWFjaGluaW5nU3RhdGlvbiIsInBhY2thZ2UiOiJleGFtcGxlL3BhcnRzIn0sIm93bmVyX2VmZmVjdGl2ZV90eXBlIjpudWxsfSwidHlwZSI6InJlZmVyZW5jZSIsInVuaXZlcnNlIjp7Im9yZGluYWwiOjAsInBhY2thZ2UiOiJleGFtcGxlL3BhcnRzIiwicGF0aCI6WyJtb2RlbCIsIm9iamVjdF90eXBlIiwiaXg6Ly9leGFtcGxlL3BhcnRzL01hY2hpbmluZ1N0YXRpb24iXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJyZXNlcnZlZCIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX0seyJuYW1lIjoiYnVzeSIsInZhbHVlIjp7InR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BhcnRzL01hY2hpbmluZ1N0YXRpb25cIixcInBhY2thZ2VcIjpcImV4YW1wbGUvcGFydHNcIn0iLCJ0eXBlIjoicmVjb3JkIn19XSwidHlwZSI6Im1hcCJ9fSx7ImtleSI6eyJ0eXBlIjoidGV4dCIsInZhbHVlIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BhcnRzL3BsYW5uaW5nXCIsXCJwYWNrYWdlXCI6XCJleGFtcGxlL3BhcnRzXCJ9In0sInZhbHVlIjp7ImVudHJpZXMiOlt7ImtleSI6eyJpZGVudGl0eSI6InAxIiwib2JqZWN0X3R5cGUiOnsib3JpZ2luYWwiOnsibm9kZSI6Iml4Oi8vZXhhbXBsZS9wYXJ0cy9QbGFubmluZ1NlcnZpY2UiLCJwYWNrYWdlIjoiZXhhbXBsZS9wYXJ0cyJ9LCJvd25lcl9lZmZlY3RpdmVfdHlwZSI6bnVsbH0sInR5cGUiOiJyZWZlcmVuY2UiLCJ1bml2ZXJzZSI6eyJvcmRpbmFsIjowLCJwYWNrYWdlIjoiZXhhbXBsZS9wYXJ0cyIsInBhdGgiOlsibW9kZWwiLCJvYmplY3RfdHlwZSIsIml4Oi8vZXhhbXBsZS9wYXJ0cy9QbGFubmluZ1NlcnZpY2UiXX19LCJ2YWx1ZSI6eyJmaWVsZHMiOlt7Im5hbWUiOiJvcGVuIiwidmFsdWUiOnsidHlwZSI6ImludGVnZXIiLCJ2YWx1ZSI6IjEifX1dLCJuYW1lIjoie1wibm9kZVwiOlwiaXg6Ly9leGFtcGxlL3BhcnRzL1BsYW5uaW5nU2VydmljZVwiLFwicGFja2FnZVwiOlwiZXhhbXBsZS9wYXJ0c1wifSIsInR5cGUiOiJyZWNvcmQifX1dLCJ0eXBlIjoibWFwIn19XSwidHlwZSI6Im1hcCJ9LCJ0eXBlIjoic2ltdWxhdGlvbi1zdGF0ZSJ9"
             },
             "transition": {
-              "delivery": {
-                "index": "0",
-                "message": {
+              "delivery": "0",
+              "message": {
+                "instance": "0",
+                "node": "Main/Released",
+                "ordinal": "0",
+                "path": {
                   "instance": "0",
-                  "node": "Main/Released",
-                  "ordinal": "0",
-                  "path": {
-                    "instance": "0",
-                    "steps": [],
-                    "type": "thread-path"
-                  },
-                  "type": "message-occurrence"
+                  "steps": [],
+                  "type": "thread-path"
                 },
-                "type": "delivery-identity"
+                "type": "message-occurrence"
               },
               "node": "Main/Received",
+              "record": {
+                "fields": [
+                  {
+                    "name": "ok",
+                    "value": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  },
+                  {
+                    "name": "part",
+                    "value": {
+                      "type": "integer",
+                      "value": "4711"
+                    }
+                  }
+                ],
+                "name": "{\"node\":\"ix://example/parts/WorkOrder\",\"package\":\"example/parts\"}",
+                "type": "record"
+              },
               "step": "receive",
               "thread": {
                 "instance": "0",

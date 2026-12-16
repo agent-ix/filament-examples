@@ -50,24 +50,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -121,24 +103,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -192,24 +156,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -263,24 +209,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -334,24 +262,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -405,24 +315,6 @@
         },
         "extent": {
           "classification": "unbounded",
-          "domains": [
-            {
-              "domain": {
-                "member_type": {
-                  "ordinal": 0,
-                  "package": "example/two-locks",
-                  "path": [
-                    "model",
-                    "object_type",
-                    "ix://example/two-locks/Locks"
-                  ]
-                },
-                "ordinal": 0,
-                "type": "population"
-              },
-              "kind": "population"
-            }
-          ],
           "finite_bound_available": true
         },
         "kind": "operation-contract",
@@ -443,7 +335,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {

@@ -1923,17 +1923,40 @@ serves = "FR-091-AC-13 (absent valuation)"
 [[case]]
 id = "window-order-keys-admit-until"
 rule = "PUntil0To1Q"
-statement = "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority, so they are two ordered instants and p until[0,1] q is true: p holds at 0 and at the first stamp-1 instant, and q at the second."
+statement = "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority, but their differing values still conflict at that instant, so p until[0,1] q is indeterminate."
 file = "rules/timed-window.fsl"
 command = "run requests/window-order-keys-admit-until.json"
 engine = "timed"
 clock = "plant-ms"
-status = "staged"
+status = "running"
 expect_exit = 11
-ready_exit = 0
-waits_on = "QSL-2750"
-why = "the evaluator reads the two observations stamped 1 as one instant and reports a conflicting valuation (exit 11); the order keys are parsed and not used"
-needs = "order keys that order observations of one stamp"
+expect_verdict = "indeterminate"
+serves = "FR-091-AC-16 (order keys)"
+
+[[case]]
+id = "window-order-keys-agreeing-until"
+rule = "PUntil0To1Q"
+statement = "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority and agree that p and q are true; ordering makes them two instants, so p until[0,1] q is true."
+file = "rules/timed-window.fsl"
+command = "run requests/window-order-keys-agreeing-until.json"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "FR-091-AC-16 (order keys)"
+
+[[case]]
+id = "window-unkeyed-agreeing-until"
+rule = "PUntil0To1Q"
+statement = "The same two agreeing observations stamped 1 without order keys have no order between them, so p until[0,1] q is refused."
+file = "rules/timed-window.fsl"
+command = "run requests/window-unkeyed-agreeing-until.json"
+engine = "timed"
+clock = "plant-ms"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal"
 serves = "FR-091-AC-16 (order keys)"
 
 [[case]]

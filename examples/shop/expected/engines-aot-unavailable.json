@@ -4,7 +4,7 @@
   "result": null,
   "first_diagnostic": {
     "code": "unimplemented_capability",
-    "cause": null
+    "cause": "backend-not-supplied"
   },
   "items": []
 }

@@ -3,7 +3,8 @@
   "package": {
     "contract_version": "filament.checked-package/v2",
     "package_name": "library",
-    "unit": "sources/source:rules/library.fsl",
+    "unit": "sources/source/rules/library.fsl",
+    "unit_sha256": "ed5a35299f2c9343a763721a4b8ed7329c39615dc9061f49a8fcd921629fc232",
     "source_identity": {
       "authority": "example",
       "identity": "example:library/rules"
