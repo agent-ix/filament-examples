@@ -1,1 +1,1 @@
-invalid_timed_model (rate-one-hybrid): in a hybrid model or temporal claim: RateOneHybrid { name: "Clockish", span: Span { start: 211, end: 219 } }
+invalid_timed_model (rate-one-hybrid): in a hybrid model or temporal claim: every continuous variable of `hybrid Clockish` has rate 1, so each is a clock; declare the model `time dense` with `Clock` fields instead
