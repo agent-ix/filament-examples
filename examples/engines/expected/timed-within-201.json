@@ -67,7 +67,7 @@
               },
               "origin",
               {
-                "node": 26
+                "node": 31
               },
               "filament.op.temporal.clause",
               "filament.temporal.timed/v1",
@@ -109,7 +109,7 @@
                     },
                     "origin",
                     {
-                      "node": 26
+                      "node": 31
                     },
                     "filament.op.temporal.clause",
                     "filament.temporal.timed/v1",
