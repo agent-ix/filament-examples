@@ -1,2 +1,3 @@
-domain package intake refused `model M`: invalid_model_binding (malformed-declaration): agent-ix-semantic-ir refused this document at TypeDefinition.members (/ir/types/2/members) on ix://test/orders/OrderManagement (agent-ix.semantic-ir.SCHEMA_VIOLATION): a namespace construct carries no members
-domain package intake refused `model M`: invalid_model_binding (malformed-declaration): agent-ix-semantic-ir refused this document at TypeDefinition.members (/ir/types/8/members) on ix://test/orders/Billing (agent-ix.semantic-ir.SCHEMA_VIOLATION): a namespace construct carries no members
+FCD validation refused package:
+agent-ix.semantic-ir.SCHEMA_VIOLATION at /ir/types/2/members (owner ix://test/orders/OrderManagement): a namespace construct carries no members [invalid_model_binding / malformed-declaration]
+agent-ix.semantic-ir.SCHEMA_VIOLATION at /ir/types/8/members (owner ix://test/orders/Billing): a namespace construct carries no members [invalid_model_binding / malformed-declaration]

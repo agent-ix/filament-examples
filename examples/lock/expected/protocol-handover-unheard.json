@@ -18,7 +18,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {
@@ -90,6 +90,19 @@
                 "type": "message-occurrence"
               },
               "node": "Main/Asked",
+              "record": {
+                "fields": [
+                  {
+                    "name": "granted",
+                    "value": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "name": "{\"node\":\"Request\",\"package\":\"example:lock/handover-unheard\"}",
+                "type": "record"
+              },
               "step": "send",
               "thread": {
                 "instance": "0",

@@ -9,9 +9,9 @@ command = "replay requests/replay-entry.json"
 status = "staged"
 expect_exit = 20
 ready_exit = 0
-waits_on = "QSL-4376"
-why = "The v0.2.3 driver refuses this replay request with exit 20 instead of replaying the input."
-needs = "native replay of an input for a pure function"
+waits_on = "QSL-4313"
+why = "The v0.3.1 candidate refuses invalid_runtime_input/invalid-value at /replay/observation: the function observation cannot be bound to source metadata."
+needs = "a source-authenticated observation identity for function-target replay"
 
 [[case]]
 id = "request-export-tank"
@@ -42,7 +42,7 @@ command = "generate requests/hybrid-generate-at-most-eight.json"
 status = "staged"
 expect_exit = 21
 ready_exit = 0
-waits_on = "QSL-4203"
+waits_on = "QSL-4859"
 why = "generate settles the item unsupported (unsupported_projection/unsupported-requested-capability: the code generator could not lower claim AtMostEight for target runtime-monitor into its contract model, so no backend was chosen)"
 needs = "contract lowering of a temporal clause so generate can negotiate and emit a runtime monitor"
 serves = "FR-834-AC-1"
@@ -598,12 +598,9 @@ rule = "TankBounds"
 statement = "Two guarantees of one tank compose under assume-guarantee: the lower bound discharges the reliance of the upper bound, so the composition holds."
 file = "rules/compose-tank.fsl"
 command = "analyze requests/composition-tank.json"
-status = "staged"
-expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-2739"
-why = "analyze settles the composition item unsupported (unsupported-requested-capability, capability=composition)"
-needs = "composition analysis from the command line"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
 serves = "FR-348, FR-489 (composition)"
 
 [[case]]

@@ -1,1 +1,1 @@
-missing_declaration (missing-name): in an `abstraction` declaration: Induction(MissingName { what: Base, name: "IsOne", span: Span { start: 425, end: 430 } })
+missing_declaration (missing-name): in the `induction` declaration `CountUp`: the base `IsOne` names no declaration
