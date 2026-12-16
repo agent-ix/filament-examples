@@ -232,6 +232,16 @@ expect_verdict = "proved"
 serves = "FR-415, FR-416 (timed claims, zone search)"
 
 [[case]]
+id = "clock-collection-declaration-compiles"
+statement = "A bounded sequence may hold Clock places inside timer records."
+file = "rules/clock-collection-declaration.fsl"
+command = "compile requests/clock-collection-declaration.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "compiled"
+serves = "FR-230 (clock collections)"
+
+[[case]]
 id = "timed-not-before-100"
 rule = "NotStoppedBefore100ms"
 statement = "Braking and halting each take at least 50 ms, so the rover is not stopped before 100 ms: always not stopped over [0, 99 ms] is proved."
