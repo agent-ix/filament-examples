@@ -1,0 +1,28 @@
+{
+  "category": "refusal",
+  "last_stage": "S4",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "disposition"
+      },
+      "category": "refusal",
+      "claim_name": "MissingTankComposition",
+      "record": {
+        "diagnostic": {
+          "cause": "unknown-claim",
+          "code": "invalid_capability",
+          "detail": {
+            "name": "MissingTankComposition"
+          }
+        },
+        "settled_by": "disposition"
+      },
+      "request": null,
+      "request_index": 0
+    }
+  ]
+}

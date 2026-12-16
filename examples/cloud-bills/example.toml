@@ -55,7 +55,7 @@ expect_verdict = "synthesis optimal"
 [[case]]
 id = "scale-policy-peak-buffer"
 rule = "Scale with PeakBuffer"
-statement = "A temporal policy requires three replicas during the peak hour; the planner returns a certified two-step operation sequence."
+statement = "A temporal policy requires three replicas in the hour before the 160-unit peak; the planner returns a certified two-step operation sequence."
 file = "rules/capacity.fsl"
 command = "run requests/plan-policy-peak-buffer.json"
 status = "running"

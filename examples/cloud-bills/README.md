@@ -12,9 +12,10 @@ The [model description](../../tools/models/cloud-bills.mjs) generates [the model
 
 ## Choose a planning policy
 
-The `PeakBuffer` temporal policy requires three replicas during the peak hour while the planner finds the least-cost two-step plan:
+The `PeakBuffer` temporal policy requires three replicas in hour 1, the hour before demand reaches 160 units at hour 2. The planner finds the least-cost two-step plan:
 
 ```sh
+cd examples/cloud-bills
 fsl run requests/plan-policy-peak-buffer.json
 ```
 
@@ -22,9 +23,13 @@ fsl run requests/plan-policy-peak-buffer.json
 
 ## Use the checked package without the source program
 
-The checked handoff in [requests/scale-handoff](requests/scale-handoff) was compiled from `rules/capacity.fsl`. The package requests omit `program`, so FSL reads the checked package rather than the source file. For example, run, analyze, or plan from that handoff:
+The checked handoff in [requests/scale-handoff](requests/scale-handoff) was compiled from `rules/capacity.fsl`. The package requests omit `program`. To verify that the full handoff works without either copy of the source, make a scratch copy, remove both source files there, then run, analyze, and plan from the repository root:
 
 ```sh
+cp -R examples/cloud-bills /tmp/cloud-bills-source-free
+cd /tmp/cloud-bills-source-free
+rm rules/capacity.fsl
+rm requests/scale-handoff/sources/source/rules/capacity.fsl
 fsl run requests/twice-package.json
 fsl analyze requests/analyze-capacity-package.json
 fsl run requests/plan-package-peak-buffer.json

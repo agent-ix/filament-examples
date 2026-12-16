@@ -571,6 +571,28 @@ needs = "composition analysis from the command line"
 serves = "FR-348, FR-489 (composition)"
 
 [[case]]
+id = "composition-tank-fails"
+rule = "TankBoundsFails"
+statement = "A composed upper-bound guarantee is refuted when the tank can reach level three."
+file = "rules/compose-tank-fail.fsl"
+command = "analyze requests/composition-tank-fails.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "FR-348, FR-489 (composition)"
+
+[[case]]
+id = "composition-tank-refused"
+rule = "MissingTankComposition"
+statement = "A request naming a composition absent from the source is refused."
+file = "rules/compose-tank.fsl"
+command = "analyze requests/composition-tank-refused.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal"
+serves = "FR-348, FR-489 (composition)"
+
+[[case]]
 id = "planning-tank-goal"
 rule = "TankFull"
 statement = "A plan from the empty tank to the full tank is found: three fills."
