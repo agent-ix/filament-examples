@@ -177,8 +177,8 @@ status = "staged"
 expect_exit = 20
 ready_exit = 0
 waits_on = "QSL-4376"
-why = "The v0.2.3 driver refuses this recorded protocol request with exit 20 instead of analyzing the conforming run."
-needs = "protocol analysis of the recorded conforming run"
+why = "The v0.3.1 candidate declines the recorded run as incomplete-input/missing-member: the fixture has closure evidence but no authenticated origin lifecycle."
+needs = "a recording with authenticated origin lifecycle evidence"
 serves = "Protocol analysis reference (recorded runs)"
 
 [[case]]
@@ -309,10 +309,10 @@ serves = "Protocols reference (composition)"
 [[case]]
 id = "protocol-composition-analysis"
 rule = ""
-statement = "Analyzing the composition proves the premise it can check alone and reports the composition and the other premise unsupported."
+statement = "Both component guarantees prove exhaustively over the same lock model, so the matching guarantee discharges the reliance and the composition proves."
 file = "rules/protocols/handover-composition.fsl"
 command = "analyze requests/protocols/protocol-composition-analysis.json"
 status = "running"
-expect_exit = 21
-expect_verdict = "composition unsupported; OwnerValid proved; OwnerKnown unsupported"
+expect_exit = 0
+expect_verdict = "composition proved; OwnerValid proved; OwnerKnown proved"
 serves = "Protocols reference (composition)"

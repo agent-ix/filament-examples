@@ -89,9 +89,9 @@ command = "analyze requests/analyze/saga-deadlock-free.json"
 status = "staged"
 expect_exit = 10
 ready_exit = 0
-waits_on = "PLAT-1738"
-why = "After the work order is sent and received, a constraint blocks the thread at Main/Reserved. The analyzer refutes deadlock freedom (exit 10)."
-needs = "a protocol that can reserve the machine and complete without deadlock"
+waits_on = "QSL-4862"
+why = "The candidate reports deadlock at Main/Reserved with a free initial machine; this known engine limit is tracked on QSL-4862."
+needs = "deadlock checking must honor a free-result operation attempt with no postcondition"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
 [[case]]

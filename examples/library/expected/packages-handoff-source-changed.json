@@ -3,7 +3,7 @@
   "last_stage": null,
   "result": null,
   "first_diagnostic": {
-    "code": "handoff-compile",
+    "code": "handoff-source-digest-differs",
     "cause": null
   },
   "items": []

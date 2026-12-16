@@ -17,8 +17,33 @@
         "where": "position 0"
       },
       "clause": "StopWithin200ms",
+      "evidence_ledger": {
+        "format": "filament.finite-window-evidence-ledger/1",
+        "results": [
+          {
+            "correspondence": null,
+            "input_identity": "sha256:5bd7408c235c7c42ea8948382aec52216b226bbcf161ebbbd4420eedd97b928e",
+            "key": {
+              "clause": "{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"Reading\"]}]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"text\"]},\"origin\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"Reading\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"Reading\"]},\"level\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"9\"]}]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"value\",\"literal\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"integer\"]},\"0\"]},\"filament.op.integer.gt\",\"binary\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.eventually\",\"steps:0..200\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-indeterminate\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+              "occurrence": {
+                "ordinal": 0,
+                "role": "claim"
+              },
+              "package": "example:rover/safe-stop-indeterminate",
+              "trigger": null
+            },
+            "lineage": 0,
+            "result_identity": "sha256:68587b57e546d51fdaf8ce4ff3e67e64428fc7fbf49ab837b91363ada544bbb2",
+            "superseded": []
+          }
+        ]
+      },
+      "input_identity": "sha256:5bd7408c235c7c42ea8948382aec52216b226bbcf161ebbbd4420eedd97b928e",
+      "lineage": 0,
+      "relation": "original",
       "request_index": 0,
-      "result": "indeterminate"
+      "result": "indeterminate",
+      "result_identity": "sha256:68587b57e546d51fdaf8ce4ff3e67e64428fc7fbf49ab837b91363ada544bbb2"
     }
   ]
 }

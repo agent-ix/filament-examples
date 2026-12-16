@@ -14,7 +14,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {
@@ -78,6 +78,19 @@
                   "type": "message-occurrence"
                 },
                 "node": "Main/Asked",
+                "record": {
+                  "fields": [
+                    {
+                      "name": "granted",
+                      "value": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "name": "{\"node\":\"Request\",\"package\":\"example:lock/handover-hidden-choice\"}",
+                  "type": "record"
+                },
                 "step": "send",
                 "thread": {
                   "instance": "0",
@@ -90,22 +103,32 @@
             {
               "successor": "0",
               "transition": {
-                "delivery": {
-                  "index": "0",
-                  "message": {
+                "delivery": "0",
+                "message": {
+                  "instance": "0",
+                  "node": "Main/Asked",
+                  "ordinal": "0",
+                  "path": {
                     "instance": "0",
-                    "node": "Main/Asked",
-                    "ordinal": "0",
-                    "path": {
-                      "instance": "0",
-                      "steps": [],
-                      "type": "thread-path"
-                    },
-                    "type": "message-occurrence"
+                    "steps": [],
+                    "type": "thread-path"
                   },
-                  "type": "delivery-identity"
+                  "type": "message-occurrence"
                 },
                 "node": "Main/Heard",
+                "record": {
+                  "fields": [
+                    {
+                      "name": "granted",
+                      "value": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "name": "{\"node\":\"Request\",\"package\":\"example:lock/handover-hidden-choice\"}",
+                  "type": "record"
+                },
                 "step": "receive",
                 "thread": {
                   "instance": "0",
@@ -123,7 +146,6 @@
                   "type": "boolean",
                   "value": false
                 },
-                "recovery_summary": "untriggered",
                 "step": "finish",
                 "thread": {
                   "instance": "0",
@@ -172,6 +194,19 @@
                   "type": "message-occurrence"
                 },
                 "node": "Main/Asked",
+                "record": {
+                  "fields": [
+                    {
+                      "name": "granted",
+                      "value": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "name": "{\"node\":\"Request\",\"package\":\"example:lock/handover-hidden-choice\"}",
+                  "type": "record"
+                },
                 "step": "send",
                 "thread": {
                   "instance": "0",
@@ -184,22 +219,32 @@
             {
               "successor": "0",
               "transition": {
-                "delivery": {
-                  "index": "0",
-                  "message": {
+                "delivery": "0",
+                "message": {
+                  "instance": "0",
+                  "node": "Main/Asked",
+                  "ordinal": "0",
+                  "path": {
                     "instance": "0",
-                    "node": "Main/Asked",
-                    "ordinal": "0",
-                    "path": {
-                      "instance": "0",
-                      "steps": [],
-                      "type": "thread-path"
-                    },
-                    "type": "message-occurrence"
+                    "steps": [],
+                    "type": "thread-path"
                   },
-                  "type": "delivery-identity"
+                  "type": "message-occurrence"
                 },
                 "node": "Main/Heard",
+                "record": {
+                  "fields": [
+                    {
+                      "name": "granted",
+                      "value": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "name": "{\"node\":\"Request\",\"package\":\"example:lock/handover-hidden-choice\"}",
+                  "type": "record"
+                },
                 "step": "receive",
                 "thread": {
                   "instance": "0",
@@ -243,6 +288,19 @@
                   "type": "message-occurrence"
                 },
                 "node": "Main/Decide/yes/Accepted/GrantedNotice",
+                "record": {
+                  "fields": [
+                    {
+                      "name": "granted",
+                      "value": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "name": "{\"node\":\"Grant\",\"package\":\"example:lock/handover-hidden-choice\"}",
+                  "type": "record"
+                },
                 "step": "send",
                 "thread": {
                   "instance": "0",

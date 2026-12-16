@@ -846,9 +846,9 @@ engine = "probability"
 status = "staged"
 expect_exit = 21
 ready_exit = 10
-waits_on = "QSL-2158"
-why = "Analysis settles VoteAlmostNeverWrong unsupported with not-markov; it does not refute the probability claim."
-needs = "probability analysis of the rover workload"
+waits_on = "QSL-3826"
+why = "The candidate returns exit 22 after exhausting work before the `not-markov` refusal; the specified refusal is exit 21 under FR-406-AC-2."
+needs = "the not-markov refusal to take precedence over probability-work exhaustion"
 serves = "Learn L7 (probability): a missed claim"
 
 [[case]]

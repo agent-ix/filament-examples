@@ -19,9 +19,34 @@
         "where": "position 0"
       },
       "clause": "PUntil0To1Q",
+      "evidence_ledger": {
+        "format": "filament.finite-window-evidence-ledger/1",
+        "results": [
+          {
+            "correspondence": null,
+            "input_identity": "sha256:b4481ff744cfa454fbee575985bda76e698928b4c891ed22eb195e17c5da4f64",
+            "key": {
+              "clause": "{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"origin\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]},\"p\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]},\"q\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.until\",\"steps:0..1\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+              "occurrence": {
+                "ordinal": 0,
+                "role": "claim"
+              },
+              "package": "example:claims/timed-window",
+              "trigger": null
+            },
+            "lineage": 0,
+            "result_identity": "sha256:dbda65395acc24c5f2db59560dcdf7b6f0503268676f06fdae7f051f5e93ca23",
+            "superseded": []
+          }
+        ]
+      },
+      "input_identity": "sha256:b4481ff744cfa454fbee575985bda76e698928b4c891ed22eb195e17c5da4f64",
+      "lineage": 0,
       "position": 1,
+      "relation": "original",
       "request_index": 0,
-      "result": "indeterminate"
+      "result": "indeterminate",
+      "result_identity": "sha256:dbda65395acc24c5f2db59560dcdf7b6f0503268676f06fdae7f051f5e93ca23"
     }
   ]
 }

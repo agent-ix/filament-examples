@@ -4168,20 +4168,56 @@
     {
       "system": "claims",
       "case": "window-order-keys-admit-until",
-      "status": "staged",
+      "status": "running",
       "rule": "PUntil0To1Q",
-      "statement": "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority, so they are two ordered instants and p until[0,1] q is true: p holds at 0 and at the first stamp-1 instant, and q at the second.",
+      "statement": "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority, but their differing values still conflict at that instant, so p until[0,1] q is indeterminate.",
       "rule_file": "examples/claims/rules/timed-window.fsl",
       "data_files": [],
       "request_file": "examples/claims/requests/window-order-keys-admit-until.json",
       "expected_file": "examples/claims/expected/window-order-keys-admit-until.json",
-      "verdict": null,
+      "verdict": "indeterminate",
       "exit": 11,
-      "ready_exit": 0,
+      "ready_exit": null,
       "engine": "timed",
       "clock": "plant-ms",
-      "waits_on": "QSL-2750",
-      "needs": "order keys that order observations of one stamp"
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "claims",
+      "case": "window-order-keys-agreeing-until",
+      "status": "running",
+      "rule": "PUntil0To1Q",
+      "statement": "Two observations stamped 1 carry distinct keys 1 and 2 from one order authority and agree that p and q are true; ordering makes them two instants, so p until[0,1] q is true.",
+      "rule_file": "examples/claims/rules/timed-window.fsl",
+      "data_files": [],
+      "request_file": "examples/claims/requests/window-order-keys-agreeing-until.json",
+      "expected_file": "examples/claims/expected/window-order-keys-agreeing-until.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": "timed",
+      "clock": "plant-ms",
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "claims",
+      "case": "window-unkeyed-agreeing-until",
+      "status": "running",
+      "rule": "PUntil0To1Q",
+      "statement": "The same two agreeing observations stamped 1 without order keys have no order between them, so p until[0,1] q is refused.",
+      "rule_file": "examples/claims/rules/timed-window.fsl",
+      "data_files": [],
+      "request_file": "examples/claims/requests/window-unkeyed-agreeing-until.json",
+      "expected_file": "examples/claims/expected/window-unkeyed-agreeing-until.json",
+      "verdict": "refusal",
+      "exit": 20,
+      "ready_exit": null,
+      "engine": "timed",
+      "clock": "plant-ms",
+      "waits_on": null,
+      "needs": null
     },
     {
       "system": "claims",
@@ -7306,8 +7342,8 @@
       "ready_exit": 0,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-4376",
-      "needs": "native replay of an input for a pure function"
+      "waits_on": "QSL-4313",
+      "needs": "a source-authenticated observation identity for function-target replay"
     },
     {
       "system": "engines",
@@ -7360,7 +7396,7 @@
       "ready_exit": 0,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-4203",
+      "waits_on": "QSL-4859",
       "needs": "contract lowering of a temporal clause so generate can negotiate and emit a runtime monitor"
     },
     {
@@ -8194,20 +8230,20 @@
     {
       "system": "engines",
       "case": "composition-tank-bounds",
-      "status": "staged",
+      "status": "running",
       "rule": "TankBounds",
       "statement": "Two guarantees of one tank compose under assume-guarantee: the lower bound discharges the reliance of the upper bound, so the composition holds.",
       "rule_file": "examples/engines/rules/compose-tank.fsl",
       "data_files": [],
       "request_file": "examples/engines/requests/composition-tank.json",
       "expected_file": "examples/engines/expected/composition-tank-bounds.json",
-      "verdict": null,
-      "exit": 21,
-      "ready_exit": 0,
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-2739",
-      "needs": "composition analysis from the command line"
+      "waits_on": null,
+      "needs": null
     },
     {
       "system": "engines",
@@ -13429,7 +13465,7 @@
       "engine": "protocol",
       "clock": null,
       "waits_on": "QSL-4376",
-      "needs": "protocol analysis of the recorded conforming run"
+      "needs": "a recording with authenticated origin lifecycle evidence"
     },
     {
       "system": "lock",
@@ -13634,13 +13670,13 @@
       "case": "protocol-composition-analysis",
       "status": "running",
       "rule": null,
-      "statement": "Analyzing the composition proves the premise it can check alone and reports the composition and the other premise unsupported.",
+      "statement": "Both component guarantees prove exhaustively over the same lock model, so the matching guarantee discharges the reliance and the composition proves.",
       "rule_file": "examples/lock/rules/protocols/handover-composition.fsl",
       "data_files": [],
       "request_file": "examples/lock/requests/protocols/protocol-composition-analysis.json",
       "expected_file": "examples/lock/expected/protocol-composition-analysis.json",
-      "verdict": "composition unsupported; OwnerValid proved; OwnerKnown unsupported",
-      "exit": 21,
+      "verdict": "composition proved; OwnerValid proved; OwnerKnown proved",
+      "exit": 0,
       "ready_exit": null,
       "engine": null,
       "clock": null,
@@ -19410,8 +19446,8 @@
       "ready_exit": 0,
       "engine": null,
       "clock": null,
-      "waits_on": "PLAT-1738",
-      "needs": "a protocol that can reserve the machine and complete without deadlock"
+      "waits_on": "QSL-4862",
+      "needs": "deadlock checking must honor a free-result operation attempt with no postcondition"
     },
     {
       "system": "parts-saga",
@@ -21673,8 +21709,8 @@
       "ready_exit": 10,
       "engine": "probability",
       "clock": null,
-      "waits_on": "QSL-2158",
-      "needs": "probability analysis of the rover workload"
+      "waits_on": "QSL-3826",
+      "needs": "the not-markov refusal to take precedence over probability-work exhaustion"
     },
     {
       "system": "rover",

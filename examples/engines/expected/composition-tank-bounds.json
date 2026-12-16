@@ -1,5 +1,5 @@
 {
-  "category": "unsupported",
+  "category": "success",
   "last_stage": "S6c",
   "result": null,
   "first_diagnostic": null,
@@ -7,26 +7,258 @@
     {
       "accounting": {
         "request_index": 0,
-        "settled_by": "disposition"
+        "settled_by": "result"
       },
       "axes": {
-        "activation": "unavailable",
-        "execution": null,
-        "settlement": "unavailable",
-        "truth": null
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "decisive-witness",
+        "truth": "true"
       },
-      "category": "unsupported",
+      "category": "success",
       "claim_name": "TankBounds",
-      "record": {
-        "diagnostic": {
-          "cause": "unsupported-requested-capability",
-          "code": "unsupported_projection",
-          "detail": {
-            "kind": "composition"
+      "discharge": {
+        "discharges": [
+          {
+            "assumptions": [],
+            "assumptions_used": [],
+            "by": {
+              "slot": 0
+            },
+            "certificate": "sha256:03c362ef1d19116981ba63626c5efc743e42bac5fb084ea9200b8223b15897a3",
+            "certification": "certified",
+            "documents": [
+              {
+                "digest": "sha256:832340a092f3d3d1a713e359d56d5d158efdf685befc8bfb4a7bf9ca34fea554",
+                "reference": {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              }
+            ],
+            "extent": "unbounded",
+            "premise": {
+              "key": {
+                "assumptions": [],
+                "claim": {
+                  "node": {
+                    "ordinal": 0,
+                    "package": "example/tank-low",
+                    "path": [
+                      "temporal",
+                      "temporal_clause",
+                      {
+                        "node": 7
+                      },
+                      {
+                        "node": 5
+                      },
+                      "model-steps",
+                      "kind",
+                      {
+                        "node": 5
+                      },
+                      "origin",
+                      {
+                        "node": 12
+                      },
+                      "filament.op.temporal.clause",
+                      "filament.temporal.infinite-trace/v1",
+                      "temporal",
+                      {
+                        "node": 2
+                      },
+                      {
+                        "node": 2
+                      }
+                    ]
+                  },
+                  "occurrence": {
+                    "ordinal": 0,
+                    "role": "claim"
+                  }
+                },
+                "component_package": "example/tank-low",
+                "extent": {
+                  "classification": "unbounded"
+                },
+                "kind": "temporal-satisfaction",
+                "temporal": {
+                  "fairness": [],
+                  "item_kind": "formula",
+                  "subject": {
+                    "identity": "example/tank-low using example/tank",
+                    "initial_states": [],
+                    "proof_bounds": [],
+                    "universes": []
+                  }
+                }
+              },
+              "request_index": 1
+            },
+            "relation": "identity",
+            "role": "component-guarantee",
+            "slot": 0,
+            "subject": {
+              "initial_states": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ],
+              "proof_bounds": [],
+              "universes": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ]
+            }
+          },
+          {
+            "assumptions": [
+              0
+            ],
+            "assumptions_used": [],
+            "by": {
+              "slot": 1
+            },
+            "certificate": "sha256:a0f0b0f57265c373f1fddbde3824f2aa976f15e45d7b3884b5b479364483dfdd",
+            "certification": "certified",
+            "documents": [
+              {
+                "digest": "sha256:832340a092f3d3d1a713e359d56d5d158efdf685befc8bfb4a7bf9ca34fea554",
+                "reference": {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              }
+            ],
+            "extent": "unbounded",
+            "premise": {
+              "key": {
+                "assumptions": [
+                  0
+                ],
+                "claim": {
+                  "node": {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "temporal",
+                      "temporal_clause",
+                      {
+                        "node": 7
+                      },
+                      {
+                        "node": 5
+                      },
+                      "model-steps",
+                      "kind",
+                      {
+                        "node": 5
+                      },
+                      "origin",
+                      {
+                        "node": 12
+                      },
+                      "filament.op.temporal.clause",
+                      "filament.temporal.infinite-trace/v1",
+                      "temporal",
+                      {
+                        "node": 2
+                      },
+                      {
+                        "node": 2
+                      }
+                    ]
+                  },
+                  "occurrence": {
+                    "ordinal": 0,
+                    "role": "claim"
+                  }
+                },
+                "component_package": "example/tank-high",
+                "extent": {
+                  "classification": "unbounded"
+                },
+                "kind": "temporal-satisfaction",
+                "temporal": {
+                  "fairness": [],
+                  "item_kind": "formula",
+                  "subject": {
+                    "identity": "example/tank-high using example/tank",
+                    "initial_states": [],
+                    "proof_bounds": [],
+                    "universes": []
+                  }
+                }
+              },
+              "request_index": 2
+            },
+            "relation": "identity",
+            "role": "component-guarantee",
+            "slot": 1,
+            "subject": {
+              "initial_states": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ],
+              "proof_bounds": [],
+              "universes": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ]
+            }
+          },
+          {
+            "by": {
+              "slot": 0
+            },
+            "certificate": null,
+            "certification": "certified",
+            "extent": "unbounded",
+            "relation": "identity",
+            "role": "rely",
+            "slot": 2,
+            "subject": {
+              "initial_states": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ],
+              "proof_bounds": [],
+              "universes": [
+                {
+                  "authority": "example",
+                  "identity": "example:engines/tank-0"
+                }
+              ]
+            }
           }
-        },
-        "result": "unsupported",
-        "settled_by": "disposition"
+        ],
+        "environment": [],
+        "fairness": [],
+        "order": [
+          0,
+          1
+        ],
+        "rule": "assume-guarantee",
+        "run": {
+          "digest": "sha256:5b7cc5cd65a63f6574d3335c6fc1666a262c25ada75df74fec3336b8cd700c4d"
+        }
+      },
+      "record": {
+        "backend": "fsl-composition",
+        "cause": null,
+        "certification": "uncertified",
+        "result": "proved",
+        "settled_by": "result"
       },
       "request": {
         "assumptions": [
@@ -35,10 +267,6 @@
             0
           ]
         ],
-        "candidates": {
-          "backends": [],
-          "type": "set"
-        },
         "claim": {
           "node": {
             "ordinal": 0,
@@ -207,7 +435,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       },
       "axes": {
@@ -702,32 +930,377 @@
     },
     {
       "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000
+        },
+        "method": "exploration",
         "request_index": 2,
-        "settled_by": "disposition"
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.1"
+        }
       },
       "axes": {
-        "activation": "unavailable",
-        "execution": null,
-        "settlement": "unavailable",
-        "truth": null
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "closed-scope",
+        "truth": "true"
       },
-      "category": "unsupported",
+      "category": "success",
+      "certificate": {
+        "accepted": true,
+        "checker": "en-1-closure",
+        "identity": {
+          "model": "example/tank",
+          "node_id": {
+            "ordinal": 0,
+            "package": "example/tank-high",
+            "path": [
+              "temporal",
+              "temporal_clause",
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "value",
+                  "parameter",
+                  "name",
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "scalar_type",
+                      "text"
+                    ]
+                  },
+                  "t",
+                  "level",
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "scalar_type",
+                      "integer"
+                    ]
+                  },
+                  "0",
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "composite_type",
+                      "reference",
+                      {
+                        "ordinal": 0,
+                        "package": "example/tank",
+                        "path": [
+                          "model",
+                          "object_type",
+                          "ix://example/tank/Tank"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "scalar_type",
+                  "text"
+                ]
+              },
+              "model-steps",
+              "kind",
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "scalar_type",
+                  "text"
+                ]
+              },
+              "origin",
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "temporal",
+                  "formula",
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "temporal",
+                      "formula",
+                      {
+                        "ordinal": 0,
+                        "package": "example/tank-high",
+                        "path": [
+                          "expression",
+                          "binary",
+                          {
+                            "ordinal": 0,
+                            "package": "example/tank-high",
+                            "path": [
+                              "expression",
+                              "query",
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank-high",
+                                "path": [
+                                  "expression",
+                                  "deref",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank-high",
+                                    "path": [
+                                      "value",
+                                      "parameter",
+                                      "name",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example/tank-high",
+                                        "path": [
+                                          "scalar_type",
+                                          "text"
+                                        ]
+                                      },
+                                      "t",
+                                      "level",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example/tank-high",
+                                        "path": [
+                                          "scalar_type",
+                                          "integer"
+                                        ]
+                                      },
+                                      "0",
+                                      {
+                                        "ordinal": 0,
+                                        "package": "example/tank-high",
+                                        "path": [
+                                          "composite_type",
+                                          "reference",
+                                          {
+                                            "ordinal": 0,
+                                            "package": "example/tank",
+                                            "path": [
+                                              "model",
+                                              "object_type",
+                                              "ix://example/tank/Tank"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  "filament.op.model.deref",
+                                  "deref",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank",
+                                    "path": [
+                                      "model",
+                                      "object_type",
+                                      "ix://example/tank/Tank"
+                                    ]
+                                  },
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank",
+                                    "path": [
+                                      "model",
+                                      "object_type",
+                                      "ix://example/tank/Tank"
+                                    ]
+                                  }
+                                ]
+                              },
+                              "filament.op.record.project",
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank",
+                                "path": [
+                                  "model",
+                                  "object_type",
+                                  "ix://example/tank/Tank"
+                                ]
+                              },
+                              "level",
+                              "bare",
+                              "query",
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank-high",
+                                "path": [
+                                  "bounded_domain",
+                                  "integer_range",
+                                  "min",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank-high",
+                                    "path": [
+                                      "scalar_type",
+                                      "integer"
+                                    ]
+                                  },
+                                  "0",
+                                  "max",
+                                  "3"
+                                ]
+                              },
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank-high",
+                                "path": [
+                                  "bounded_domain",
+                                  "integer_range",
+                                  "min",
+                                  {
+                                    "ordinal": 0,
+                                    "package": "example/tank-high",
+                                    "path": [
+                                      "scalar_type",
+                                      "integer"
+                                    ]
+                                  },
+                                  "0",
+                                  "max",
+                                  "3"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "ordinal": 0,
+                            "package": "example/tank-high",
+                            "path": [
+                              "value",
+                              "literal",
+                              {
+                                "ordinal": 0,
+                                "package": "example/tank-high",
+                                "path": [
+                                  "scalar_type",
+                                  "integer"
+                                ]
+                              },
+                              "3"
+                            ]
+                          },
+                          "filament.op.integer.le",
+                          "binary",
+                          {
+                            "ordinal": 0,
+                            "package": "example/tank-high",
+                            "path": [
+                              "scalar_type",
+                              "boolean"
+                            ]
+                          },
+                          {
+                            "ordinal": 0,
+                            "package": "example/tank-high",
+                            "path": [
+                              "scalar_type",
+                              "boolean"
+                            ]
+                          }
+                        ]
+                      },
+                      "filament.op.temporal.holds",
+                      "temporal_formula",
+                      {
+                        "ordinal": 0,
+                        "package": "example/tank-high",
+                        "path": [
+                          "scalar_type",
+                          "boolean"
+                        ]
+                      },
+                      {
+                        "ordinal": 0,
+                        "package": "example/tank-high",
+                        "path": [
+                          "scalar_type",
+                          "boolean"
+                        ]
+                      }
+                    ]
+                  },
+                  "filament.op.temporal.always",
+                  "temporal_formula",
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "scalar_type",
+                      "boolean"
+                    ]
+                  },
+                  {
+                    "ordinal": 0,
+                    "package": "example/tank-high",
+                    "path": [
+                      "scalar_type",
+                      "boolean"
+                    ]
+                  }
+                ]
+              },
+              "filament.op.temporal.clause",
+              "filament.temporal.infinite-trace/v1",
+              "temporal",
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "scalar_type",
+                  "boolean"
+                ]
+              },
+              {
+                "ordinal": 0,
+                "package": "example/tank-high",
+                "path": [
+                  "scalar_type",
+                  "boolean"
+                ]
+              }
+            ]
+          },
+          "ordinal": 0
+        }
+      },
       "claim_name": "NotAboveThree",
+      "exploration": {
+        "automaton_states": "1",
+        "states": "4",
+        "transitions": "32"
+      },
       "package": "example/tank-high",
       "record": {
-        "diagnostic": {
-          "cause": "unsupported-requested-capability",
-          "code": "unsupported_projection",
-          "detail": {
-            "kind": "temporal-satisfaction"
-          }
+        "backend": "en-1",
+        "basis": {
+          "type": "exhaustive"
         },
-        "result": "unsupported",
-        "settled_by": "disposition"
+        "cause": null,
+        "certification": "certified",
+        "result": "proved",
+        "settled_by": "result"
       },
       "request": {
         "candidates": {
-          "backends": [],
+          "backends": [
+            "en-1"
+          ],
           "type": "set"
         },
         "claim": {
