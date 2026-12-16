@@ -232,6 +232,42 @@ expect_verdict = "proved"
 serves = "FR-415, FR-416 (timed claims, zone search)"
 
 [[case]]
+id = "timed-open-stopped-safe"
+rule = "StoppedRoversStaySafe"
+statement = "Across the unbounded time window, a stopped rover is always in SafeStop."
+file = "rules/deadline.fsl"
+command = "analyze requests/timed-open-stopped-safe.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 0
+expect_verdict = "proved"
+serves = "FR-943 (timed intervals without an upper bound)"
+
+[[case]]
+id = "timed-open-rover-never-stops"
+rule = "RoverNeverStops"
+statement = "The rover never stops over an unbounded time window: refuted at the halt transition."
+file = "rules/deadline.fsl"
+command = "analyze requests/timed-open-rover-never-stops.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 10
+expect_verdict = "refuted"
+serves = "FR-943 (timed intervals without an upper bound)"
+
+[[case]]
+id = "clock-collection-declaration-compiles"
+statement = "A bounded sequence may hold Clock places inside timer records."
+file = "rules/clock-collection-declaration.fsl"
+command = "compile requests/clock-collection-declaration.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "compiled"
+serves = "FR-230 (clock collections)"
+
+[[case]]
 id = "timed-not-before-100"
 rule = "NotStoppedBefore100ms"
 statement = "Braking and halting each take at least 50 ms, so the rover is not stopped before 100 ms: always not stopped over [0, 99 ms] is proved."
@@ -565,6 +601,28 @@ command = "analyze requests/composition-tank.json"
 status = "running"
 expect_exit = 0
 expect_verdict = "holds"
+serves = "FR-348, FR-489 (composition)"
+
+[[case]]
+id = "composition-tank-fails"
+rule = "TankBoundsFails"
+statement = "A composed upper-bound guarantee is refuted when the tank can reach level three."
+file = "rules/compose-tank-fail.fsl"
+command = "analyze requests/composition-tank-fails.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
+serves = "FR-348, FR-489 (composition)"
+
+[[case]]
+id = "composition-tank-refused"
+rule = "MissingTankComposition"
+statement = "A request naming a composition absent from the source is refused."
+file = "rules/compose-tank.fsl"
+command = "analyze requests/composition-tank-refused.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal"
 serves = "FR-348, FR-489 (composition)"
 
 [[case]]

@@ -1,0 +1,24 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/cloud.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cloud-bills/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "package": { "directory": "scale-handoff" },
+    "synthesis": {
+      "declaration": "Scale",
+      "initial": "../data/initial.json",
+      "policy": ["PeakBuffer"],
+      "deadline_ms": 20000
+    }
+  }
+}

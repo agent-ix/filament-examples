@@ -1,0 +1,13 @@
+language "ix:native" edition "1-draft";
+profile m = "filament.model.complete/v1";
+import "example/tank-low" as Low;
+import "example/tank-high-fail" as High;
+model K = "example/tank";
+
+compose TankBoundsFails rule assume-guarantee {
+  component A from Low using K;
+  component B from High using K;
+  guarantee A::NotBelowZero;
+  guarantee B::NotAboveTwo;
+  rely B::NotAboveTwo on A::NotBelowZero;
+}

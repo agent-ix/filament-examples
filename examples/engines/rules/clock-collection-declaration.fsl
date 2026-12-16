@@ -1,0 +1,14 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+profile tc = "filament.temporal.complete/v1";
+profile t = "filament.temporal.timed/v1";
+model Rover = "example/rover-deadline";
+
+dimension Time;
+unit s : Time = rational(1, 1);
+unit ms : Time = rational(1, 1000) * s;
+time Rover dense unit ms;
+
+// Each timer has its own Clock place. The bounded sequence holds up to two.
+record Timer { x: Clock; label: Integer; }
+record TimerArray { timers: Sequence<Timer>[0, 2]; }

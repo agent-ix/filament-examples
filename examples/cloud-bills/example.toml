@@ -51,3 +51,115 @@ command = "run requests/plan.json"
 status = "running"
 expect_exit = 0
 expect_verdict = "synthesis optimal"
+
+[[case]]
+id = "scale-policy-peak-buffer"
+rule = "Scale with PeakBuffer"
+statement = "A temporal policy requires three replicas in the hour before the 160-unit peak; the planner returns a certified two-step operation sequence."
+file = "rules/capacity.fsl"
+command = "run requests/plan-policy-peak-buffer.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"
+serves = "Planning policies (QSL-4858)"
+
+[[case]]
+id = "scale-policy-peak-buffer-package"
+rule = "Scale with PeakBuffer"
+statement = "The checked handoff plans the same two scale operations with the source program omitted."
+file = "rules/capacity.fsl"
+command = "run requests/plan-package-peak-buffer.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"
+serves = "Checked-package planning (QSL-4858)"
+
+[[case]]
+id = "scale-policy-no-four"
+rule = "Scale with NoFourReplicas"
+statement = "The policy forbids four replicas, so no plan can satisfy the peak-hour capacity and finish the schedule."
+file = "rules/capacity.fsl"
+command = "run requests/plan-policy-no-four.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "synthesis infeasible"
+serves = "Planning policies (QSL-4858)"
+
+[[case]]
+id = "scale-policy-no-four-package"
+rule = "Scale with NoFourReplicas"
+statement = "The checked handoff preserves the infeasible result when its policy forbids four replicas."
+file = "rules/capacity.fsl"
+command = "run requests/plan-package-no-four.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "synthesis infeasible"
+serves = "Checked-package planning (QSL-4858)"
+
+[[case]]
+id = "scale-policy-unknown"
+rule = "Scale with a missing policy"
+statement = "A policy name that is not declared in the planning source is refused."
+file = "rules/capacity.fsl"
+command = "run requests/plan-policy-unknown.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal: missing_declaration"
+serves = "Planning policies (QSL-4858)"
+
+[[case]]
+id = "scale-policy-unknown-package"
+rule = "Scale with a missing policy"
+statement = "The checked handoff refuses a policy name it does not declare."
+file = "rules/capacity.fsl"
+command = "run requests/plan-package-unknown.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal: missing_declaration"
+serves = "Checked-package planning (QSL-4858)"
+
+[[case]]
+id = "twice-source"
+rule = "Twice"
+statement = "The source function doubles an integer argument."
+file = "rules/capacity.fsl"
+command = "run requests/twice-source.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "10"
+serves = "Checked-package execution (QSL-4858)"
+
+[[case]]
+id = "twice-package"
+rule = "Twice"
+statement = "The checked package doubles the same integer after the request drops its program source."
+file = "rules/capacity.fsl"
+command = "run requests/twice-package.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "10"
+serves = "Checked-package execution (QSL-4858)"
+
+[[case]]
+id = "analyze-hour-range-source"
+rule = "HourStaysInRange"
+statement = "The source invariant holds for the initial two-replica state."
+file = "rules/capacity.fsl"
+command = "analyze requests/analyze-capacity-source.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Checked-package analysis (QSL-4858)"
+
+[[case]]
+id = "analyze-hour-range-package"
+rule = "HourStaysInRange"
+statement = "The checked handoff proves the same initial-state invariant with the source program omitted."
+file = "rules/capacity.fsl"
+command = "analyze requests/analyze-capacity-package.json"
+engine = "model-checking"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+serves = "Checked-package analysis (QSL-4858)"

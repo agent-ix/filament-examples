@@ -1,0 +1,802 @@
+{
+  "format": "filament.checked-handoff.identities/8",
+  "model_aliases": [
+    {
+      "alias": "Cloud",
+      "model": "example/cloud-bills"
+    }
+  ],
+  "declarations": [
+    {
+      "structural_node": {
+        "package": "example/cloud-bills",
+        "path": [
+          "model",
+          "object_type",
+          "ix://example/cloud-bills/Cluster"
+        ],
+        "ordinal": 0
+      },
+      "selected_document": "example/cloud-bills",
+      "form": "object_type",
+      "original_identity": "ix://example/cloud-bills/Cluster",
+      "exact_identity": {
+        "kind": "object",
+        "value": {
+          "chain": [
+            {
+              "node": "ix://example/cloud-bills/Cluster",
+              "package": "example/cloud-bills"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "fields": [],
+  "source_records": [
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "Cloud",
+          "Cluster"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "Cloud",
+        "Cluster"
+      ],
+      "record_key": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "object",
+          "Cloud::Cluster"
+        ]
+      },
+      "members": [
+        {
+          "original_member_identity": "hour",
+          "admitted_name": "hour",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "bounded_domain",
+              "integer_range",
+              "min",
+              {
+                "node": 3
+              },
+              "0",
+              "max",
+              "2"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "int",
+            "lower": "0",
+            "upper": "2"
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "replicas",
+          "admitted_name": "replicas",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "bounded_domain",
+              "integer_range",
+              "min",
+              {
+                "node": 3
+              },
+              "1",
+              "max",
+              "4"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "int",
+            "lower": "1",
+            "upper": "4"
+          },
+          "member_type": null,
+          "collections": []
+        }
+      ]
+    },
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "arguments"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "arguments"
+      ],
+      "record_key": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "arguments"
+        ]
+      },
+      "members": [
+        {
+          "original_member_identity": "n",
+          "admitted_name": "n",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "bounded_domain",
+              "integer_range",
+              "min",
+              {
+                "node": 3
+              },
+              "1",
+              "max",
+              "4"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "int",
+            "lower": "1",
+            "upper": "4"
+          },
+          "member_type": null,
+          "collections": []
+        }
+      ]
+    },
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "plan"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "plan"
+      ],
+      "record_key": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "plan"
+        ]
+      },
+      "members": [
+        {
+          "original_member_identity": "length",
+          "admitted_name": "length",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "scalar_type",
+              "integer"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "integer"
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "final",
+          "admitted_name": "final",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "state"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "state"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "initial",
+          "admitted_name": "initial",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "state"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "state"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "steps",
+          "admitted_name": "steps",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "composite_type",
+              "sequence",
+              {
+                "node": 39
+              }
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "collection",
+            "collection": "sequence",
+            "element": {
+              "kind": "composite",
+              "node": {
+                "ordinal": 0,
+                "package": "filament.plan-value",
+                "path": [
+                  "Scale",
+                  "step"
+                ]
+              }
+            },
+            "bound": null
+          },
+          "member_type": null,
+          "collections": []
+        }
+      ]
+    },
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "state"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "state"
+      ],
+      "record_key": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "state"
+        ]
+      },
+      "members": [
+        {
+          "original_member_identity": "clusters",
+          "admitted_name": "clusters",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "composite_type",
+              "sequence",
+              {
+                "node": 6
+              }
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "collection",
+            "collection": "sequence",
+            "element": {
+              "kind": "composite",
+              "node": {
+                "ordinal": 0,
+                "package": "filament.plan-value",
+                "path": [
+                  "Scale",
+                  "object",
+                  "Cloud::Cluster"
+                ]
+              }
+            },
+            "bound": null
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "hour",
+          "admitted_name": "hour",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "bounded_domain",
+              "integer_range",
+              "min",
+              {
+                "node": 3
+              },
+              "0",
+              "max",
+              "2"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "int",
+            "lower": "0",
+            "upper": "2"
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "replicas",
+          "admitted_name": "replicas",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "bounded_domain",
+              "integer_range",
+              "min",
+              {
+                "node": 3
+              },
+              "1",
+              "max",
+              "4"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "int",
+            "lower": "1",
+            "upper": "4"
+          },
+          "member_type": null,
+          "collections": []
+        }
+      ]
+    },
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "step"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "step"
+      ],
+      "record_key": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "step"
+        ]
+      },
+      "members": [
+        {
+          "original_member_identity": "index",
+          "admitted_name": "index",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "scalar_type",
+              "integer"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "integer"
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "operation",
+          "admitted_name": "operation",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "Scale",
+              "Cloud",
+              "Op"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "enum",
+            "ordered": false,
+            "variants": [
+              {
+                "owner": {
+                  "ordinal": 0,
+                  "package": "cloud-bills",
+                  "path": [
+                    "Scale",
+                    "Cloud",
+                    "Op"
+                  ]
+                },
+                "case": "scale"
+              }
+            ]
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "receiver",
+          "admitted_name": "receiver",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "Scale",
+              "receiver"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "receiver"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "outcome_ordinal",
+          "admitted_name": "outcome_ordinal",
+          "presence": "optional",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "composite_type",
+              "option",
+              {
+                "node": 3
+              }
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "integer"
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "arguments",
+          "admitted_name": "arguments",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "arguments"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "arguments"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "before",
+          "admitted_name": "before",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "state"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "state"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        },
+        {
+          "original_member_identity": "after",
+          "admitted_name": "after",
+          "presence": "required",
+          "type_node": {
+            "package": "cloud-bills",
+            "path": [
+              "state"
+            ],
+            "ordinal": 0
+          },
+          "value_type": {
+            "kind": "composite",
+            "node": {
+              "ordinal": 0,
+              "package": "filament.plan-value",
+              "path": [
+                "Scale",
+                "state"
+              ]
+            }
+          },
+          "member_type": null,
+          "collections": []
+        }
+      ]
+    }
+  ],
+  "source_tuples": [],
+  "source_unions": [
+    {
+      "structural_node": {
+        "package": "cloud-bills",
+        "path": [
+          "Scale",
+          "receiver"
+        ],
+        "ordinal": 0
+      },
+      "source_authority": "example",
+      "source_identity": "example:cloud-bills/rules",
+      "qualified_declaration": [
+        "Scale",
+        "receiver"
+      ],
+      "type_handle": {
+        "ordinal": 0,
+        "package": "filament.plan-value",
+        "path": [
+          "Scale",
+          "receiver"
+        ]
+      },
+      "settled_key": {
+        "ordinal": 0,
+        "package": "cloud-bills",
+        "path": [
+          "Scale",
+          "receiver"
+        ]
+      },
+      "members": [
+        {
+          "declaration": {
+            "ordinal": 0,
+            "package": "cloud-bills",
+            "path": [
+              "Scale",
+              "receiver"
+            ]
+          },
+          "identifier": "Receiver0",
+          "payload_nodes": [
+            {
+              "package": "cloud-bills",
+              "path": [
+                "composite_type",
+                "reference",
+                {
+                  "node": 34
+                }
+              ],
+              "ordinal": 0
+            }
+          ],
+          "payload": [
+            {
+              "kind": "reference",
+              "effective": {
+                "chain": [
+                  {
+                    "package": "example/cloud-bills",
+                    "node": "ix://example/cloud-bills/Cluster"
+                  }
+                ]
+              }
+            }
+          ],
+          "clock_payload": []
+        }
+      ]
+    }
+  ],
+  "source_enums": [
+    {
+      "declaration": {
+        "structural_node": {
+          "package": "cloud-bills",
+          "path": [
+            "Scale",
+            "Cloud",
+            "Op"
+          ],
+          "ordinal": 0
+        },
+        "source_authority": "example",
+        "source_identity": "example:cloud-bills/rules",
+        "qualified_declaration": [
+          "Scale",
+          "Cloud",
+          "Op"
+        ],
+        "node_key": {
+          "ordinal": 0,
+          "package": "cloud-bills",
+          "path": [
+            "Scale",
+            "Cloud",
+            "Op"
+          ]
+        },
+        "shape": {
+          "kind": "enum",
+          "ordered": false,
+          "variants": [
+            {
+              "owner": {
+                "ordinal": 0,
+                "package": "cloud-bills",
+                "path": [
+                  "Scale",
+                  "Cloud",
+                  "Op"
+                ]
+              },
+              "case": "scale"
+            }
+          ]
+        }
+      },
+      "members": [
+        {
+          "structural_node": {
+            "package": "cloud-bills",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "node": 0
+              },
+              "scale"
+            ],
+            "ordinal": 0
+          },
+          "source_authority": "example",
+          "source_identity": "example:cloud-bills/rules",
+          "declaration_node": {
+            "package": "cloud-bills",
+            "path": [
+              "Scale",
+              "Cloud",
+              "Op"
+            ],
+            "ordinal": 0
+          },
+          "declaration_qualified_name": [
+            "Scale",
+            "Cloud",
+            "Op"
+          ],
+          "case": "scale",
+          "member_key": {
+            "ordinal": 0,
+            "package": "cloud-bills",
+            "path": [
+              "value",
+              "enum_value",
+              {
+                "ordinal": 0,
+                "package": "cloud-bills",
+                "path": [
+                  "Scale",
+                  "Cloud",
+                  "Op"
+                ]
+              },
+              "scale"
+            ]
+          },
+          "variant": {
+            "owner": {
+              "ordinal": 0,
+              "package": "cloud-bills",
+              "path": [
+                "Scale",
+                "Cloud",
+                "Op"
+              ]
+            },
+            "case": "scale"
+          }
+        }
+      ]
+    }
+  ],
+  "source_objects": [],
+  "source_operations": [],
+  "model_enum_declarations": [],
+  "model_enum_members": [],
+  "model_enum_shapes": [],
+  "model_tuples": [],
+  "model_unions": []
+}

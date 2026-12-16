@@ -1,0 +1,27 @@
+{
+  "format": "native-run/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/cloud.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cloud-bills/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "package": { "directory": "scale-handoff" },
+    "call": {
+      "function": "Twice",
+      "arguments": [
+        {
+          "parameter": "n",
+          "value": { "type": "integer", "value": "5" }
+        }
+      ]
+    }
+  }
+}
