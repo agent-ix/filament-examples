@@ -232,6 +232,32 @@ expect_verdict = "proved"
 serves = "FR-415, FR-416 (timed claims, zone search)"
 
 [[case]]
+id = "timed-open-stopped-safe"
+rule = "StoppedRoversStaySafe"
+statement = "Across the unbounded time window, a stopped rover is always in SafeStop."
+file = "rules/deadline.fsl"
+command = "analyze requests/timed-open-stopped-safe.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 0
+expect_verdict = "proved"
+serves = "FR-943 (timed intervals without an upper bound)"
+
+[[case]]
+id = "timed-open-rover-never-stops"
+rule = "RoverNeverStops"
+statement = "The rover never stops over an unbounded time window: refuted at the halt transition."
+file = "rules/deadline.fsl"
+command = "analyze requests/timed-open-rover-never-stops.json"
+engine = "timed"
+clock = "model-time"
+status = "running"
+expect_exit = 10
+expect_verdict = "refuted"
+serves = "FR-943 (timed intervals without an upper bound)"
+
+[[case]]
 id = "clock-collection-declaration-compiles"
 statement = "A bounded sequence may hold Clock places inside timer records."
 file = "rules/clock-collection-declaration.fsl"

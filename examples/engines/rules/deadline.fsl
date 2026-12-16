@@ -31,5 +31,7 @@ time invariant SafeStopHaltsBy100ms when { self.mode = Rover::Mode::SafeStop and
 temporal StopsWithin200ms using t over (r: Rover::Rover) clock "model-time" on origin { eventually[0 ms, 200 ms] holds(r.stopped) }
 temporal StopsWithin199ms using t over (r: Rover::Rover) clock "model-time" on origin { eventually[0 ms, 199 ms] holds(r.stopped) }
 temporal StopsWithin201ms using t over (r: Rover::Rover) clock "model-time" on origin { eventually[0 ms, 201 ms] holds(r.stopped) }
+temporal StoppedRoversStaySafe using t over (r: Rover::Rover) clock "model-time" on origin { always[0 ms, *] holds(not r.stopped or r.mode = Rover::Mode::SafeStop) }
+temporal RoverNeverStops using t over (r: Rover::Rover) clock "model-time" on origin { always[0 ms, *] holds(not r.stopped) }
 temporal NotStoppedBefore100ms using t over (r: Rover::Rover) clock "model-time" on origin { always[0 ms, 99 ms] holds(not r.stopped) }
 temporal NotStoppedBefore150ms using t over (r: Rover::Rover) clock "model-time" on origin { always[0 ms, 150 ms] holds(not r.stopped) }
