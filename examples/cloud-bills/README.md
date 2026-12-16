@@ -23,11 +23,20 @@ fsl run requests/plan-policy-peak-buffer.json
 
 ## Use the checked package without the source program
 
-The checked handoff in [requests/scale-handoff](requests/scale-handoff) was compiled from `rules/capacity.fsl`. The package requests omit `program`. To verify that the full handoff works without either copy of the source, make a scratch copy, remove both source files there, then run, analyze, and plan from the repository root:
+The checked handoff in [requests/scale-handoff](requests/scale-handoff) was compiled from `rules/capacity.fsl`. The package requests omit `program`. First, from `examples/cloud-bills`, compare the source routes:
 
 ```sh
-cp -R examples/cloud-bills /tmp/cloud-bills-source-free
-cd /tmp/cloud-bills-source-free
+fsl run requests/twice-source.json
+fsl analyze requests/analyze-capacity-source.json
+fsl run requests/plan-policy-peak-buffer.json
+```
+
+Then, in a new shell starting at the repository root, copy the example to a unique scratch folder, remove both copies of the source, and run the package routes:
+
+```sh
+scratch_dir=$(mktemp -d)
+cp -R examples/cloud-bills "$scratch_dir/cloud-bills"
+cd "$scratch_dir/cloud-bills"
 rm rules/capacity.fsl
 rm requests/scale-handoff/sources/source/rules/capacity.fsl
 fsl run requests/twice-package.json
@@ -35,7 +44,7 @@ fsl analyze requests/analyze-capacity-package.json
 fsl run requests/plan-package-peak-buffer.json
 ```
 
-The paired `*-source.json` requests show the source route for comparison. The package plan has matching passing, infeasible, and unknown-policy refusal cases.
+The package plan also has matching infeasible and unknown-policy refusal cases.
 
 <!-- output: peak -->
 <!-- /output -->
