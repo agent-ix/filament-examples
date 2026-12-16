@@ -1,0 +1,20 @@
+{
+  "format": "native-analyze/1",
+  "request": {
+    "models": [
+      {
+        "format": "semantic-ir/2.0.0",
+        "source": {
+          "file": "../model/cloud.semantic-ir.json",
+          "authority": "example",
+          "identity": "example:cloud-bills/model",
+          "document": "model",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "package": { "directory": "scale-handoff" },
+    "documents": [{ "file": "../data/initial.json" }],
+    "items": [{ "claim": "HourStaysInRange" }]
+  }
+}

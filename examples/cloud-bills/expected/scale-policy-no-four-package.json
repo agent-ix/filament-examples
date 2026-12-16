@@ -1,0 +1,21 @@
+{
+  "synthesis_outcome": {
+    "declaration": "Scale",
+    "status": "infeasible",
+    "objective": {
+      "direction": "minimize",
+      "expression": "sum < Dollars > ( s in Scale . steps : convert < Dollars > ( s . arguments . n ) * 0.10 )",
+      "value": null
+    },
+    "plan": null,
+    "replay": null,
+    "certification": "certified",
+    "certificate": {
+      "entries": 3,
+      "outcome": "accepted",
+      "type": "closure"
+    },
+    "cause": null,
+    "bound": null
+  }
+}
