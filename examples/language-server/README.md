@@ -26,7 +26,7 @@ file-types = ["fsl"]
 language-servers = ["fsl-lsp"]
 ```
 
-Open [`working.fsl`](working.fsl). The server reads the editor buffer, including unsaved changes. Try go to definition on `label`, references on the same name, and completion after typing `lab` in a new expression. Helix's default `gd` and `gr` keys navigate to definitions and references; use its completion menu after typing. Change `label()` to `label(1)` to see the type diagnostic, then undo the edit. Save the file to run formatting.
+Open [`working.fsl`](working.fsl). The server reads the editor buffer, including unsaved changes. Try go to definition on `label`, references on the same name, and completion after typing `lab` in a new expression. Helix's default `gd` and `gr` keys navigate to definitions and references; use its completion menu after typing. Change `label()` to `label(1)` to see the type diagnostic, then undo the edit. To format the buffer, invoke Helix's `:format` command; `fsl-lsp` provides formatting when requested.
 
 The file is also a standalone valid FSL source document. Check it with `fsl check examples/language-server/working.fsl` from the repository root.
 
