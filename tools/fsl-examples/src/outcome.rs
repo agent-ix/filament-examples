@@ -232,8 +232,21 @@ pub fn evaluate_case(case: &Case, run: &Run, expected: Option<&Value>, label: &s
         } else {
             ""
         };
+        let difference = first_difference(&live, expected, "$".to_owned()).map_or_else(
+            String::new,
+            |(path, live, expected)| {
+                let live = difference_value(live);
+                let expected = difference_value(expected);
+                match (live, expected) {
+                    (Some(live), Some(expected)) => {
+                        format!("; first difference at {path}: live {live}, expected {expected}")
+                    }
+                    _ => format!("; first difference at {path}"),
+                }
+            },
+        );
         return fail(format!(
-            "{label}: {changed}outcome differs from expected/{}.json in {}{hint}",
+            "{label}: {changed}outcome differs from expected/{}.json in {}{difference}{hint}",
             case.id,
             differing_fields(&live, expected).join(", ")
         ));
@@ -258,6 +271,68 @@ fn differing_fields(live: &Value, expected: &Value) -> Vec<String> {
         }
     }
     out
+}
+
+/// Finds the first differing leaf in JSON traversal order and returns its path and values.
+fn first_difference<'a>(
+    live: &'a Value,
+    expected: &'a Value,
+    path: String,
+) -> Option<(String, Option<&'a Value>, Option<&'a Value>)> {
+    if live == expected {
+        return None;
+    }
+    match (live, expected) {
+        (Value::Object(live), Value::Object(expected)) => {
+            let mut keys: Vec<&String> = live.keys().chain(expected.keys()).collect();
+            keys.sort_unstable();
+            keys.dedup();
+            for key in keys {
+                let child_path = format!("{path}.{key}");
+                match (live.get(key), expected.get(key)) {
+                    (Some(live), Some(expected)) => {
+                        if let Some(difference) = first_difference(live, expected, child_path) {
+                            return Some(difference);
+                        }
+                    }
+                    (Some(live), None) => return Some((child_path, Some(live), None)),
+                    (None, Some(expected)) => return Some((child_path, None, Some(expected))),
+                    (None, None) => unreachable!("key came from one of the objects"),
+                }
+            }
+            None
+        }
+        (Value::Array(live), Value::Array(expected)) => {
+            for index in 0..live.len().max(expected.len()) {
+                let child_path = format!("{path}[{index}]");
+                match (live.get(index), expected.get(index)) {
+                    (Some(live), Some(expected)) => {
+                        if let Some(difference) = first_difference(live, expected, child_path) {
+                            return Some(difference);
+                        }
+                    }
+                    (Some(live), None) => return Some((child_path, Some(live), None)),
+                    (None, Some(expected)) => return Some((child_path, None, Some(expected))),
+                    (None, None) => unreachable!("index is within one of the arrays"),
+                }
+            }
+            None
+        }
+        _ => Some((path, Some(live), Some(expected))),
+    }
+}
+
+/// Keeps mismatch output readable when a differing JSON value is a large subtree.
+fn compact_value(value: &Value) -> Option<String> {
+    let rendered = value.to_string();
+    (rendered.len() <= 80).then_some(rendered)
+}
+
+fn difference_value(value: Option<&Value>) -> Option<String> {
+    match value {
+        Some(value) => compact_value(value),
+        None => Some("<missing>".to_owned()),
+    }
 }
 
 /// The compared form of an outcome `result`. A packaged compile result carries the size of the
