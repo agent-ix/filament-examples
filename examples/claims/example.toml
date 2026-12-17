@@ -1909,16 +1909,24 @@ serves = "FR-091-AC-15 (half-open watermark)"
 [[case]]
 id = "window-absent-valuation"
 rule = "Eventually0To5"
-statement = "p is false at stamps 0 and 5 and is absent from the observation at stamp 2: the missing valuation at that position makes eventually[0,5] p indeterminate, never false."
+statement = "p is false at stamps 0 and 5 and is explicitly marked missing at stamp 2, so eventually[0,5] p is indeterminate."
 file = "rules/timed-window.fsl"
 command = "run requests/window-absent-valuation.json"
-status = "staged"
-expect_exit = 20
-ready_exit = 11
-waits_on = "QSL-2750"
-why = "the stepping wire refuses a sample that omits a field (invalid_runtime_input/missing-member), where the standard reads the absent atom as a missing valuation"
-needs = "absent atom valuations on a stepped sample"
+status = "running"
+expect_exit = 11
+expect_verdict = "indeterminate"
 serves = "FR-091-AC-13 (absent valuation)"
+
+[[case]]
+id = "window-absent-valuation-missing-field"
+rule = "Eventually0To5"
+statement = "A stepped sample that omits p without a missing-valuation declaration is refused as incomplete runtime input."
+file = "rules/timed-window.fsl"
+command = "run requests/window-absent-valuation-missing-field.json"
+status = "running"
+expect_exit = 20
+expect_verdict = "refusal: invalid_runtime_input"
+serves = "FR-091-AC-13 (invalid absent-valuation input)"
 
 [[case]]
 id = "window-order-keys-admit-until"

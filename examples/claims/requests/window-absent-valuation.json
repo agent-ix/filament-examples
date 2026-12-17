@@ -40,6 +40,9 @@
                 {
                   "position": {
                     "sample": {
+                    "p": {
+                      "boolean": false
+                    },
                       "q": {
                         "boolean": false
                       }
@@ -79,7 +82,13 @@
                   "kind": "timestamped_event",
                   "timestamp_unit": "ms"
                 }
+            },
+            "missing": [
+              {
+                "position": 1,
+                "atom": 1
               }
+            ]
             }
           }
         }

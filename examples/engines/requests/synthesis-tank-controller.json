@@ -1,5 +1,5 @@
 {
-  "format": "native-analyze/1",
+  "format": "native-run/1",
   "request": {
     "models": [
       {
@@ -22,20 +22,11 @@
         "formal_revision": 1
       }
     },
-    "documents": [
-      {
-        "file": "../data/tank-0.json"
-      }
-    ],
-    "items": [
-      {
-        "claim": "TankFull",
-        "kind": "synthesis",
-        "temporal": {
-          "item_kind": "synthesis"
-        }
-      }
-    ],
-    "deadline_ms": 20000
+    "synthesis": {
+      "declaration": "TankPlan",
+      "initial": "../data/tank-0.json",
+      "policy": [],
+      "deadline_ms": 20000
+    }
   }
 }

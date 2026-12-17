@@ -1,0 +1,18 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.value.complete/v1";
+
+record BatteryPlan {
+  stateOfCharge: Int[0, 100];
+  minimumStateOfCharge: Int[0, 100];
+  chargePower: Int[0, 1000];
+  previousChargePower: Int[0, 1000];
+  rampLimit: Int[0, 1000];
+}
+
+synthesis BatteryPlanSearch using v grammar BatteryPlan domain BatteryPlan
+  minimize BatteryPlanSearch.chargePower
+  satisfies {
+    BatteryPlanSearch.stateOfCharge >= BatteryPlanSearch.minimumStateOfCharge
+      and BatteryPlanSearch.chargePower <= BatteryPlanSearch.previousChargePower + BatteryPlanSearch.rampLimit
+      and BatteryPlanSearch.previousChargePower <= BatteryPlanSearch.chargePower + BatteryPlanSearch.rampLimit
+  };

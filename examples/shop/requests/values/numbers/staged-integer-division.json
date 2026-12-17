@@ -2,6 +2,7 @@
   "format": "native-run/1",
   "request": {
     "models": [],
+    "integer_division": "euclidean",
     "program": {
       "source": {
         "file": "../../../rules/values/numbers/staged-integer-division.fsl",

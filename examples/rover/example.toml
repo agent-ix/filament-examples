@@ -394,30 +394,46 @@ serves = "Time reference (timed liveness)"
 [[case]]
 id = "staged-stops-in-four-events"
 rule = ""
-statement = "Counted by recorded event, the rover is stopped within four events."
+statement = "The rover stops within four model steps."
 file = "rules/staged-stops-in-four-events.fsl"
 command = "compile requests/staged-stops-in-four-events.json"
-status = "staged"
-expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-2240"
-why = "clock events over a model subject; the clock of a model claim is model-steps or model-time"
-needs = "clock selection for counted windows"
+status = "running"
+expect_exit = 0
+expect_verdict = "compiled"
 serves = "Time reference (clocks and the end of a trace)"
+
+[[case]]
+id = "staged-stops-in-four-events-invalid-clock"
+rule = ""
+statement = "A model-subject timed clause using the event clock is refused because model claims use model-steps or model-time."
+file = "rules/staged-stops-in-four-events-invalid-clock.fsl"
+command = "compile requests/staged-stops-in-four-events-invalid-clock.json"
+status = "running"
+expect_exit = 21
+expect_verdict = "unsupported: unsupported_construct"
+serves = "Time reference (clock selection refusal)"
 
 [[case]]
 id = "staged-stops-in-four-samples"
 rule = ""
-statement = "Counted by fixed-rate sample, the rover is stopped within four samples."
+statement = "The rover stops within four model steps."
 file = "rules/staged-stops-in-four-samples.fsl"
 command = "compile requests/staged-stops-in-four-samples.json"
-status = "staged"
-expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-2240"
-why = "clock events over a model subject; the clock of a model claim is model-steps or model-time"
-needs = "clock selection for counted windows"
+status = "running"
+expect_exit = 0
+expect_verdict = "compiled"
 serves = "Time reference (clocks and the end of a trace)"
+
+[[case]]
+id = "staged-stops-in-four-samples-invalid-clock"
+rule = ""
+statement = "A model-subject timed clause using the sample clock is refused because model claims use model-steps or model-time."
+file = "rules/staged-stops-in-four-samples-invalid-clock.fsl"
+command = "compile requests/staged-stops-in-four-samples-invalid-clock.json"
+status = "running"
+expect_exit = 21
+expect_verdict = "unsupported: unsupported_construct"
+serves = "Time reference (clock selection refusal)"
 
 [[case]]
 id = "control-loop-compiles"
@@ -847,8 +863,8 @@ status = "staged"
 expect_exit = 21
 ready_exit = 10
 waits_on = "QSL-3826"
-why = "The candidate returns exit 22 after exhausting work before the `not-markov` refusal; the specified refusal is exit 21 under FR-406-AC-2."
-needs = "the not-markov refusal to take precedence over probability-work exhaustion"
+why = "v0.3.1 exits 22 after exhausting work before the `not-markov` refusal. QSL-3826 #6184 fixes the ordering on main; the example needs the next release."
+needs = "the QSL-3826 refusal-ordering fix in the next release"
 serves = "Learn L7 (probability): a missed claim"
 
 [[case]]

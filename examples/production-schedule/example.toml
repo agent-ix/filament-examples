@@ -26,14 +26,36 @@ expect_verdict = "violated"
 serves = "Tutorial: maintenance-window scheduling"
 
 [[case]]
-id = "staged-maintenance-schedule"
+id = "maintenance-plan-valid-snapshot"
 rule = "RespectsMaintenance"
-statement = "The selected production schedule avoids every machine maintenance window."
+statement = "The corrected supplied production snapshot avoids the machine maintenance window."
 file = "rules/maintenance.fsl"
+command = "run requests/maintenance-plan-valid-snapshot.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "staged-maintenance-schedule"
+rule = "MaintenancePlan"
+statement = "FSL searches the finite production-schedule record domain for a job outside the maintenance window."
+file = "rules/plan-search.fsl"
 command = "run requests/staged-maintenance-schedule.json"
 status = "staged"
-expect_exit = 10
+expect_exit = 20
+expect_verdict = "refused: invalid-request"
 ready_exit = 0
-waits_on = "QSL-1978"
-why = "The current candidate overlaps maintenance; schedule optimization has no implementation plan."
-needs = "an optimizer-selected schedule outside maintenance"
+waits_on = "QSL-4857"
+why = "v0.3.1 refuses record-valued synthesis domains at request intake with `the value synthesis runner currently requires a finite integer domain`, although FR-194 permits finite record domains."
+needs = "fsl run must synthesize finite record domains, not only finite integer domains."
+serves = "FR-194, FR-754, FR-1037 (bounded value synthesis)"
+
+[[case]]
+id = "maintenance-overlap-violation"
+rule = "RespectsMaintenance"
+statement = "A job that overlaps the maintenance window is violated."
+file = "rules/maintenance.fsl"
+command = "run requests/maintenance-overlap-violation.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"

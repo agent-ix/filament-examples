@@ -1,10 +1,192 @@
 {
-  "category": "refusal",
-  "last_stage": null,
-  "result": null,
-  "first_diagnostic": {
-    "code": "invalid-request",
-    "cause": null
-  },
-  "items": []
+  "synthesis_outcome": {
+    "declaration": "TankPlan",
+    "status": "optimal",
+    "objective": {
+      "direction": "minimize",
+      "expression": "length",
+      "value": {
+        "type": "integer",
+        "value": "3"
+      }
+    },
+    "plan": {
+      "length": 3,
+      "states": [
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "level": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  },
+                  "key": "t",
+                  "type": "{\"node\":\"ix://example/tank/Tank\",\"package\":\"example/tank\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/tank/tanks\",\"package\":\"example/tank\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "level": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  },
+                  "key": "t",
+                  "type": "{\"node\":\"ix://example/tank/Tank\",\"package\":\"example/tank\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/tank/tanks\",\"package\":\"example/tank\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "level": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  },
+                  "key": "t",
+                  "type": "{\"node\":\"ix://example/tank/Tank\",\"package\":\"example/tank\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/tank/tanks\",\"package\":\"example/tank\"}"
+            }
+          ]
+        },
+        {
+          "format": "filament.state.snapshot/v1",
+          "populations": [
+            {
+              "complete": true,
+              "objects": [
+                {
+                  "fields": {
+                    "level": {
+                      "type": "integer",
+                      "value": "3"
+                    }
+                  },
+                  "key": "t",
+                  "type": "{\"node\":\"ix://example/tank/Tank\",\"package\":\"example/tank\"}"
+                }
+              ],
+              "population": "{\"node\":\"ix://example/tank/tanks\",\"package\":\"example/tank\"}"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "arguments": [],
+          "index": 0,
+          "operation": "fill",
+          "receiver": {
+            "identity": "74",
+            "object_type": {
+              "original": {
+                "node": "ix://example/tank/Tank",
+                "package": "example/tank"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/tank",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/tank/Tank"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [],
+          "index": 1,
+          "operation": "fill",
+          "receiver": {
+            "identity": "74",
+            "object_type": {
+              "original": {
+                "node": "ix://example/tank/Tank",
+                "package": "example/tank"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/tank",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/tank/Tank"
+              ]
+            }
+          }
+        },
+        {
+          "arguments": [],
+          "index": 2,
+          "operation": "fill",
+          "receiver": {
+            "identity": "74",
+            "object_type": {
+              "original": {
+                "node": "ix://example/tank/Tank",
+                "package": "example/tank"
+              },
+              "owner_effective_type": null
+            },
+            "type": "reference",
+            "universe": {
+              "ordinal": 0,
+              "package": "example/tank",
+              "path": [
+                "model",
+                "object_type",
+                "ix://example/tank/Tank"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "replay": {
+      "outcome": "reproduced",
+      "steps": 3
+    },
+    "certification": "certified",
+    "certificate": {
+      "entries": 6,
+      "outcome": "accepted",
+      "type": "potential"
+    },
+    "cause": null,
+    "bound": null
+  }
 }

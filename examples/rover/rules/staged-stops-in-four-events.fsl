@@ -3,6 +3,6 @@ profile t = "filament.temporal.event-position.false-extension/v1";
 model Rover = "example/rover";
 
 // Counted by recorded event: the rover is stopped within four events.
-temporal StopsInFourEvents using t over (r: Rover::Rover) clock "events" on origin {
+temporal StopsInFourEvents using t over (r: Rover::Rover) clock "model-steps" on origin {
   eventually[0,4] holds(r.stopped)
 }

@@ -1,0 +1,16 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.value.complete/v1";
+
+record Job {
+  startHour: Int[0, 48];
+  endHour: Int[0, 48];
+  maintenanceStartHour: Int[0, 48];
+  maintenanceEndHour: Int[0, 48];
+}
+
+synthesis MaintenancePlan using v grammar Job domain Job
+  minimize MaintenancePlan.startHour
+  satisfies {
+    MaintenancePlan.endHour <= MaintenancePlan.maintenanceStartHour
+      or MaintenancePlan.startHour >= MaintenancePlan.maintenanceEndHour
+  };

@@ -99,6 +99,6 @@ The two request files differ only in the data file they name. Run all cases with
 
 ## Staged
 
-The case `staged-client-charges-once` states that a client which retries a charge with an idempotency key implements a payment that is charged at most once, over the models `payment-spec` and `payment-client`. `fsl analyze` proves it, and the case `refinement-charge-twice`, a server that charges a duplicate request again, is refuted: its second abstract charge is refused by the precondition `ChargeOnce`. See `example.toml` for the remaining staged cases.
+The case `staged-client-charges-once` states that a client which retries a charge with an idempotency key implements a payment that is charged at most once, over the models `payment-spec` and `payment-client`. `fsl analyze` proves it, and the case `refinement-charge-twice`, a server that charges a duplicate request again, is refuted: its second abstract charge is refused by the precondition `ChargeOnce`.
 
-The case `staged-optional-parameter` tests an optional operation parameter with `present`. The checker types the parameter as a required value, so the case stays staged.
+The case `staged-optional-parameter` tests an optional operation parameter with `present`. The checker types the parameter as a required value, so the case stays staged. `staged-integer-division` selects Euclidean division and returns 2; `integer-division-law-omitted` keeps the typed refusal control.

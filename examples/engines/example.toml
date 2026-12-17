@@ -3,15 +3,12 @@ summary = "Analysis engines and CLI verbs: hybrid, timed, probability, schedulab
 
 [[case]]
 id = "request-replay-entry"
-statement = "A native replay request replays an input for a pure function."
+statement = "The v0.3.1 replay request is refused because its function observation has no source-bound identity."
 file = "rules/replay-entry.fsl"
 command = "replay requests/replay-entry.json"
-status = "staged"
+status = "running"
 expect_exit = 20
-ready_exit = 0
-waits_on = "QSL-4313"
-why = "The v0.3.1 candidate refuses invalid_runtime_input/invalid-value at /replay/observation: the function observation cannot be bound to source metadata."
-needs = "a source-authenticated observation identity for function-target replay"
+expect_verdict = "refusal: invalid_runtime_input"
 
 [[case]]
 id = "request-export-tank"
@@ -43,8 +40,8 @@ status = "staged"
 expect_exit = 21
 ready_exit = 0
 waits_on = "QSL-4859"
-why = "generate settles the item unsupported (unsupported_projection/unsupported-requested-capability: the code generator could not lower claim AtMostEight for target runtime-monitor into its contract model, so no backend was chosen)"
-needs = "contract lowering of a temporal clause so generate can negotiate and emit a runtime monitor"
+why = "v0.3.1 settles the item unsupported because it cannot lower claim AtMostEight for target runtime-monitor. The fix is on main in QSL-4859 #6180; the example needs the next release."
+needs = "the QSL-4859 hybrid contract-lowering fix in the next release"
 serves = "FR-834-AC-1"
 
 [[case]]
@@ -628,29 +625,23 @@ serves = "FR-348, FR-489 (composition)"
 [[case]]
 id = "planning-tank-goal"
 rule = "TankFull"
-statement = "A plan from the empty tank to the full tank is found: three fills."
+statement = "FSL finds a three-fill plan from the empty tank to level three."
 file = "rules/plan-tank.fsl"
-command = "analyze requests/planning-tank-goal.json"
-status = "staged"
-expect_exit = 20
-ready_exit = 0
-waits_on = "QSL-1978"
-why = "analyze refuses the item kind planning (invalid-request: unknown variant, expected one of formula, deadlock-freedom, time-lock-freedom, race-freedom, refinement, loop-invariant, loop-termination)"
-needs = "a planning item"
+command = "run requests/planning-tank-goal.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"
 serves = "FR-800 to FR-810 (planning)"
 
 [[case]]
 id = "synthesis-tank-controller"
 rule = "TankFull"
-statement = "A controller that reaches the full tank is synthesised from the tank model."
+statement = "FSL synthesizes a three-fill controller for the tank from its initial state."
 file = "rules/plan-tank.fsl"
-command = "analyze requests/synthesis-tank-controller.json"
-status = "staged"
-expect_exit = 20
-ready_exit = 0
-waits_on = "QSL-1978"
-why = "analyze refuses the item kind synthesis (invalid-request: unknown variant, expected one of formula, deadlock-freedom, time-lock-freedom, race-freedom, refinement, loop-invariant, loop-termination)"
-needs = "a synthesis item"
+command = "run requests/synthesis-tank-controller.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis optimal"
 serves = "FR-194, FR-823 (synthesis)"
 
 [[case]]

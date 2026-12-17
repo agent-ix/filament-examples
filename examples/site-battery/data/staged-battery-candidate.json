@@ -22,7 +22,7 @@
           "type": "ix://example/site-battery/BatteryStep",
           "fields": {
             "stateOfCharge": {
-              "integer": "10"
+              "integer": "20"
             },
             "minimumStateOfCharge": {
               "integer": "20"

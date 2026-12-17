@@ -123,12 +123,11 @@ exit 10
 
 ## Staged
 
-These cases are staged until the language supports them.
+The remaining staged cases are listed here.
 
-- `staged-stops-in-four-events`: Stopped within four recorded events. Needs clock selection.
-- `staged-stops-in-four-samples`: Stopped within four fixed-rate samples. Needs clock selection.
+- `staged-stops-in-four-events` and `staged-stops-in-four-samples` compile with the model-step clock; the `*-invalid-clock` cases retain the old refused spellings.
 - `staged-control-loop-schedulable`: The task set fits and the monitor responds in 10 ms. Needs schedulability analysis in the `analyze` command.
-- `staged-vote-probability` and `staged-vote-probability-missed`: The vote is rarely wrong, and a stricter bound that the vote misses. Needs packaging of random parameters.
+- `staged-vote-probability` and `staged-vote-probability-missed`: The vote is rarely wrong, and a stricter bound that it misses. The missed case still exits 22 on v0.3.1; QSL-3826 #6184 fixes the refusal ordering on main and awaits the next release.
 
 The step rule also runs on a live feed: `staged-safe-stop-monitor` watches a feed in which the rover stops in time and stays pending, since a rule that must hold always is never settled by a finite feed, and `safe-stop-monitor-late` watches a feed in which the rover is still driving three steps after the lidar was lost, a violation.
 

@@ -71,13 +71,7 @@ exit 10
 
 The case `probability-as-percent` writes the threshold of a probabilistic claim as 99, meaning 99%. A threshold lies strictly between 0 and 1, so the checker refuses the claim.
 
-## Staged
-
-These cases are staged until the language supports them.
-
-- `staged-deploy-bounded`: The deploy rule over a window of five steps. Needs clock selection.
-
-`example.toml` records the exact reason and ticket for each.
+`staged-deploy-bounded` compiles the five-step model claim with the `model-steps` clock. `staged-deploy-invalid-clock` records the typed refusal for the old event-clock spelling.
 
 The unlisted [sampling-negative request](requests/probability/sampling/staged-sampling-claim-missed.json) has no reproducible unforced outcome yet.
 
