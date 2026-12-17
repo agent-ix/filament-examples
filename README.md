@@ -25,13 +25,13 @@ The table lists each system with its number of running cases and staged cases.
 | [docs-values](examples/docs-values) | Language | 15 | 0 |
 | [language-values](examples/language-values) | Language | 44 | 0 |
 | [engines](examples/engines) | Language | 58 | 1 |
-| [shop](examples/shop) | Shop | 163 | 2 |
-| [architecture](examples/architecture) | Enterprise | 54 | 1 |
-| [parts-saga](examples/parts-saga) | Distributed | 32 | 3 |
+| [shop](examples/shop) | Shop | 165 | 0 |
+| [architecture](examples/architecture) | Enterprise | 56 | 0 |
+| [parts-saga](examples/parts-saga) | Distributed | 34 | 1 |
 | [cell](examples/cell) | Safety | 15 | 0 |
 | [rover](examples/rover) | Safety | 89 | 1 |
 | [run-inputs](examples/run-inputs) | Language | 38 | 0 |
-| [lock](examples/lock) | Safety | 24 | 3 |
+| [lock](examples/lock) | Safety | 27 | 0 |
 | [plant](examples/plant) | Safety | 8 | 0 |
 | [library](examples/library) | Shop | 8 | 0 |
 | [robot-routes](examples/robot-routes) | Planning | 4 | 0 |
