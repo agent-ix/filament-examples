@@ -40,13 +40,9 @@ rule = "FulfillmentPlan"
 statement = "FSL searches the finite shipment-record domain for a plan meeting the cold-chain and truck-cutoff limits."
 file = "rules/plan-search.fsl"
 command = "run requests/staged-fulfillment-plan.json"
-status = "staged"
-expect_exit = 20
-expect_verdict = "refused: invalid-request"
-ready_exit = 0
-waits_on = "QSL-4857"
-why = "v0.3.1 refuses record-valued synthesis domains at request intake with `the value synthesis runner currently requires a finite integer domain`, although FR-194 permits finite record domains."
-needs = "fsl run must synthesize finite record domains, not only finite integer domains."
+status = "running"
+expect_exit = 0
+expect_verdict = "synthesis candidate"
 serves = "FR-194, FR-754, FR-1037 (bounded value synthesis)"
 
 [[case]]

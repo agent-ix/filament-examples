@@ -22,6 +22,7 @@ file = "rules/a.fsl"
 command = "run requests/later.json"
 status = "staged"
 expect_exit = 21
+expect_verdict = "refused: invalid-request"
 ready_exit = 0
 waits_on = "QSL-123"
 why = "The operator is not implemented."
@@ -146,6 +147,9 @@ fn values_other_than_strings_and_integers_are_refused() -> TestResult {
 fn promote_text_flips_only_the_named_case() -> TestResult {
     let text = format!("{STAGED_CASE}\n[[case]]\nid = \"other\"\nstatus = \"staged\"\n");
     let out = promote_text(&text, "later", "holds")?;
+    assert_eq!(out.matches("expect_verdict = ").count(), 1);
+    assert!(out.contains("expect_exit = 0\nexpect_verdict = \"holds\"\n"));
+    assert!(!out.contains("refused: invalid-request"));
     let promoted = parse_manifest(
         out.split("\n[[case]]\nid = \"other\"").next().unwrap_or(""),
         "m",

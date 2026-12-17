@@ -39,6 +39,76 @@ fn synthesis_records_real_cost_route_and_replay_and_detects_their_drift() {
     unreadable(&missing.to_string());
 }
 
+#[test]
+fn finite_synthesis_records_the_candidate_and_validation_result() {
+    let original = json!({
+        "synthesis": {
+            "format": "filament.synthesis-outcome/v1",
+            "declaration": "FulfillmentPlan",
+            "status": "candidate",
+            "objective": {
+                "direction": "minimize",
+                "expression": "FulfillmentPlan . departureMinute",
+                "value": {"type": "integer", "value": "0"}
+            },
+            "candidate": {
+                "type": "record",
+                "fields": [
+                    {"name": "departureMinute", "value": {"type": "integer", "value": "0"}}
+                ]
+            },
+            "check": "validated",
+            "counterexample": null,
+            "cause": null,
+            "optimal": true,
+            "package": "example:fulfillment/plan-search",
+            "explored": {"visited": 1, "work": 1},
+            "limits": {"synthesis.max_work": 10000},
+            "lineage": {"index": 0}
+        }
+    });
+    let recorded = project(&original.to_string()).structure;
+    assert_eq!(verdict_of(&recorded), "synthesis candidate");
+    assert_eq!(
+        recorded["synthesis_outcome"],
+        json!({
+            "declaration": "FulfillmentPlan",
+            "status": "candidate",
+            "objective": {
+                "direction": "minimize",
+                "expression": "FulfillmentPlan . departureMinute",
+                "value": {"type": "integer", "value": "0"}
+            },
+            "candidate": {
+                "type": "record",
+                "fields": [
+                    {"name": "departureMinute", "value": {"type": "integer", "value": "0"}}
+                ]
+            },
+            "check": "validated",
+            "counterexample": null,
+            "cause": null,
+            "optimal": true
+        })
+    );
+
+    let mut changed = original.clone();
+    changed["synthesis"]["candidate"]["fields"][0]["value"]["value"] = json!("1");
+    assert_ne!(project(&changed.to_string()).structure, recorded);
+    changed = original.clone();
+    changed["synthesis"]["explored"]["work"] = json!(999);
+    assert_eq!(project(&changed.to_string()).structure, recorded);
+    changed = original.clone();
+    changed["synthesis"]["format"] = json!("filament.synthesis-outcome/v2");
+    unreadable(&changed.to_string());
+    changed = original;
+    changed["synthesis"]
+        .as_object_mut()
+        .unwrap()
+        .remove("candidate");
+    unreadable(&changed.to_string());
+}
+
 fn plan(format: &str) -> String {
     json!({"verification_plan": {
         "format": format,

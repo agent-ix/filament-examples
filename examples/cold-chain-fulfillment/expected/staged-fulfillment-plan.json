@@ -1,10 +1,52 @@
 {
-  "category": "refusal",
-  "last_stage": null,
-  "result": null,
-  "first_diagnostic": {
-    "code": "invalid-request",
-    "cause": null
-  },
-  "items": []
+  "synthesis_outcome": {
+    "declaration": "FulfillmentPlan",
+    "status": "candidate",
+    "objective": {
+      "direction": "minimize",
+      "expression": "FulfillmentPlan . truckDepartureMinute",
+      "value": {
+        "type": "integer",
+        "value": "0"
+      }
+    },
+    "candidate": {
+      "fields": [
+        {
+          "name": "coldWaitMinutes",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "maximumColdWaitMinutes",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "truckDepartureMinute",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "truckCutoffMinute",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        }
+      ],
+      "name": "{\"node\":\"Shipment\",\"package\":\"example:cold-chain-fulfillment/plan-search\"}",
+      "type": "record"
+    },
+    "check": "validated",
+    "counterexample": null,
+    "cause": null,
+    "optimal": true
+  }
 }
