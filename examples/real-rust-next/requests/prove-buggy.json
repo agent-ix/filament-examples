@@ -1,0 +1,31 @@
+{
+  "format": "native-prove/1",
+  "request": {
+    "models": [
+      {
+        "format": "native-model-unit/1",
+        "source": {
+          "file": "../models/counters.fsl",
+          "authority": "example",
+          "identity": "example:real-rust-next/model/counters",
+          "document": "counters",
+          "formal_revision": 1
+        }
+      }
+    ],
+    "program": {
+      "source": {
+        "file": "../rules/add-ten.fsl",
+        "authority": "example",
+        "identity": "example:real-rust-next/add-ten",
+        "document": "add-ten",
+        "formal_revision": 1
+      }
+    },
+    "items": [
+      {
+        "claim": "BuggyTotalAtMostTwenty"
+      }
+    ]
+  }
+}

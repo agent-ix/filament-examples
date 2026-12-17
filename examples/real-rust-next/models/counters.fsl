@@ -1,0 +1,12 @@
+language "ix:native" edition "1-draft";
+domain "example/real-rust-next";
+
+object SafeCounter identity (total) {
+  total: Int[0, 21];
+  operation add_ten(n: Int[0, 10]): Int[0, 21] modifies self.total;
+}
+
+object BuggyCounter identity (total) {
+  total: Int[0, 21];
+  operation add_ten(n: Int[0, 10]): Int[0, 21] modifies self.total;
+}

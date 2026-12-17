@@ -1,0 +1,24 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model M = "example/real-rust-next";
+
+pre SafeInputIsBounded using v on M::SafeCounter::add_ten {
+  self.total = 0 and n >= 0 and n <= 10
+}
+post SafeTotalAtMostTwenty using v on M::SafeCounter::add_ten {
+  self.total <= 20
+}
+
+pre BuggyInputIsBounded using v on M::BuggyCounter::add_ten {
+  self.total = 0 and n >= 0 and n <= 10
+}
+post BuggyTotalAtMostTwenty using v on M::BuggyCounter::add_ten {
+  self.total <= 20
+}
+
+abstraction Rust using v {
+  type M::SafeCounter to "safe::SafeCounter" { total to "total"; };
+  operation M::SafeCounter::add_ten to "safe::SafeCounter::add_ten" receiver "self" (n to "n");
+  type M::BuggyCounter to "buggy::BuggyCounter" { total to "total"; };
+  operation M::BuggyCounter::add_ten to "buggy::BuggyCounter::add_ten" receiver "self" (n to "n");
+}
