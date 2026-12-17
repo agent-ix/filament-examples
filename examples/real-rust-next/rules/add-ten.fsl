@@ -15,3 +15,10 @@ pre BuggyInputIsBounded using v on M::BuggyCounter::add_ten {
 post BuggyTotalAtMostTwenty using v on M::BuggyCounter::add_ten {
   self.total <= 20
 }
+
+abstraction Rust using v {
+  type M::SafeCounter to "safe::SafeCounter" { total to "total"; };
+  operation M::SafeCounter::add_ten to "safe::SafeCounter::add_ten" receiver "self" (n to "n");
+  type M::BuggyCounter to "buggy::BuggyCounter" { total to "total"; };
+  operation M::BuggyCounter::add_ten to "buggy::BuggyCounter::add_ten" receiver "self" (n to "n");
+}

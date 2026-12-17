@@ -20549,7 +20549,7 @@
       "engine": null,
       "clock": null,
       "waits_on": "IR-1665",
-      "needs": "IR-1665 step 3: linked Kani operation-contract routing for the i64 method; extent/bound admission for the requires-bound result remains unassigned (unbounded extent despite finite_bound_available)"
+      "needs": "IR-1665 step 3: linked Kani operation-contract routing must resolve type M::SafeCounter to safe::SafeCounter and method M::SafeCounter::add_ten to safe::SafeCounter::add_ten, reject a wrong method path, and execute the selected operation"
     },
     {
       "system": "real-rust-next",
@@ -20567,7 +20567,7 @@
       "engine": null,
       "clock": null,
       "waits_on": "IR-1668",
-      "needs": "IR-1665 linked Kani rule routing; IR-1668 bounded concrete execution replay; extent/bound admission for the requires-bound result remains unassigned (unbounded extent despite finite_bound_available)"
+      "needs": "IR-1665 linked Kani rule routing must resolve type M::BuggyCounter to buggy::BuggyCounter and method M::BuggyCounter::add_ten to buggy::BuggyCounter::add_ten, and reject a wrong method path; IR-1668 bounded concrete execution replay"
     },
     {
       "system": "robot-routes",

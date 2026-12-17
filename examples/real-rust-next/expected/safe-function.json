@@ -1,24 +1,32 @@
 {
   "category": "unsupported",
-  "last_stage": "S6b",
+  "last_stage": "S6c",
   "result": null,
   "first_diagnostic": null,
   "items": [
     {
       "accounting": {
+        "limits": {
+          "max_cases": 65536
+        },
         "request_index": 0,
-        "settled_by": "disposition"
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.3.1"
+        }
       },
       "category": "unsupported",
       "claim_name": "SafeTotalAtMostTwenty",
       "record": {
-        "diagnostic": {
-          "cause": "requires-bound",
-          "code": "requires_bound",
-          "detail": {}
+        "backend": "contract-checker",
+        "cause": {
+          "code": "unsupported_projection",
+          "kind": "unsupported-requested-capability",
+          "refusal": "no-implementation-engine"
         },
         "result": "unsupported",
-        "settled_by": "disposition"
+        "settled_by": "result"
       },
       "request": {
         "candidates": {
@@ -36,10 +44,10 @@
               "state_clause",
               "postcondition",
               {
-                "node": 11
+                "node": 13
               },
               {
-                "node": 36
+                "node": 38
               }
             ]
           },
@@ -49,13 +57,14 @@
           }
         },
         "extent": {
-          "classification": "unbounded",
-          "finite_bound_available": true
+          "bounds": [],
+          "classification": "bounded"
         },
         "kind": "operation-contract",
         "request_index": 0
       },
-      "request_index": 0
+      "request_index": 0,
+      "result": "unsupported"
     }
   ]
 }
