@@ -114,6 +114,19 @@ fn wrong_verdict_fails() -> TestResult {
 }
 
 #[test]
+fn nested_difference_reports_path_and_small_values() {
+    let evaluation = evaluate(&success(true), &success(false), 0);
+    assert!(!evaluation.ok, "{}", evaluation.message);
+    assert!(
+        evaluation
+            .message
+            .contains("first difference at $.result.value.value: live false, expected true"),
+        "{}",
+        evaluation.message
+    );
+}
+
+#[test]
 fn wrong_exit_fails() {
     let expected = project(&success(true).to_string()).structure;
     let run = Run {
