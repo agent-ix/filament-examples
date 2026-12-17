@@ -1,0 +1,28 @@
+name = "real-rust-next"
+summary = "A linked Rust operation contract: one i64 counter method satisfies the rule and one exposes the n = 10, total = 21 counterexample."
+
+[[case]]
+id = "safe-function"
+rule = "SafeTotalAtMostTwenty"
+statement = "SafeCounter::add_ten starts at total 0, accepts n from 0 through 10, and leaves total at most 20."
+file = "rules/add-ten.fsl"
+command = "prove requests/prove-safe.json"
+status = "staged"
+expect_exit = 21
+ready_exit = 0
+waits_on = "IR-1665"
+why = "The current Driver result stops at S6b with requires-bound: the operation-contract extent is unbounded even though a finite bound is available. IR-1665 step 3 still needs to route this selected item to Kani through the resolved Rust function link; the separate extent/bound admission cause also needs an owner."
+needs = "IR-1665 step 3: linked Kani operation-contract routing for the i64 method; extent/bound admission for the requires-bound result remains unassigned (unbounded extent despite finite_bound_available)"
+
+[[case]]
+id = "buggy-function"
+rule = "BuggyTotalAtMostTwenty"
+statement = "BuggyCounter::add_ten violates the same bound only at n = 10, returning and storing 21."
+file = "rules/add-ten.fsl"
+command = "prove requests/prove-buggy.json"
+status = "staged"
+expect_exit = 21
+ready_exit = 10
+waits_on = "IR-1668"
+why = "The current Driver result stops at S6b with requires-bound: the operation-contract extent is unbounded even though a finite bound is available. The selected rule still needs IR-1665 linked Kani routing and IR-1668 concrete counterexample replay, and the separate extent/bound admission cause also needs an owner."
+needs = "IR-1665 linked Kani rule routing; IR-1668 bounded concrete execution replay; extent/bound admission for the requires-bound result remains unassigned (unbounded extent despite finite_bound_available)"

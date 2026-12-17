@@ -38,6 +38,7 @@ The table lists each system with its number of running cases and staged cases.
 | [cloud-bills](examples/cloud-bills) | Planning | 5 | 0 |
 | [cold-chain-fulfillment](examples/cold-chain-fulfillment) | Planning | 4 | 1 |
 | [production-schedule](examples/production-schedule) | Planning | 4 | 1 |
+| [real-rust-next](examples/real-rust-next) | Language | 0 | 2 |
 | [site-battery](examples/site-battery) | Planning | 5 | 1 |
 | [domain-units](examples/domain-units) | Language | 11 | 0 |
 | [spec-documents](examples/spec-documents) | Language | 5 | 0 |

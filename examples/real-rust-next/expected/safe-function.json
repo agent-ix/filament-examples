@@ -1,0 +1,61 @@
+{
+  "category": "unsupported",
+  "last_stage": "S6b",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "accounting": {
+        "request_index": 0,
+        "settled_by": "disposition"
+      },
+      "category": "unsupported",
+      "claim_name": "SafeTotalAtMostTwenty",
+      "record": {
+        "diagnostic": {
+          "cause": "requires-bound",
+          "code": "requires_bound",
+          "detail": {}
+        },
+        "result": "unsupported",
+        "settled_by": "disposition"
+      },
+      "request": {
+        "candidates": {
+          "backends": [
+            "contract-checker"
+          ],
+          "type": "set"
+        },
+        "claim": {
+          "node": {
+            "ordinal": 0,
+            "package": "example:real-rust-next/add-ten",
+            "path": [
+              "state",
+              "state_clause",
+              "postcondition",
+              {
+                "node": 11
+              },
+              {
+                "node": 36
+              }
+            ]
+          },
+          "occurrence": {
+            "ordinal": 0,
+            "role": "claim"
+          }
+        },
+        "extent": {
+          "classification": "unbounded",
+          "finite_bound_available": true
+        },
+        "kind": "operation-contract",
+        "request_index": 0
+      },
+      "request_index": 0
+    }
+  ]
+}
