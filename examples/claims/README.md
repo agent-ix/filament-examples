@@ -26,9 +26,7 @@ Set `FSL` to the driver binary.
 
 The running case `model-possible-trap-cyclic` refutes a possible claim whose target no state satisfies, over a dial that can return to 0. Its request carries no deadline: the exploration of the four states ends on its own, so the verdict does not depend on how fast the machine is.
 
-## Staged
-
-- `window-absent-valuation` waits on QSL-2750: the stepping wire refuses a sample that omits a field (`invalid_runtime_input`/`missing-member`), where FR-091-AC-13 reads the absent atom as a missing valuation and settles indeterminate (exit 11).
+`window-absent-valuation` declares the missing atom explicitly and settles indeterminate (exit 11). `window-absent-valuation-missing-field` retains the invalid-input refusal when a sample omits a field without that declaration.
 
 Not assertable: FR-091-AC-12 says a pending result carries its deadline (5) and AC-16 says the refusal is at the third position. The recorded outcome carries neither, and a staged case needs an exit that differs from the required one, so no case can state them.
 

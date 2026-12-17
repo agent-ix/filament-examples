@@ -26,7 +26,7 @@ protocol PartFlow using p over (job: Parts::Job) on origin {
   channel ToAssemble from Inspection to Assembly carries Parts::Handoff
     ordering fifo by (m: Parts::Handoff) { m.part } delivery at-least-once capacity 4 overflow block;
   run sequence Main {
-    send Released via Release as (order: Parts::WorkOrder) { order.part = job.part };
+    send Released via Release as (order: Parts::WorkOrder) { order.part = job.part and order.ok };
     receive Received via Release of Released as (got: Parts::WorkOrder) { got.ok };
     attempt Reserved by Machining on Parts::MachiningStation::reserve contracts [MachineFree]
       as (reserved: Boolean) { reserved };

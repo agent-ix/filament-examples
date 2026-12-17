@@ -10,3 +10,7 @@ post DrainSubtractsOne using v on K::Tank::drain { self.level = pre(self.level) 
 
 // The goal of a plan from the empty tank: a full tank.
 temporal TankFull using inf over (t: K::Tank) clock "model-steps" on origin { eventually holds(t.level = 3) }
+
+type TankPlanLengths = Int[1, 3];
+synthesis TankPlan using v grammar K::Tank domain TankPlanLengths
+  satisfies { TankPlan.final.level = 3 };

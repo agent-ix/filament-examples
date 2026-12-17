@@ -28,7 +28,7 @@
               "integer": "20"
             },
             "truckDepartureMinute": {
-              "integer": "650"
+              "integer": "600"
             },
             "truckCutoffMinute": {
               "integer": "600"

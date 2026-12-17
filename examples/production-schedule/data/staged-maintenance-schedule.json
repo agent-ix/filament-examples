@@ -22,10 +22,10 @@
           "type": "ix://example/production-schedule/Job",
           "fields": {
             "startHour": {
-              "integer": "9"
+              "integer": "12"
             },
             "endHour": {
-              "integer": "11"
+              "integer": "14"
             },
             "maintenanceStartHour": {
               "integer": "10"

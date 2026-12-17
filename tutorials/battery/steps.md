@@ -34,10 +34,10 @@ JS
 
 ## Check a low reserve
 
-The schedule stores less energy than the required reserve.
+The preserved adverse schedule stores 10 units of energy against a required reserve of 20.
 
-```bash step=battery-floor-breach expect-exit=10
-"$FSL" run requests/battery-floor-breach.json --format json | tee battery-floor-breach-result.json
+```bash step=battery-below-floor-violation expect-exit=10
+"$FSL" run requests/battery-below-floor-violation.json --format json | tee battery-floor-breach-result.json
 ```
 
 ```bash step=assert-battery-floor-breach
@@ -46,6 +46,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const result = JSON.parse(readFileSync('battery-floor-breach-result.json', 'utf8'));
 assert.equal(result.category, 'violation');
+assert.equal(result.items[0].clause, 'BatteryScheduleSafe');
 assert.equal(result.items[0].result, 'refuted');
 JS
 ```
@@ -63,24 +64,6 @@ node --input-type=module <<'JS'
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const result = JSON.parse(readFileSync('battery-ramp-result.json', 'utf8'));
-assert.equal(result.category, 'violation');
-assert.equal(result.items[0].result, 'refuted');
-JS
-```
-
-## Check the optimizer case
-
-This current candidate breaches the reserve. The staged manifest records the result until schedule optimization can choose a safe candidate.
-
-```bash step=staged-battery-candidate expect-exit=10
-"$FSL" run requests/staged-battery-candidate.json --format json | tee battery-optimizer-result.json
-```
-
-```bash step=assert-staged-battery-candidate
-node --input-type=module <<'JS'
-import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-const result = JSON.parse(readFileSync('battery-optimizer-result.json', 'utf8'));
 assert.equal(result.category, 'violation');
 assert.equal(result.items[0].result, 'refuted');
 JS

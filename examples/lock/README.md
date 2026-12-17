@@ -32,7 +32,7 @@ Run one with `fsl analyze requests/analyze/served-weak-each.json --format json`,
 
 `model-subjects-two-locks` compiles the rules of the two-lock system. When process 1 holds A and process 2 holds B, each waits for the other's lock, and no operation is enabled.
 
-`staged-two-locks-deadlock` asks `fsl analyze` whether the two-lock system can get stuck. It is `refuted` with a counterexample of two steps: process 1 takes A, then process 2 takes B. `fsl analyze` replays the counterexample before it reports it, and it exits 10.
+`staged-two-locks-deadlock` asks `fsl analyze` whether the two-lock system can get stuck. The v0.3.1 result is unsupported overall: six operation-contract items require bounds, while the derived deadlock item is reported separately.
 
 `two-locks-ordered` is the same system with both processes taking lock A first. No state leaves each process holding the lock the other waits for, so `fsl analyze` proves it deadlock-free and exits 0.
 
@@ -40,4 +40,4 @@ Run one with `fsl analyze requests/analyze/served-weak-each.json --format json`,
 
 The protocol `Handover` has an asker send one request to a holder over a channel. `protocol-handover-heard` checks that every run reaches the finish, and `fsl analyze` proves it. In `protocol-handover-unheard` the holder's receive has a guard that never holds, so the request stays on the channel; the counterexample names the blocked receive and the case exits 10.
 
-Two staged cases check recorded runs against the same protocol. In `protocol-recording-conforms` the recording includes the send, the receive and the finish. All observed obligations are satisfied. In `protocol-recording-unasked` the holder hears a request nobody sent. The analyzer reports violations of causal order, the constraint and enabledness. It currently declines both recordings as incomplete input (exit 20). The cases await a conformance verdict (exit 0) and a violation verdict (exit 10), respectively.
+Two recorded-run cases use the same protocol. In `protocol-recording-conforms` the recording has closure evidence but no authenticated origin lifecycle. In `protocol-recording-unasked` the holder hears a request nobody sent; the analyzer identifies the unexpected receive but declines the recording as incomplete input before settling it. Both exit 20.

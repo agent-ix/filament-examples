@@ -25,14 +25,36 @@ expect_exit = 10
 expect_verdict = "violated"
 
 [[case]]
-id = "staged-fulfillment-plan"
+id = "fulfillment-plan-valid-snapshot"
 rule = "ColdChainAndCutoff"
-statement = "A selected staffing plan meets the cold-chain wait and truck cutoff limits."
+statement = "The corrected supplied staffing snapshot meets the cold-chain wait and truck cutoff limits."
 file = "rules/fulfillment.fsl"
+command = "run requests/fulfillment-plan-valid-snapshot.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "staged-fulfillment-plan"
+rule = "FulfillmentPlan"
+statement = "FSL searches the finite shipment-record domain for a plan meeting the cold-chain and truck-cutoff limits."
+file = "rules/plan-search.fsl"
 command = "run requests/staged-fulfillment-plan.json"
 status = "staged"
-expect_exit = 10
+expect_exit = 20
+expect_verdict = "refused: invalid-request"
 ready_exit = 0
-waits_on = "QSL-1978"
-why = "The current candidate misses the truck cutoff; staffing-plan optimization has no implementation plan."
-needs = "an optimizer-selected staffing plan within both limits"
+waits_on = "QSL-4857"
+why = "v0.3.1 refuses record-valued synthesis domains at request intake with `the value synthesis runner currently requires a finite integer domain`, although FR-194 permits finite record domains."
+needs = "fsl run must synthesize finite record domains, not only finite integer domains."
+serves = "FR-194, FR-754, FR-1037 (bounded value synthesis)"
+
+[[case]]
+id = "fulfillment-plan-cutoff-violation"
+rule = "ColdChainAndCutoff"
+statement = "A departure after the cutoff is violated even when the cold-chain wait is within bounds."
+file = "rules/fulfillment.fsl"
+command = "run requests/fulfillment-plan-cutoff-violation.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"

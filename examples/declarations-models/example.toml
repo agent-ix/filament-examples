@@ -1002,7 +1002,7 @@ expect_verdict = "refused: invalid_package conflicting-definition"
 
 [[case]]
 id = "qsl-2755-domain-clause-model-admitted"
-statement = "A hand-authored package carries namespace, invariant, operation pre/postcondition, and state-machine guard clauses; current intake refuses this model shape before binding the clauses, so the expected ready result is a checked package."
+statement = "A hand-authored package uses FR-470's filament-language domain clauses on namespace, invariant, operation pre/postcondition, and state-machine guard rows; v0.3.1 refuses the package schema before clause binding."
 file = "rules/qsl-2755-domain-clause-model-admitted.fsl"
 command = "compile requests/qsl-2755-domain-clause-model-admitted.json"
 status = "staged"
@@ -1010,8 +1010,8 @@ expect_exit = 20
 expect_verdict = "refused: invalid_model_binding malformed-declaration"
 ready_exit = 0
 waits_on = "QSL-2755"
-why = "The current semantic-ir schema rejects members on a namespace construct before FSL can bind the domain-carried clauses."
-needs = "The model intake path must admit namespace-owned members and their clauses so FR-470 AC-1..10 can reach clause binding."
+why = "The corrected fixture uses language filament, but v0.3.1's Semantic IR schema rejects members on namespace constructs before FSL can bind the FR-470 clauses."
+needs = "The model intake path must admit the namespace-owned members and clauses required by FR-470 AC-1..10."
 
 [[case]]
 id = "qsl-2755-imported-dimensions-admitted"
@@ -1051,7 +1051,7 @@ expect_verdict = "refused: missing_declaration missing-name"
 
 [[case]]
 id = "qsl-2755-payload-variant-staged"
-statement = "A hand-authored payload-bearing variant reaches model intake; the current checker lacks a type-environment entry for its payload case, and the ready result is a checked package."
+statement = "A valid Text-payload variant is selected as PaymentMethod::Card(\"card\"); v0.3.1 refuses because the package type environment has no representation for that payload case."
 file = "rules/qsl-2755-payload-variant-staged.fsl"
 command = "compile requests/qsl-2755-payload-variant-staged.json"
 status = "staged"
@@ -1059,8 +1059,8 @@ expect_exit = 21
 expect_verdict = "unsupported: unknown_required_feature"
 ready_exit = 0
 waits_on = "QSL-2755"
-why = "The current model checker reports unknown_required_feature for the payload-bearing model variant."
-needs = "Model intake and the type environment must carry payload-bearing variant cases through checking."
+why = "The fixture carries Card's resolving Text payload and the source uses the matching payload form, but v0.3.1 returns unknown_required_feature because that case has no type-environment entry."
+needs = "The accepted model-variant payload form must retain a type-environment entry through package checking, as FR-154-AC-11 requires."
 
 [[case]]
 id = "qsl-2755-dimension-distinct-refused"

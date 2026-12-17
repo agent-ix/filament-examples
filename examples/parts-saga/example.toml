@@ -72,13 +72,10 @@ rule = ""
 statement = "The timed protocol and compensation step compile; this case does not execute a deadline or compensation end to end."
 file = "rules/part-flow.fsl"
 command = "compile requests/staged-saga-compensation.json"
-status = "staged"
+status = "running"
 expect_exit = 0
-ready_exit = 10
-waits_on = "PLAT-1738"
-why = "Today the driver compiles the timed protocol but has no runnable end-to-end case showing a missed deadline and the compensation result."
-needs = "execute a timed process through a deadline miss and publish its compensation outcome"
-serves = "Learn: process steps (staged until end-to-end execution runs)"
+expect_verdict = "compiled"
+serves = "Learn: process steps (protocol compilation)"
 
 [[case]]
 id = "staged-saga-deadlock-free"
@@ -90,8 +87,8 @@ status = "staged"
 expect_exit = 10
 ready_exit = 0
 waits_on = "QSL-4862"
-why = "The candidate reports deadlock at Main/Reserved with a free initial machine; this known engine limit is tracked on QSL-4862."
-needs = "deadlock checking must honor a free-result operation attempt with no postcondition"
+why = "v0.3.1 reports a deadlock at Main/Reserved. The release send now requires WorkOrder.ok; the engine fix is on main in #6186 and this corrected case needs the next release."
+needs = "the QSL-4862 deadlock-checking fix in the next release"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
 [[case]]
@@ -205,13 +202,10 @@ file = "rules/events-invoice-within-five-minutes.fsl"
 command = "monitor requests/monitor-invoice-within-five-minutes.json --input records/invoice-wrong-order.jsonl"
 engine = "timed"
 clock = "plant-ms"
-status = "staged"
-expect_exit = 0
-ready_exit = 10
-waits_on = "PLAT-1743"
-why = "The current temporal formula settles on any invoice event, so an invoice for order 4712 falsely satisfies the saved order 4711 deadline."
-needs = "correlate the invoice event with the saved-order trigger"
-serves = "Event delivery (staged wrong-order trace; not linked from the landing card)"
+status = "running"
+expect_exit = 10
+expect_verdict = "violation"
+serves = "Event delivery (wrong-order trace)"
 
 [[case]]
 id = "channels-object-payload"

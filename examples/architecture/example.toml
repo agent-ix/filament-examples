@@ -220,16 +220,24 @@ serves = "Learn L4"
 [[case]]
 id = "staged-deploy-bounded"
 rule = ""
-statement = "Across the whole plan (five steps), the service never drops below its minimum."
+statement = "Across the whole plan (five model steps), the service never drops below its minimum."
 file = "rules/staged-deploy-temporal.fsl"
 command = "compile requests/staged-deploy-bounded.json"
-status = "staged"
-expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-2240"
-why = "clock events over a model subject; the clock of a model claim is model-steps or model-time"
-needs = "clock selection for counted windows"
+status = "running"
+expect_exit = 0
+expect_verdict = "compiled"
 serves = "Learn L4 (bounded windows)"
+
+[[case]]
+id = "staged-deploy-invalid-clock"
+rule = ""
+statement = "A model-subject timed clause using the event clock is refused because model claims use model-steps or model-time."
+file = "rules/staged-deploy-temporal-invalid-clock.fsl"
+command = "compile requests/staged-deploy-bounded-invalid-clock.json"
+status = "running"
+expect_exit = 21
+expect_verdict = "unsupported: unsupported_construct"
+serves = "Learn L4 (clock selection refusal)"
 
 [[case]]
 id = "staged-availability"

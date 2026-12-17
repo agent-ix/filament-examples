@@ -16,20 +16,19 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Cases
 
-- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; `generate` settles it unsupported with exit 21 and generates no artifact until QSL-4203 is fixed.
+- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; the v0.3.1 `generate` case remains staged because it settles unsupported with exit 21 and generates no artifact (QSL-4859).
 - `hybrid-*` analyze a radio that harvests, transmits and idles in a six-second cycle. The bounds that hold pass in `hybrid-at-most-eight` and `hybrid-at-least-two`; `hybrid-below-eight` and `hybrid-above-two` refute their bounds, and `hybrid-reach-point-inconclusive` stays inconclusive where the flowpipe cannot prove the equality. `hybrid-rate-one-refused` and `hybrid-initial-mode-missing` show admission refusals; `hybrid-rate-expression-admitted` shows that a rate written `2 - 1` is admitted and proved. The rover's `hybrid-systems-radio-below-capacity` and `hybrid-systems-radio-exceeds-six` provide a second passing/refuted pair.
 - `timed-*` analyze a rover that brakes and halts in 50 to 100 ms each. The deadline is tested at 199, 200 and 201 ms, and the earliest stop at 99 and 150 ms. Two additional cases show unbounded `[0 ms, *]` safety windows: stopped rovers stay in SafeStop, while the claim that the rover never stops is refuted at the halt transition. The event-position false-extension profile refuses a lower-bounded open interval in `claims::refusal-lower-only-under-bounded`.
 - `clock-collection-declaration-compiles` shows a bounded sequence of timer records whose `Clock` members are clock places. This complements `declarations-models`' existing FR-154-AC-26/27 coverage of clock field multiplicities and sequence/map item forms.
 - `probability-*` analyze a fair coin that starts as tails. Each bound is tested on both sides of the exact value 1/2 and 3/4, with `>=` and `<=`; the atom and always claims now settle exact outcomes. One case shows that a strict `>` has no spelling.
 - `schedulability-*` state two task sets and a response bound with their exact boundaries (task a has priority 1 and task b priority 2; a smaller value is a higher priority, FR-419, so a responds in its own 5 ms).
 - `deadlock-*` declare a tank that fills and cannot drain, with and without a `terminal` declaration, and ask for its deadlock-freedom item explicitly beside one authored temporal clause. Two more show that `terminal any` adds no deadlock item and that one is derived beside an authored claim.
-- `refinement-*`, `hyperproperty-*` run a refinement whose strong abstract fairness is refuted and a copy-swap hyperproperty over the tank; `composition-*`, `planning-*` and `synthesis-*` are staged.
+- `refinement-*`, `hyperproperty-*` run a refinement whose strong abstract fairness is refuted and a copy-swap hyperproperty over the tank; `composition-tank-bounds` proves the composed tank guarantees; `planning-tank-goal` and `synthesis-tank-controller` both use `fsl run` plan synthesis to find the three fills.
 - `simulation-*` enumerate and sample traces of a tank and check the request members of a simulation item.
 
 ## Staged
 
-- `verb-generate-hybrid-at-most-eight` waits on QSL-4203 (contract lowering marks a temporal clause unsupported, so generate settles unsupported, exit 21).
-- `composition-tank-bounds` waits on QSL-2739 (composition unsupported), `planning-tank-goal` and `synthesis-tank-controller` wait on QSL-1978 (the planning and synthesis item kinds are refused).
+- `verb-generate-hybrid-at-most-eight` waits on the QSL-4859 fix now on main (#6180); v0.3.1 still settles unsupported, exit 21, until the next release.
 
 ## Coverage
 
@@ -56,8 +55,8 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 | FR-366-AC-4 one derived item | `deadlock-derived-item-beside-temporal` |
 | FR-375 to FR-380 refinement liveness, strong abstract fairness | `refinement-strong-fairness-refuted` |
 | FR-191, FR-395 hyperproperty | `hyperproperty-same-steps-same-level` |
-| FR-348, FR-489 composition | `composition-tank-bounds` (staged) |
-| FR-194, FR-800 to FR-810 synthesis and planning | `synthesis-tank-controller`, `planning-tank-goal` (staged) |
+| FR-348, FR-489 composition | `composition-tank-bounds` |
+| FR-194, FR-800 to FR-810 synthesis and planning | `synthesis-tank-controller`, `planning-tank-goal` |
 | FR-366-AC-6 two terminal declarations | `deadlock-two-terminals-refused` |
 | FR-181, FR-520 simulation items | `simulation-*` |
 

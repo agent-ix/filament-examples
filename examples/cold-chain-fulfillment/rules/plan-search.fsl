@@ -1,0 +1,16 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.value.complete/v1";
+
+record Shipment {
+  coldWaitMinutes: Int[0, 1440];
+  maximumColdWaitMinutes: Int[0, 1440];
+  truckDepartureMinute: Int[0, 1440];
+  truckCutoffMinute: Int[0, 1440];
+}
+
+synthesis FulfillmentPlan using v grammar Shipment domain Shipment
+  minimize FulfillmentPlan.truckDepartureMinute
+  satisfies {
+    FulfillmentPlan.coldWaitMinutes <= FulfillmentPlan.maximumColdWaitMinutes
+      and FulfillmentPlan.truckDepartureMinute <= FulfillmentPlan.truckCutoffMinute
+  };
