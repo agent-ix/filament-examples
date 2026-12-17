@@ -52,10 +52,10 @@ JS
 
 ## Check a missed truck cutoff
 
-The staged staffing candidate departs after the truck cutoff. Its manifest records this result until a planner can select a compliant plan.
+The preserved adverse shipment waits 18 minutes within its 20-minute limit, but departs at minute 650 after the truck cutoff at minute 600.
 
-```bash step=staged-fulfillment-plan expect-exit=10
-"$FSL" run requests/staged-fulfillment-plan.json --format json | tee fulfillment-cutoff-result.json
+```bash step=fulfillment-plan-cutoff-violation expect-exit=10
+"$FSL" run requests/fulfillment-plan-cutoff-violation.json --format json | tee fulfillment-cutoff-result.json
 ```
 
 ```bash step=assert-fulfillment-cutoff
@@ -64,6 +64,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const result = JSON.parse(readFileSync('fulfillment-cutoff-result.json', 'utf8'));
 assert.equal(result.category, 'violation');
+assert.equal(result.items[0].clause, 'ColdChainAndCutoff');
 assert.equal(result.items[0].result, 'refuted');
 JS
 ```

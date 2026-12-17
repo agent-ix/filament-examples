@@ -34,10 +34,10 @@ JS
 
 ## Check a job that overlaps maintenance
 
-This independent job runs from hour 11 to 13 during a maintenance window from hour 10 to 12.
+The preserved adverse job runs from hour 9 to 11, overlapping a maintenance window from hour 10 to 12.
 
-```bash step=maintenance-overlap expect-exit=10
-"$FSL" run requests/maintenance-overlap.json --format json | tee maintenance-overlap-result.json
+```bash step=maintenance-overlap-violation expect-exit=10
+"$FSL" run requests/maintenance-overlap-violation.json --format json | tee maintenance-overlap-result.json
 ```
 
 ```bash step=assert-maintenance-overlap
@@ -50,23 +50,3 @@ assert.equal(result.items[0].clause, 'RespectsMaintenance');
 assert.equal(result.items[0].result, 'refuted');
 JS
 ```
-
-## Check the staged schedule candidate
-
-The staged candidate is scheduled from hour 9 to hour 11. Maintenance starts at hour 10.
-
-```bash step=staged-maintenance-schedule expect-exit=10
-"$FSL" run requests/staged-maintenance-schedule.json --format json | tee maintenance-overlap-result.json
-```
-
-```bash step=assert-staged-maintenance
-node --input-type=module <<'JS'
-import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-const result = JSON.parse(readFileSync('maintenance-overlap-result.json', 'utf8'));
-assert.equal(result.category, 'violation');
-assert.equal(result.items[0].result, 'refuted');
-JS
-```
-
-The staged manifest records this candidate until an optimizer can select a schedule that avoids maintenance.

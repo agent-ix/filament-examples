@@ -23,13 +23,12 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 - `probability-*` analyze a fair coin that starts as tails. Each bound is tested on both sides of the exact value 1/2 and 3/4, with `>=` and `<=`; the atom and always claims now settle exact outcomes. One case shows that a strict `>` has no spelling.
 - `schedulability-*` state two task sets and a response bound with their exact boundaries (task a has priority 1 and task b priority 2; a smaller value is a higher priority, FR-419, so a responds in its own 5 ms).
 - `deadlock-*` declare a tank that fills and cannot drain, with and without a `terminal` declaration, and ask for its deadlock-freedom item explicitly beside one authored temporal clause. Two more show that `terminal any` adds no deadlock item and that one is derived beside an authored claim.
-- `refinement-*`, `hyperproperty-*` run a refinement whose strong abstract fairness is refuted and a copy-swap hyperproperty over the tank; `planning-tank-goal` and `synthesis-tank-controller` both use `fsl run` plan synthesis to find the three fills.
+- `refinement-*`, `hyperproperty-*` run a refinement whose strong abstract fairness is refuted and a copy-swap hyperproperty over the tank; `composition-tank-bounds` proves the composed tank guarantees; `planning-tank-goal` and `synthesis-tank-controller` both use `fsl run` plan synthesis to find the three fills.
 - `simulation-*` enumerate and sample traces of a tank and check the request members of a simulation item.
 
 ## Staged
 
 - `verb-generate-hybrid-at-most-eight` waits on the QSL-4859 fix now on main (#6180); v0.3.1 still settles unsupported, exit 21, until the next release.
-- `composition-tank-bounds` waits on QSL-2739 (composition unsupported).
 
 ## Coverage
 
@@ -56,7 +55,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 | FR-366-AC-4 one derived item | `deadlock-derived-item-beside-temporal` |
 | FR-375 to FR-380 refinement liveness, strong abstract fairness | `refinement-strong-fairness-refuted` |
 | FR-191, FR-395 hyperproperty | `hyperproperty-same-steps-same-level` |
-| FR-348, FR-489 composition | `composition-tank-bounds` (staged) |
+| FR-348, FR-489 composition | `composition-tank-bounds` |
 | FR-194, FR-800 to FR-810 synthesis and planning | `synthesis-tank-controller`, `planning-tank-goal` |
 | FR-366-AC-6 two terminal declarations | `deadlock-two-terminals-refused` |
 | FR-181, FR-520 simulation items | `simulation-*` |
