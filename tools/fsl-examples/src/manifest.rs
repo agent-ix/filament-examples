@@ -244,6 +244,9 @@ pub fn promote_text(text: &str, id: &str, verdict: &str) -> Result<String> {
         .iter()
         .find_map(|l| l.strip_prefix("ready_exit = "))
         .ok_or_else(|| Error::new(ErrorCode::Usage, format!("case {id} has no ready_exit")))?;
+    let has_expect_verdict = block
+        .iter()
+        .any(|line| line.starts_with("expect_verdict = "));
     let mut out: Vec<String> = Vec::with_capacity(block.len() + 1);
     for line in block {
         let dropped = ["ready_exit = ", "waits_on = ", "why = ", "needs = "]
@@ -256,6 +259,10 @@ pub fn promote_text(text: &str, id: &str, verdict: &str) -> Result<String> {
             out.push("status = \"running\"".to_owned());
         } else if line.starts_with("expect_exit = ") {
             out.push(format!("expect_exit = {ready}"));
+            if !has_expect_verdict {
+                out.push(format!("expect_verdict = {}", json_string(verdict)));
+            }
+        } else if line.starts_with("expect_verdict = ") {
             out.push(format!("expect_verdict = {}", json_string(verdict)));
         } else {
             out.push((*line).to_owned());

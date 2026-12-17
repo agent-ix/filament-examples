@@ -1,10 +1,59 @@
 {
-  "category": "refusal",
-  "last_stage": null,
-  "result": null,
-  "first_diagnostic": {
-    "code": "invalid-request",
-    "cause": null
-  },
-  "items": []
+  "synthesis_outcome": {
+    "declaration": "BatteryPlanSearch",
+    "status": "candidate",
+    "objective": {
+      "direction": "minimize",
+      "expression": "BatteryPlanSearch . chargePower",
+      "value": {
+        "type": "integer",
+        "value": "0"
+      }
+    },
+    "candidate": {
+      "fields": [
+        {
+          "name": "stateOfCharge",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "minimumStateOfCharge",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "chargePower",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "previousChargePower",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        },
+        {
+          "name": "rampLimit",
+          "value": {
+            "type": "integer",
+            "value": "0"
+          }
+        }
+      ],
+      "name": "{\"node\":\"BatteryPlan\",\"package\":\"example:site-battery/plan-search\"}",
+      "type": "record"
+    },
+    "check": "validated",
+    "counterexample": null,
+    "cause": null,
+    "optimal": true
+  }
 }

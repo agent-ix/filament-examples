@@ -24,7 +24,7 @@ The table lists each system with its number of running cases and staged cases.
 | [docs-captures](examples/docs-captures) | Language | 7 | 0 |
 | [docs-values](examples/docs-values) | Language | 15 | 0 |
 | [language-values](examples/language-values) | Language | 44 | 0 |
-| [engines](examples/engines) | Language | 58 | 1 |
+| [engines](examples/engines) | Language | 63 | 1 |
 | [shop](examples/shop) | Shop | 165 | 0 |
 | [architecture](examples/architecture) | Enterprise | 56 | 0 |
 | [parts-saga](examples/parts-saga) | Distributed | 34 | 1 |
@@ -35,11 +35,11 @@ The table lists each system with its number of running cases and staged cases.
 | [plant](examples/plant) | Safety | 8 | 0 |
 | [library](examples/library) | Shop | 8 | 0 |
 | [robot-routes](examples/robot-routes) | Planning | 4 | 0 |
-| [cloud-bills](examples/cloud-bills) | Planning | 5 | 0 |
-| [cold-chain-fulfillment](examples/cold-chain-fulfillment) | Planning | 4 | 1 |
-| [production-schedule](examples/production-schedule) | Planning | 4 | 1 |
+| [cloud-bills](examples/cloud-bills) | Planning | 15 | 0 |
+| [cold-chain-fulfillment](examples/cold-chain-fulfillment) | Planning | 5 | 0 |
+| [production-schedule](examples/production-schedule) | Planning | 5 | 0 |
+| [site-battery](examples/site-battery) | Planning | 6 | 0 |
 | [real-rust-next](examples/real-rust-next) | Language | 0 | 2 |
-| [site-battery](examples/site-battery) | Planning | 5 | 1 |
 | [domain-units](examples/domain-units) | Language | 11 | 0 |
 | [spec-documents](examples/spec-documents) | Language | 5 | 0 |
 
