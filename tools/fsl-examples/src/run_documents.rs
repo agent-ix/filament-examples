@@ -12,6 +12,8 @@ use serde_json::{Value, json};
 pub const PLAN_FORMAT: &str = "filament.verification-plan-outcome/v1";
 /// The schema id of a multi-item run result.
 pub const ITEMS_FORMAT: &str = "native-run-items/1";
+/// The schema id of a finite-value synthesis outcome.
+pub const SYNTHESIS_FORMAT: &str = "filament.synthesis-outcome/v1";
 
 #[derive(Deserialize)]
 struct PlanEnvelope {
@@ -177,24 +179,42 @@ pub fn replay_structure(stdout: &str) -> Option<Value> {
 pub fn synthesis_structure(stdout: &str) -> Option<Value> {
     let document = serde_json::from_str::<Value>(stdout).ok()?;
     let synthesis = document.get("synthesis")?.as_object()?;
-    if synthesis.get("format")?.as_str()? != "filament.plan-outcome/v1" {
-        return None;
+    match synthesis.get("format")?.as_str()? {
+        "filament.plan-outcome/v1" => {
+            let mut projected = serde_json::Map::new();
+            for key in [
+                "declaration",
+                "status",
+                "objective",
+                "plan",
+                "replay",
+                "certification",
+                "certificate",
+                "cause",
+                "bound",
+            ] {
+                projected.insert(key.to_owned(), synthesis.get(key)?.clone());
+            }
+            Some(json!({"synthesis_outcome": projected}))
+        }
+        SYNTHESIS_FORMAT => {
+            let mut projected = serde_json::Map::new();
+            for key in [
+                "declaration",
+                "status",
+                "objective",
+                "candidate",
+                "check",
+                "counterexample",
+                "cause",
+                "optimal",
+            ] {
+                projected.insert(key.to_owned(), synthesis.get(key)?.clone());
+            }
+            Some(json!({"synthesis_outcome": projected}))
+        }
+        _ => None,
     }
-    let mut projected = serde_json::Map::new();
-    for key in [
-        "declaration",
-        "status",
-        "objective",
-        "plan",
-        "replay",
-        "certification",
-        "certificate",
-        "cause",
-        "bound",
-    ] {
-        projected.insert(key.to_owned(), synthesis.get(key)?.clone());
-    }
-    Some(json!({"synthesis_outcome": projected}))
 }
 
 /// The one-line verdict of a plan, multi-item or replay record, `None` for any other structure.
