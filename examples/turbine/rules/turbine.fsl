@@ -1,0 +1,9 @@
+language "ix:native" edition "1-draft";
+profile v = "filament.model.complete/v1";
+model Farm = "example/turbine";
+
+// FR-001-AC-1: the turbine must engage the brake at 18 RPM or higher.
+invariant BrakeAt18 using v on Farm::Turbine at current {
+  self.rpm >= 18
+    implies self.braking
+}

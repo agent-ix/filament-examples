@@ -1,0 +1,35 @@
+{
+  "format": "filament.state.snapshot/v1",
+  "identity": {
+    "authority": "example",
+    "identity": "ix://example/turbine/data/at-19"
+  },
+  "model": {
+    "identity": "example/turbine"
+  },
+  "observation": "current",
+  "anchor": {
+    "kind": "handler",
+    "name": "validate"
+  },
+  "populations": [
+    {
+      "population": "ix://example/turbine/turbines",
+      "complete": true,
+      "objects": [
+        {
+          "key": "t1",
+          "type": "ix://example/turbine/Turbine",
+          "fields": {
+            "rpm": {
+              "integer": "19"
+            },
+            "braking": {
+              "boolean": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

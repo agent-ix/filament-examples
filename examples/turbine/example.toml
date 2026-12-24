@@ -1,0 +1,44 @@
+# Wind turbine: the brake engages at 18 RPM or above
+name = "turbine"
+summary = "A wind turbine controller that engages the rotor brake at 18 RPM or above, with the requirement, the hazard and the test that go with the rule. Illustrative only."
+model = "model/turbine.semantic-ir.json"
+
+[[case]]
+id = "at-17"
+rule = "BrakeAt18"
+statement = "At 18 RPM or above, the brake is engaged."
+file = "rules/turbine.fsl"
+command = "run requests/at-17.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "at-18"
+rule = "BrakeAt18"
+statement = "At 18 RPM or above, the brake is engaged."
+file = "rules/turbine.fsl"
+command = "run requests/at-18.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "at-19"
+rule = "BrakeAt18"
+statement = "At 18 RPM or above, the brake is engaged."
+file = "rules/turbine.fsl"
+command = "run requests/at-19.json"
+status = "running"
+expect_exit = 0
+expect_verdict = "holds"
+
+[[case]]
+id = "at-18-brake-off"
+rule = "BrakeAt18"
+statement = "At 18 RPM or above, the brake is engaged."
+file = "rules/turbine.fsl"
+command = "run requests/at-18-brake-off.json"
+status = "running"
+expect_exit = 10
+expect_verdict = "violated"
