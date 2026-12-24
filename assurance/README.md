@@ -29,3 +29,9 @@ make assurance-test
 ```
 
 The run needs Node.js 22.18 or later, npm, git, and network access to npmjs.org and github.com. It installs `quire`, `quoin` and the spec modules into a new temporary home folder. Record the outputs again with `make assurance-record`.
+
+## Go
+
+[go-project](go-project) is the same refund rule in Go: `refund.go` names the criteria it implements with `//ix:implements`, and `refund_test.go` the ones its tests verify with `ixtrace.Verifies`. `testdata/refund_broken.go` is a change that breaks the rule.
+
+[go-steps.md](go-steps.md) validates the requirements, runs the tests through [ix-trace-go](https://github.com/agent-ix/ix-trace-go), records a failing run that binds nothing and then a passing run that binds both criteria. Run the steps with `make go-assurance-test`, which compares them with [go-expected](go-expected), and record the outputs with `make go-assurance-record`. They also need Go 1.25 or later.

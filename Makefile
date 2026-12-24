@@ -63,7 +63,7 @@ tutorial-control-loop-timing-drift:
 turbine-test:
 	@$(MAKE) -C examples/turbine test
 
-.PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
+.PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record go-assurance-test go-assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
 check:
 	@$(RUN) check
 staged:
@@ -149,6 +149,17 @@ assurance-test:
 # Record the outputs of the Assurance steps again.
 assurance-record:
 	$(ASSURANCE_ENV) $(ASSURANCE_RUN) --record
+
+# Run the Go version of the Assurance steps (assurance/go-steps.md) against a fresh copy of
+# assurance/go-project and compare with assurance/go-expected. Also needs Go 1.25 or later. The Go
+# module cache is in the temporary HOME, writable so that it can be removed.
+GO_ASSURANCE_RUN = $(NODE) tools/steps.mjs run assurance/go-steps.md --host --copy assurance/go-project --expected assurance/go-expected
+go-assurance-test:
+	$(ASSURANCE_ENV) export GOFLAGS=-modcacherw && $(GO_ASSURANCE_RUN)
+
+# Record the outputs of the Go steps again.
+go-assurance-record:
+	$(ASSURANCE_ENV) export GOFLAGS=-modcacherw && $(GO_ASSURANCE_RUN) --record
 
 # Run the Quire steps (quire-first-document/steps.md) on this machine against a fresh copy of
 # quire-first-document/project and compare each step's output with quire-first-document/expected.

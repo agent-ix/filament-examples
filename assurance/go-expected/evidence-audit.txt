@@ -1,0 +1,4 @@
+[not-evaluated] mocked-confirmation: FR-001-AC-1: no current mock inspection exists for SUITE-001. Run quoin evidence inspect-mocks for each suite.
+[not-evaluated] mocked-confirmation: FR-001-AC-2: no current mock inspection exists for SUITE-001. Run quoin evidence inspect-mocks for each suite.
+
+0 finding(s), 2 check(s) not evaluated, 0 healthy

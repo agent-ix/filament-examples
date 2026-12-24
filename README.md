@@ -50,7 +50,7 @@ The table lists each system with its number of running cases and staged cases.
 
 [quire-first-document](quire-first-document/README.md) is a small Node.js project with a user story, a requirement, code and tests, checked with `quire`. The Quire documentation builds its "Get started" tutorial and how-tos from it.
 
-[assurance](assurance/README.md) is a small shop service whose refund rule is written as requirements, tested with `node --test`, and backed by test runs, a change record and a measurement recorded with Quoin. The Assurance documentation builds its guides from it.
+[assurance](assurance/README.md) is a small shop service whose refund rule is written as requirements, tested with `node --test`, and backed by test runs, a change record and a measurement recorded with Quoin. The Assurance documentation builds its guides from it. [assurance/go-steps.md](assurance/go-steps.md) is its Go version: a tagged test, the run, its recording and a failing run that binds nothing.
 
 [verification/tl-examples](verification/tl-examples/steps.md) is a small Rust project that uses the four temporal logic crates (tl-syntax, tl-parse, tl-rewrite and tl-mltl): it builds a formula, parses text, rewrites a formula, evaluates it on a trace and runs the whole chain. The temporal logic pages of the Verification documentation draw their programs and output from it.
 
