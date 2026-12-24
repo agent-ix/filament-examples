@@ -1,0 +1,215 @@
+{
+  "contractVersion": "2.0.0",
+  "canonicalization": {
+    "algorithm": "rfc8785-v1"
+  },
+  "source": {
+    "identity": "ix://example/turbine/spec",
+    "version": "1.0.0",
+    "dialect": "spec-bundle"
+  },
+  "package": {
+    "identity": "example/turbine",
+    "version": "1.0.0",
+    "mappingVersions": [],
+    "profileVersions": []
+  },
+  "occurrences": [],
+  "extensions": [],
+  "constructs": [
+    {
+      "kind": {
+        "module": "example/turbine",
+        "name": "object_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.object-type/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/turbine",
+        "name": "population"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.population/v1"
+      }
+    },
+    {
+      "kind": {
+        "module": "example/turbine",
+        "name": "value_type"
+      },
+      "moduleVersion": "1.0.0",
+      "construct": {
+        "identity": "none",
+        "shape": "record",
+        "members": {},
+        "meaning": "filament.meaning.model.value-type/v1"
+      }
+    }
+  ],
+  "types": [
+    {
+      "identity": "ix://example/turbine/Rpm",
+      "displayName": "Rpm",
+      "kind": {
+        "module": "example/turbine",
+        "name": "value_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/turbine/Rpm",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/turbine/Rpm"
+          ]
+        }
+      },
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "scalar": "integer",
+      "constraints": [
+        {
+          "identity": "ix://example/turbine/Rpm/constraints/min",
+          "keyword": "min",
+          "operands": {
+            "value": "0"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.min",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/turbine/Rpm",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/turbine/Rpm"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/turbine/Rpm/constraints/max",
+          "keyword": "max",
+          "operands": {
+            "value": "65535"
+          },
+          "appliesTo": "ix://filament/native/Integer",
+          "diagnosticCode": "bound.max",
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/turbine/Rpm",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/turbine/Rpm"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identity": "ix://example/turbine/Turbine",
+      "displayName": "Turbine",
+      "kind": {
+        "module": "example/turbine",
+        "name": "object_type"
+      },
+      "roles": [],
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/turbine/Turbine",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/turbine/Turbine"
+          ]
+        }
+      },
+      "constraints": [],
+      "extensions": [],
+      "unknownPolicy": "reject",
+      "supertypes": [],
+      "fields": [
+        {
+          "identity": "ix://example/turbine/Turbine/rpm",
+          "name": "rpm",
+          "typeRef": "ix://example/turbine/Rpm",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/turbine/Turbine/rpm",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/turbine/Turbine/rpm"
+              ]
+            }
+          }
+        },
+        {
+          "identity": "ix://example/turbine/Turbine/braking",
+          "name": "braking",
+          "typeRef": "ix://filament/native/Boolean",
+          "presence": "required",
+          "nullable": false,
+          "defaultKind": "none",
+          "multiplicity": {
+            "lower": 1,
+            "upper": 1,
+            "ordered": false,
+            "unique": true
+          },
+          "origin": {
+            "generated": {
+              "generatorIdentity": "ix://example/turbine/Turbine/braking",
+              "generatorVersion": "1.0.0",
+              "inputIdentities": [
+                "ix://example/turbine/Turbine/braking"
+              ]
+            }
+          }
+        }
+      ],
+      "operations": []
+    }
+  ],
+  "populations": [
+    {
+      "identity": "ix://example/turbine/turbines",
+      "displayName": "turbines",
+      "kind": {
+        "module": "example/turbine",
+        "name": "population"
+      },
+      "members": [
+        "ix://example/turbine/Turbine"
+      ],
+      "extent": "closed",
+      "origin": {
+        "generated": {
+          "generatorIdentity": "ix://example/turbine/turbines",
+          "generatorVersion": "1.0.0",
+          "inputIdentities": [
+            "ix://example/turbine/turbines"
+          ]
+        }
+      }
+    }
+  ]
+}

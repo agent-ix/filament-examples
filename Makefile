@@ -59,6 +59,10 @@ tutorial-probability-test:
 tutorial-control-loop-timing-drift:
 	@$(RUN) check examples/rover --case rover/safe-stop-ms-in-time --case rover/safe-stop-ms-late --case rover/safe-stop-ms-monitor-in-time --case rover/safe-stop-ms-monitor-late --case rover/staged-control-loop-schedulable --case rover/control-loop-overloaded
 
+.PHONY: turbine-test
+turbine-test:
+	@$(MAKE) -C examples/turbine test
+
 .PHONY: check staged record promote readme index models test runner-test install-test install-test-host assurance-test assurance-record quire-test quire-record tl-examples-test tl-examples-record quire-library-test quire-library-record quire-library-python-test quire-library-python-record foundations-examples-test foundations-examples-record contracts-examples-test contracts-examples-record
 check:
 	@$(RUN) check
@@ -86,6 +90,7 @@ models:
 	$(NODE) tools/model.mjs tools/models/architecture.mjs examples/architecture/model/architecture.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/parts.mjs examples/parts-saga/model/parts-saga.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/cell.mjs examples/cell/model/cell.semantic-ir.json
+	$(NODE) tools/model.mjs tools/models/turbine.mjs examples/turbine/model/turbine.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/cell-interlock.mjs examples/cell/model/cell-interlock.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/plant.mjs examples/plant/model/plant.semantic-ir.json
 	$(NODE) tools/model.mjs tools/models/plant-line.mjs examples/plant/model/plant-line.semantic-ir.json

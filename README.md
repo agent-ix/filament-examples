@@ -30,6 +30,7 @@ The table lists each system with its number of running cases and staged cases.
 | [parts-saga](examples/parts-saga) | Distributed | 34 | 1 |
 | [cell](examples/cell) | Safety | 15 | 0 |
 | [rover](examples/rover) | Safety | 89 | 1 |
+| [turbine](examples/turbine) | Safety | 4 | 0 |
 | [run-inputs](examples/run-inputs) | Language | 38 | 0 |
 | [lock](examples/lock) | Safety | 27 | 0 |
 | [plant](examples/plant) | Safety | 8 | 0 |

@@ -1,0 +1,70 @@
+{
+  "category": "success",
+  "last_stage": "S6a",
+  "result": null,
+  "first_diagnostic": null,
+  "items": [
+    {
+      "axes": {
+        "activation": "active",
+        "execution": "completed",
+        "settlement": "decisive-witness",
+        "truth": "true"
+      },
+      "category": "success",
+      "cause": null,
+      "clause": "BrakeAt18",
+      "request_index": 0,
+      "result": "tested",
+      "witness": {
+        "deciding_comparison": {
+          "node_id": "{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},\"rpm\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]}]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"literal\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"18\"]},\"filament.op.integer.ge\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+          "ordinal": 0,
+          "role": "expression"
+        },
+        "deciding_element": {
+          "kind": "boolean",
+          "value": false
+        },
+        "decision_path": [
+          {
+            "node_id": "{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},\"rpm\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]}]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"literal\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"18\"]},\"filament.op.integer.ge\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},\"braking\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.boolean.implies\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+            "ordinal": 0,
+            "role": "expression"
+          },
+          {
+            "node_id": "{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"expression\",\"deref\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"text\"]},\"self\",\"level\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"composite_type\",\"reference\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]}]},\"filament.op.model.deref\",\"deref\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]},\"rpm\",\"bare\",\"query\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"bounded_domain\",\"integer_range\",\"min\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",\"max\",\"65535\"]}]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"value\",\"literal\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"integer\"]},\"18\"]},\"filament.op.integer.ge\",\"binary\",{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:turbine/rules\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
+            "ordinal": 0,
+            "role": "expression"
+          }
+        ],
+        "operands": [
+          {
+            "decimal": "17",
+            "kind": "integer"
+          },
+          {
+            "decimal": "18",
+            "kind": "integer"
+          }
+        ],
+        "value_path": {
+          "kind": "runtime_value",
+          "root": {
+            "observation": {
+              "authority": "example",
+              "identity": "ix://example/turbine/data/at-17"
+            },
+            "subject": {
+              "object_identity": "t1",
+              "tag": "object",
+              "type": "[{\"node\":\"ix://example/turbine/Turbine\",\"package\":\"example/turbine\"}]",
+              "universe": "{\"ordinal\":0,\"package\":\"example/turbine\",\"path\":[\"model\",\"object_type\",\"ix://example/turbine/Turbine\"]}"
+            }
+          },
+          "steps": []
+        }
+      }
+    }
+  ]
+}

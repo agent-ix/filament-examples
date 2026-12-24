@@ -26405,6 +26405,86 @@
       "needs": null
     },
     {
+      "system": "turbine",
+      "case": "at-17",
+      "status": "running",
+      "rule": "BrakeAt18",
+      "statement": "At 18 RPM or above, the brake is engaged.",
+      "rule_file": "examples/turbine/rules/turbine.fsl",
+      "data_files": [
+        "examples/turbine/data/at-17.json"
+      ],
+      "request_file": "examples/turbine/requests/at-17.json",
+      "expected_file": "examples/turbine/expected/at-17.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "turbine",
+      "case": "at-18",
+      "status": "running",
+      "rule": "BrakeAt18",
+      "statement": "At 18 RPM or above, the brake is engaged.",
+      "rule_file": "examples/turbine/rules/turbine.fsl",
+      "data_files": [
+        "examples/turbine/data/at-18.json"
+      ],
+      "request_file": "examples/turbine/requests/at-18.json",
+      "expected_file": "examples/turbine/expected/at-18.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "turbine",
+      "case": "at-19",
+      "status": "running",
+      "rule": "BrakeAt18",
+      "statement": "At 18 RPM or above, the brake is engaged.",
+      "rule_file": "examples/turbine/rules/turbine.fsl",
+      "data_files": [
+        "examples/turbine/data/at-19.json"
+      ],
+      "request_file": "examples/turbine/requests/at-19.json",
+      "expected_file": "examples/turbine/expected/at-19.json",
+      "verdict": "holds",
+      "exit": 0,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
+      "system": "turbine",
+      "case": "at-18-brake-off",
+      "status": "running",
+      "rule": "BrakeAt18",
+      "statement": "At 18 RPM or above, the brake is engaged.",
+      "rule_file": "examples/turbine/rules/turbine.fsl",
+      "data_files": [
+        "examples/turbine/data/at-18-brake-off.json"
+      ],
+      "request_file": "examples/turbine/requests/at-18-brake-off.json",
+      "expected_file": "examples/turbine/expected/at-18-brake-off.json",
+      "verdict": "violated",
+      "exit": 10,
+      "ready_exit": null,
+      "engine": null,
+      "clock": null,
+      "waits_on": null,
+      "needs": null
+    },
+    {
       "system": "types-checking",
       "case": "decimal-literal-padded-member",
       "status": "running",
