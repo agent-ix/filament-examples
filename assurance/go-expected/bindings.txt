@@ -1,14 +1,30 @@
 {
   "bindings": [
     {
+      "files": {
+        "TestRefundUpToAmountPaidIsAccepted": [
+          "refund_test.go"
+        ]
+      },
       "obligation": "FR-001-AC-1",
+      "origins": {
+        "TestRefundUpToAmountPaidIsAccepted": "tagged"
+      },
       "suite": "SUITE-001",
       "symbols": [
         "TestRefundUpToAmountPaidIsAccepted"
       ]
     },
     {
+      "files": {
+        "TestRefundAboveAmountPaidIsRefused": [
+          "refund_test.go"
+        ]
+      },
       "obligation": "FR-001-AC-2",
+      "origins": {
+        "TestRefundAboveAmountPaidIsRefused": "tagged"
+      },
       "suite": "SUITE-001",
       "symbols": [
         "TestRefundAboveAmountPaidIsRefused"
