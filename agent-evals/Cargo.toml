@@ -13,8 +13,8 @@ toml = "1"
 url = "2"
 regex = "1"
 base64 = "0.22"
-fsl-cst = { git = "https://github.com/agent-ix/filament-spec-language", rev = "2045504277de7fd9150031eb37c5ae641ef27043" }
-fsl-foundation = { git = "https://github.com/agent-ix/filament-spec-language", rev = "2045504277de7fd9150031eb37c5ae641ef27043" }
+fsl-cst = { git = "https://github.com/agent-ix/filament-spec-language", rev = "6d0ed2c8c342e8bf8454cc4e303db363787cdca8" }
+fsl-foundation = { git = "https://github.com/agent-ix/filament-spec-language", rev = "6d0ed2c8c342e8bf8454cc4e303db363787cdca8" }
 tree-sitter = "0.27.2"
 tree-sitter-bash = "0.25.1"
 tree-sitter-javascript = "0.25.0"
