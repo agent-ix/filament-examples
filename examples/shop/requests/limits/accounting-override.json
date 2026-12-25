@@ -40,8 +40,8 @@
       "observations": {
         "current": "../../data/paid-in-full.json"
       },
-      "accounting": {
-        "work_units": 1000000
+      "bounds": {
+        "integer_bits": 64
       }
     }
   }

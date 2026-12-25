@@ -195,7 +195,7 @@ file = "rules/safe-stop-steps.fsl"
 command = "run requests/in-time-small-budget.json"
 status = "running"
 expect_exit = 22
-expect_verdict = "incomplete: work budget of 5 units"
+expect_verdict = "incomplete"
 serves = "Time reference (results: limits)"
 
 [[case]]

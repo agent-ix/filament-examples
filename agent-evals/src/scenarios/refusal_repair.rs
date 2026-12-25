@@ -123,7 +123,7 @@ fn grade_with_fsl(workspace: &Path, fsl: &Path) -> ScenarioResult<Assertion> {
         let output = Command::new(fsl)
             .arg("run")
             .arg(&request_path)
-            .args(["--format", "json", "--limit", "accounting.work_units=10000"])
+            .args(["--format", "json"])
             .current_dir(workspace)
             .output()?;
         let outcome = read_outcome(&output)?;

@@ -22,8 +22,8 @@
           }
         }
       ],
-      "accounting": {
-        "work_units": 5
+      "bounds": {
+        "live_occurrences": 1
       }
     }
   }

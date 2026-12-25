@@ -63,7 +63,7 @@ fn finite_synthesis_records_the_candidate_and_validation_result() {
             "optimal": true,
             "package": "example:fulfillment/plan-search",
             "explored": {"visited": 1, "work": 1},
-            "limits": {"synthesis.max_work": 10000},
+            "limits": {"synthesis.max_steps": 10000},
             "lineage": {"index": 0}
         }
     });

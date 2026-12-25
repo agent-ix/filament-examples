@@ -40,8 +40,8 @@
           }
         }
       ],
-      "accounting": {
-        "work_units": 3
+      "bounds": {
+        "integer_bits": 11
       }
     }
   }
