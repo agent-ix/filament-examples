@@ -54,7 +54,7 @@ docker build -f image/Dockerfile --build-arg FSL_SOURCE=source --build-arg FSL_R
 The release build checks the archive against the `SHA256SUMS.txt` file for the selected release. To select a different driver release, pass another `FSL_VERSION`:
 
 ```
-docker build -f image/Dockerfile --build-arg FSL_SOURCE=release --build-arg FSL_VERSION=0.3.0 -t filament-toolchain .
+docker build -f image/Dockerfile --build-arg FSL_SOURCE=release --build-arg FSL_VERSION=0.4.0 -t filament-toolchain .
 ```
 
 The source compile uses link-time optimization off and takes several minutes. The manual workflow [image.yml](../.github/workflows/image.yml) builds each platform on a native runner, runs `smoke.sh` on each build, and publishes one multi-platform tag for each tag in its `tags` input. The inputs `fsl_revision`, `fsl_version`, and `fsl_source` select the driver.

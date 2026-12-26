@@ -52,7 +52,7 @@ for verb in prove generate inspect render; do
       ' >/dev/null || { echo "fsl inspect returned an unexpected response"; exit 1; }
       ;;
     render)
-      [ "$result" = 'unknown verb `render`; verbs are parse, format, check, compile, run, export, analyze, monitor, prove, replay, generate, inspect; run `fsl --help` for usage' ] || {
+      [ "$result" = 'unknown verb `render`; verbs are parse, format, check, compile, run, export, analyze, monitor, prove, replay, generate, inspect, version; run `fsl --help` for usage' ] || {
         echo "fsl render returned an unexpected unknown-verb response"
         exit 1
       }
