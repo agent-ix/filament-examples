@@ -33,16 +33,13 @@ serves = "FR-833-AC-1"
 [[case]]
 id = "verb-generate-hybrid-at-most-eight"
 rule = "AtMostEight"
-statement = "The generate verb reads a native-generate/1 request for a runtime-monitor of the radio claim charge <= 8, but contract lowering marks the temporal clause unsupported, so the item settles unsupported, no artifact is generated and the exit is 21."
+statement = "The runtime-monitor generator refuses the temporal window in the radio claim charge <= 8, names the unsupported construct at the claim and exits 21 without writing an artifact."
 file = "rules/hybrid.fsl"
 command = "generate requests/hybrid-generate-at-most-eight.json"
-status = "staged"
+status = "running"
 expect_exit = 21
-ready_exit = 0
-waits_on = "QSL-4859"
-why = "v0.4.0 settles the item unsupported because the code generator cannot lower claim AtMostEight for target runtime-monitor."
-needs = "the QSL-4859 hybrid contract-lowering fix in the next release"
-serves = "FR-834-AC-1"
+expect_verdict = "unsupported"
+serves = "FR-834-AC-31"
 
 [[case]]
 id = "verb-render-unknown"

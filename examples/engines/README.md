@@ -16,7 +16,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Cases
 
-- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; the `generate` case remains staged because it settles unsupported with exit 21 and generates no artifact.
+- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved. The runtime-monitor generator names the temporal window as unsupported, exits 21 and writes no artifact.
 - `hybrid-*` analyze a radio that harvests, transmits and idles in a six-second cycle. The bounds that hold pass in `hybrid-at-most-eight` and `hybrid-at-least-two`; `hybrid-below-eight` and `hybrid-above-two` refute their bounds, and `hybrid-reach-point-inconclusive` stays inconclusive where the flowpipe cannot prove the equality. `hybrid-rate-one-refused` and `hybrid-initial-mode-missing` show admission refusals; `hybrid-rate-expression-admitted` shows that a rate written `2 - 1` is admitted and proved. The rover's `hybrid-systems-radio-below-capacity` and `hybrid-systems-radio-exceeds-six` provide a second passing/refuted pair.
 - `timed-*` analyze a rover that brakes and halts in 50 to 100 ms each. The deadline is tested at 199, 200 and 201 ms, and the earliest stop at 99 and 150 ms. Two additional cases show unbounded `[0 ms, *]` safety windows: stopped rovers stay in SafeStop, while the claim that the rover never stops is refuted at the halt transition. The event-position false-extension profile refuses a lower-bounded open interval in `claims::refusal-lower-only-under-bounded`.
 - `clock-collection-declaration-compiles` shows a bounded sequence of timer records whose `Clock` members are clock places. This complements `declarations-models`' existing FR-154-AC-26/27 coverage of clock field multiplicities and sequence/map item forms.
@@ -26,16 +26,12 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 - `refinement-*`, `hyperproperty-*` run a refinement whose strong abstract fairness is refuted and a copy-swap hyperproperty over the tank; `composition-tank-bounds` proves the composed tank guarantees; `planning-tank-goal` and `synthesis-tank-controller` both use `fsl run` plan synthesis to find the three fills.
 - `simulation-*` enumerate and sample traces of a tank and check the request members of a simulation item.
 
-## Staged
-
-- `verb-generate-hybrid-at-most-eight` stays staged: v0.4.0 settles it unsupported, exit 21, because the code generator cannot lower claim `AtMostEight` for target `runtime-monitor`.
-
 ## Coverage
 
 | Criterion | Cases |
 | --- | --- |
 | FR-833-AC-1 a prove request settles a holding claim proved, exit 0 | `verb-prove-hybrid-at-most-eight` |
-| FR-834-AC-1 a generate request generates an artifact (staged: unsupported, exit 21) | `verb-generate-hybrid-at-most-eight` (staged) |
+| FR-834-AC-31 a temporal window is unsupported and produces no artifact | `verb-generate-hybrid-at-most-eight` |
 | driver FR-002-AC-33 / FSL FR-624-AC-7: `render` is an unknown verb and exits 20 | `verb-render-unknown` |
 | FR-301-AC-3 unknown options refuse | `verb-unknown-option` |
 | FR-301-AC-6 integer-division option | `verb-integer-division-*` |
