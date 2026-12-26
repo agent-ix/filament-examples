@@ -1,5 +1,5 @@
 {
-  "category": "incomplete",
+  "category": "success",
   "last_stage": "S6c",
   "result": null,
   "first_diagnostic": null,
@@ -18,39 +18,59 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.4.0"
+          "version": "0.4.1"
         }
       },
       "axes": {
         "activation": "active",
-        "execution": "failed",
-        "settlement": "unsettled",
-        "truth": null
+        "execution": "completed",
+        "settlement": "closed-scope",
+        "truth": "true"
       },
-      "category": "incomplete",
+      "category": "success",
+      "certificate": {
+        "accepted": true,
+        "checker": "en-1-closure",
+        "identity": {
+          "model": "example/parts",
+          "node_id": {
+            "ordinal": 0,
+            "package": "example:parts-saga/part-flow-untimed",
+            "path": [
+              "PartFlow",
+              {
+                "ordinal": 0,
+                "package": "example/parts",
+                "path": [
+                  "model",
+                  "object_type",
+                  "ix://example/parts/Job"
+                ]
+              }
+            ]
+          },
+          "ordinal": 0
+        }
+      },
       "claim_name": "PartFlow",
       "exploration": {
         "automaton_states": "1",
-        "states": "38",
-        "transitions": "47"
+        "states": "19928",
+        "transitions": "62397"
       },
       "record": {
         "backend": "en-1",
-        "cause": {
-          "bound": "268435456",
-          "counter": "268436396",
-          "field": "builder_bytes",
-          "kind": "limit-reached",
-          "limit": "builder_bytes",
-          "setting": "storage.builder_bytes",
-          "value": 268435456
+        "basis": {
+          "type": "exhaustive"
         },
+        "cause": null,
+        "certification": "certified",
         "memory_bound": {
           "bound": "max_messages",
           "reached": false,
           "value": 4
         },
-        "result": "incomplete",
+        "result": "proved",
         "settled_by": "result"
       },
       "request": {
