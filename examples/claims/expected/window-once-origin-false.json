@@ -40,7 +40,7 @@
         "results": [
           {
             "correspondence": null,
-            "input_identity": "sha256:680624068e96314b3842c5db980508e9f2c6d062213aa94f76615b782d14c9ca",
+            "input_identity": "sha256:ee027682448935bb5be58846b4b5994765cb083d271e16b84b1ca73e357b3af5",
             "key": {
               "clause": "{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"each\",\"trigger\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"e\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"1\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]},\"p\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.once\",\"steps:0..4\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
               "occurrence": {
@@ -51,18 +51,18 @@
               "trigger": null
             },
             "lineage": 0,
-            "result_identity": "sha256:11f14fa2e95f3e29910556fc01b3d4842f03f97fce070852d83976418aa75fd3",
+            "result_identity": "sha256:c878177654be5c4c1d0660c0b10c51080f0137513df066aa24e886c87cadba57",
             "superseded": []
           }
         ]
       },
-      "input_identity": "sha256:680624068e96314b3842c5db980508e9f2c6d062213aa94f76615b782d14c9ca",
+      "input_identity": "sha256:ee027682448935bb5be58846b4b5994765cb083d271e16b84b1ca73e357b3af5",
       "lineage": 0,
       "position": 0,
       "relation": "original",
       "request_index": 0,
       "result": "refuted",
-      "result_identity": "sha256:11f14fa2e95f3e29910556fc01b3d4842f03f97fce070852d83976418aa75fd3"
+      "result_identity": "sha256:c878177654be5c4c1d0660c0b10c51080f0137513df066aa24e886c87cadba57"
     }
   ]
 }

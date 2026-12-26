@@ -1,6 +1,7 @@
 //! Shared test helpers: the repository root, a stand-in driver and a scratch copy of the repository.
 
 use fsl_examples::outcome::Run;
+use fsl_examples::run_documents::SYNTHESIS_FORMAT;
 use fsl_examples::runner::{Driver, System, load_all, read_expected, read_messages};
 use fsl_examples::{Error, ErrorCode, Result};
 use serde_json::{Value, json};
@@ -65,6 +66,21 @@ fn plan_document(case: &str, plan: &Value) -> String {
     .to_string()
 }
 
+/// The synthesis document that `fsl run` prints for a recorded `synthesis_outcome`: a finite
+/// record synthesis has a candidate, an operation plan does not.
+fn synthesis_document(synthesis: &Value) -> String {
+    let format = if synthesis.get("candidate").is_some() {
+        SYNTHESIS_FORMAT
+    } else {
+        "filament.plan-outcome/v1"
+    };
+    let mut document = synthesis.clone();
+    if let Some(members) = document.as_object_mut() {
+        members.insert("format".to_owned(), Value::from(format));
+    }
+    json!({ "synthesis": document }).to_string()
+}
+
 /// The multi-item document that `fsl run` prints for a recorded `items_outcome`.
 #[allow(clippy::panic)]
 fn items_document(case: &str, items: &Value) -> String {
@@ -100,6 +116,9 @@ fn items_document(case: &str, items: &Value) -> String {
 pub fn outcome_document(case: &str, structure: &Value, messages: &str) -> String {
     if structure.get("outcome") == Some(&Value::Null) {
         return messages.to_owned();
+    }
+    if let Some(synthesis) = structure.get("synthesis_outcome") {
+        return synthesis_document(synthesis);
     }
     if let Some(plan) = structure.get("plan_outcome") {
         return plan_document(case, plan);

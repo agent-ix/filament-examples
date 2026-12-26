@@ -3,7 +3,7 @@ summary = "Analysis engines and CLI verbs: hybrid, timed, probability, schedulab
 
 [[case]]
 id = "request-replay-entry"
-statement = "The v0.3.1 replay request is refused because its function observation has no source-bound identity."
+statement = "The replay request is refused because its function observation has no source-bound identity."
 file = "rules/replay-entry.fsl"
 command = "replay requests/replay-entry.json"
 status = "running"
@@ -40,7 +40,7 @@ status = "staged"
 expect_exit = 21
 ready_exit = 0
 waits_on = "QSL-4859"
-why = "v0.3.1 settles the item unsupported because it cannot lower claim AtMostEight for target runtime-monitor. The fix is on main in QSL-4859 #6180; the example needs the next release."
+why = "v0.4.0 settles the item unsupported because the code generator cannot lower claim AtMostEight for target runtime-monitor."
 needs = "the QSL-4859 hybrid contract-lowering fix in the next release"
 serves = "FR-834-AC-1"
 

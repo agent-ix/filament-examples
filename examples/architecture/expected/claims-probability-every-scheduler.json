@@ -21,7 +21,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -790,14 +790,14 @@
               "CheckoutAvailable",
               "subject",
               {
-                "node": 38
+                "node": 48
               },
               "scheduler",
               "every",
               "reward",
               "distributions",
               {
-                "node": 34
+                "node": 44
               },
               "delays",
               "form",
@@ -808,7 +808,7 @@
               "formula",
               "formula",
               {
-                "node": 27
+                "node": 37
               },
               "bound",
               "direction",
@@ -818,7 +818,7 @@
               "99/100",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

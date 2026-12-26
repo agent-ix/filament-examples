@@ -21,7 +21,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "violation",
@@ -372,7 +372,7 @@
               "FairlyUp",
               "subject",
               {
-                "node": 35
+                "node": 45
               },
               "scheduler",
               "every",
@@ -393,7 +393,7 @@
               "eventually",
               "predicate",
               {
-                "node": 25
+                "node": 35
               },
               "bound",
               "direction",
@@ -403,7 +403,7 @@
               "9/10",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

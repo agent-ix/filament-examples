@@ -40,7 +40,7 @@
         "results": [
           {
             "correspondence": null,
-            "input_identity": "sha256:0ff13dd9843ffd201441be9e74c378b9db1f992e63494f8882098bf035346493",
+            "input_identity": "sha256:bae088edc5080121612b62f82c18cc2f8c9f6b4ff4da29883181c23ce5922b58",
             "key": {
               "clause": "{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"plant-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"origin\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"text\"]},\"s\",\"level\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"Sig\"]},\"p\",\"query\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.eventually\",\"steps:0..5\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:claims/timed-window\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
               "occurrence": {
@@ -51,18 +51,18 @@
               "trigger": null
             },
             "lineage": 0,
-            "result_identity": "sha256:a83cb81bad8e2a35b444a4b2447376243fcae0eac51a325743ffa5c9ff7060fd",
+            "result_identity": "sha256:c99e6a8f3a8fb35443e943d1a317f139c790e75190bebe15da649e2515accbeb",
             "superseded": []
           }
         ]
       },
-      "input_identity": "sha256:0ff13dd9843ffd201441be9e74c378b9db1f992e63494f8882098bf035346493",
+      "input_identity": "sha256:bae088edc5080121612b62f82c18cc2f8c9f6b4ff4da29883181c23ce5922b58",
       "lineage": 0,
       "position": 0,
       "relation": "original",
       "request_index": 0,
       "result": "refuted",
-      "result_identity": "sha256:a83cb81bad8e2a35b444a4b2447376243fcae0eac51a325743ffa5c9ff7060fd"
+      "result_identity": "sha256:c99e6a8f3a8fb35443e943d1a317f139c790e75190bebe15da649e2515accbeb"
     }
   ]
 }

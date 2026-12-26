@@ -49,25 +49,25 @@
               "temporal",
               "temporal_clause",
               {
-                "node": 39
+                "node": 41
               },
               {
-                "node": 6
+                "node": 8
               },
               "model-steps",
               "kind",
               {
-                "node": 6
+                "node": 8
               },
               "origin",
               {
-                "node": 17
+                "node": 19
               },
               {
-                "node": 18
+                "node": 20
               },
               {
-                "node": 55
+                "node": 57
               },
               "filament.op.temporal.clause",
               "filament.temporal.infinite-trace/v1",
@@ -97,25 +97,25 @@
                     "temporal",
                     "temporal_clause",
                     {
-                      "node": 39
+                      "node": 41
                     },
                     {
-                      "node": 6
+                      "node": 8
                     },
                     "model-steps",
                     "kind",
                     {
-                      "node": 6
+                      "node": 8
                     },
                     "origin",
                     {
-                      "node": 17
+                      "node": 19
                     },
                     {
-                      "node": 18
+                      "node": 20
                     },
                     {
-                      "node": 55
+                      "node": 57
                     },
                     "filament.op.temporal.clause",
                     "filament.temporal.infinite-trace/v1",

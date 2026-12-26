@@ -15,8 +15,7 @@
       "nodes": 10000,
       "edges": 100000,
       "occurrences": 100000,
-      "diagnostics": 10000,
-      "work": 1000000
+      "diagnostics": 10000
     },
     "evidence": {
       "models": [

@@ -13,13 +13,13 @@
       },
       "category": "incomplete",
       "cause": {
-        "bound": "5",
-        "counter": "6",
-        "field": "work_units",
+        "bound": "8",
+        "counter": "10",
+        "field": "integer_bits",
         "kind": "limit-reached",
-        "limit": "work_units",
-        "setting": "accounting.work_units",
-        "value": 5
+        "limit": "integer_bits",
+        "setting": "value.integer_bits",
+        "value": 8
       },
       "clause": "SafeStopWithin3Steps",
       "request_index": 0,

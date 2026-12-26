@@ -383,7 +383,7 @@ id = "timed-lidar-loss-eventually-stops"
 rule = "LidarLossEventuallyStopsInModelTime"
 statement = "A rover that has lost its lidar is eventually stopped in model time, when braking and halting are never postponed for ever."
 file = "rules/model-checking/mode-machine-timed.fsl"
-command = "analyze requests/analyze/timed-lidar-loss-eventually-stops.json"
+command = "analyze requests/analyze/timed-lidar-loss-eventually-stops.json --limit zone_check.max_check_work=10000000"
 engine = "timed"
 clock = "model-time"
 status = "running"
@@ -863,8 +863,8 @@ status = "staged"
 expect_exit = 21
 ready_exit = 10
 waits_on = "QSL-3826"
-why = "v0.3.1 exits 22 after exhausting work before the `not-markov` refusal. QSL-3826 #6184 fixes the ordering on main; the example needs the next release."
-needs = "the QSL-3826 refusal-ordering fix in the next release"
+why = "v0.4.0 refuses the claim as `not-markov`, unsupported, exit 21, so it does not yet reach the intended refutation."
+needs = "an analysis that can decide this claim over the vote model, which is not Markov"
 serves = "Learn L7 (probability): a missed claim"
 
 [[case]]

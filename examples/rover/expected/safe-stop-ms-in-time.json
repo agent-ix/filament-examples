@@ -19,7 +19,7 @@
         "results": [
           {
             "correspondence": null,
-            "input_identity": "sha256:eb20a7559ca8530859a0666a2987cde58888c3dc755afb6d062a3a8507446e21",
+            "input_identity": "sha256:89087b3fab6b84527fa04ffa7b3677c4ad8ddbc6c69d044ac145d6c3948ce177",
             "key": {
               "clause": "{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"temporal\",\"temporal_clause\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"RoverReading\"]}]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"text\"]},\"rover-ms\",\"kind\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"text\"]},\"origin\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"expression\",\"unary\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"RoverReading\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"RoverReading\"]},\"lidarOk\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.boolean.not\",\"unary\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"temporal\",\"formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"expression\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"value\",\"parameter\",\"name\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"text\"]},\"r\",\"level\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"integer\"]},\"0\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"RoverReading\"]}]},\"filament.op.record.project\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"RoverReading\"]},\"stopped\",\"query\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.holds\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.eventually\",\"steps:0..200\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.implies\",\"temporal_formula\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]},\"filament.op.temporal.clause\",\"filament.temporal.timestamped-event.finite-window/v1\",\"temporal\",{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]},{\"ordinal\":0,\"package\":\"example:rover/safe-stop-ms\",\"path\":[\"scalar_type\",\"boolean\"]}]}",
               "occurrence": {
@@ -30,17 +30,17 @@
               "trigger": null
             },
             "lineage": 0,
-            "result_identity": "sha256:ac3dc03ac0b3b3cf5b85944a34388e90878302c145e7a9cbee9a1f3f5308dd86",
+            "result_identity": "sha256:0013de32d07c10c0b28abe4e442b3b1537321f198746989331d6fb4ea06bb4fe",
             "superseded": []
           }
         ]
       },
-      "input_identity": "sha256:eb20a7559ca8530859a0666a2987cde58888c3dc755afb6d062a3a8507446e21",
+      "input_identity": "sha256:89087b3fab6b84527fa04ffa7b3677c4ad8ddbc6c69d044ac145d6c3948ce177",
       "lineage": 0,
       "relation": "original",
       "request_index": 0,
       "result": "tested",
-      "result_identity": "sha256:ac3dc03ac0b3b3cf5b85944a34388e90878302c145e7a9cbee9a1f3f5308dd86"
+      "result_identity": "sha256:0013de32d07c10c0b28abe4e442b3b1537321f198746989331d6fb4ea06bb4fe"
     }
   ]
 }

@@ -58,7 +58,7 @@ The recorded result is:
 <!-- output: guard-open-running -->
 ```
 exit 10
-{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"false"},"category":"violation","clause":"GuardClosedWhileMoving","result":"refuted"}
+{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"false"},"category":"violation","clause":"GuardClosedWhileMoving","member_reads":[{"member":"ramMoving","value":{"boolean":true}},{"member":"guardClosed","value":{"boolean":false}}],"result":"refuted"}
 ```
 <!-- /output -->
 

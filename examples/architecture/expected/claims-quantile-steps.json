@@ -20,7 +20,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "violation",
@@ -811,14 +811,14 @@
               "DownSoon",
               "subject",
               {
-                "node": 37
+                "node": 47
               },
               "scheduler",
               "every",
               "reward",
               "distributions",
               {
-                "node": 33
+                "node": 43
               },
               "delays",
               "form",
@@ -832,11 +832,11 @@
               "steps",
               "from",
               {
-                "node": 25
+                "node": 35
               },
               "until",
               {
-                "node": 26
+                "node": 36
               },
               "within",
               "integer",
@@ -849,7 +849,7 @@
               "5",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

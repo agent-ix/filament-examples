@@ -22,7 +22,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "violation",
@@ -220,16 +220,16 @@
               "CheckoutAvailable",
               "subject",
               {
-                "node": 39
+                "node": 49
               },
               "scheduler",
               {
-                "node": 35
+                "node": 45
               },
               "reward",
               "distributions",
               {
-                "node": 34
+                "node": 44
               },
               "delays",
               "form",
@@ -240,7 +240,7 @@
               "formula",
               "formula",
               {
-                "node": 27
+                "node": 37
               },
               "bound",
               "direction",
@@ -250,7 +250,7 @@
               "999/1000",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

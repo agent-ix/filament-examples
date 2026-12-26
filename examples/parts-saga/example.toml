@@ -82,13 +82,13 @@ id = "staged-saga-deadlock-free"
 rule = ""
 statement = "Every job ends assembled, scrapped or given up."
 file = "rules/part-flow-untimed.fsl"
-command = "analyze requests/analyze/saga-deadlock-free.json"
+command = "analyze requests/analyze/saga-deadlock-free.json --limit evaluation.deadline_ms=60000"
 status = "staged"
-expect_exit = 10
+expect_exit = 22
 ready_exit = 0
 waits_on = "QSL-4862"
-why = "v0.3.1 reports a deadlock at Main/Reserved. The release send now requires WorkOrder.ok; the engine fix is on main in #6186 and this corrected case needs the next release."
-needs = "the QSL-4862 deadlock-checking fix in the next release"
+why = "v0.4.0 does not finish exploring this protocol: the run is cancelled at its deadline, after 60 seconds here and after the 10-minute default."
+needs = "a deadlock-freedom check that finishes on this protocol"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
 [[case]]

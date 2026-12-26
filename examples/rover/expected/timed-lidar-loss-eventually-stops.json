@@ -10,7 +10,7 @@
           "max_automaton_states": 1048576,
           "max_certificate_bytes": 1073741824,
           "max_certificate_edges": 16777216,
-          "max_check_work": 100000,
+          "max_check_work": 10000000,
           "max_symbolic_states": 1048576,
           "max_symbolic_transitions": 16777216,
           "max_zone_bytes": 1073741824
@@ -19,7 +19,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "axes": {
@@ -56,25 +56,25 @@
               "temporal",
               "temporal_clause",
               {
-                "node": 41
+                "node": 43
               },
               {
-                "node": 9
+                "node": 11
               },
               "model-time",
               "kind",
               {
-                "node": 9
+                "node": 11
               },
               "origin",
               {
-                "node": 20
+                "node": 22
               },
               {
-                "node": 21
+                "node": 23
               },
               {
-                "node": 50
+                "node": 52
               },
               "filament.op.temporal.clause",
               "filament.temporal.timed/v1",
@@ -104,25 +104,25 @@
                     "temporal",
                     "temporal_clause",
                     {
-                      "node": 41
+                      "node": 43
                     },
                     {
-                      "node": 9
+                      "node": 11
                     },
                     "model-time",
                     "kind",
                     {
-                      "node": 9
+                      "node": 11
                     },
                     "origin",
                     {
-                      "node": 20
+                      "node": 22
                     },
                     {
-                      "node": 21
+                      "node": 23
                     },
                     {
-                      "node": 50
+                      "node": 52
                     },
                     "filament.op.temporal.clause",
                     "filament.temporal.timed/v1",

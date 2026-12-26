@@ -1,1 +1,3 @@
-package: success (exit 0) at S4
+compile: success (exit 0) at stage packaging
+produced: checked package (40977 bytes)
+nothing written: no --output option, output member or handoff member was given

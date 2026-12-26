@@ -62,7 +62,7 @@ refusal: undefined_expression: undefined_expression (unproved-exhaustiveness): t
 
 ## Deadlock freedom
 
-`staged-saga-deadlock-free` checks whether the untimed protocol can get stuck. Starting from one job and one of each station in [data/saga-start.json](data/saga-start.json), `fsl analyze` explores nine states and eight transitions. v0.3.1 reports a deadlock at `Main/Reserved`; the release send now requires `WorkOrder.ok`, and the analyzer fix (#6186) must reach the next release before this case can be checked.
+`staged-saga-deadlock-free` checks whether the untimed protocol can get stuck. Starting from one job and one of each station in [data/saga-start.json](data/saga-start.json), v0.4.0 does not finish this exploration: `fsl analyze` is cancelled at its deadline, so the case records exit 22 and stays staged.
 
 ## Protocol reference cases
 

@@ -125,7 +125,7 @@ exit 10
 
 The remaining staged cases are listed here.
 
-- `staged-vote-probability-missed`: the stricter vote bound still exits 22 on v0.3.1; QSL-3826 #6184 fixes the refusal ordering on main and awaits the next release.
+- `staged-vote-probability-missed`: v0.4.0 refuses the stricter vote bound as `not-markov`, unsupported, exit 21, instead of refuting it.
 
 The step rule also runs on a live feed: `staged-safe-stop-monitor` watches a feed in which the rover stops in time and stays pending, since a rule that must hold always is never settled by a finite feed, and `safe-stop-monitor-late` watches a feed in which the rover is still driving three steps after the lidar was lost, a violation.
 

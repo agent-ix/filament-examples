@@ -4,11 +4,11 @@
   "result": {
     "kind": "incomplete",
     "limit": {
-      "bound": "3",
-      "counter": "4",
-      "field": "work_units",
-      "kind": "work_units",
-      "setting": "accounting.work_units"
+      "bound": "11",
+      "counter": "18",
+      "field": "value.integer_bits",
+      "kind": "value-limit",
+      "setting": "value.integer_bits"
     }
   },
   "first_diagnostic": null,

@@ -53,7 +53,7 @@ The recorded result is:
 <!-- output: pump-closed-valve -->
 ```
 exit 10
-{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"false"},"category":"violation","clause":"NoDeadhead","result":"refuted"}
+{"axes":{"activation":"active","execution":"completed","settlement":"closed-scope","truth":"false"},"category":"violation","clause":"NoDeadhead","member_reads":[{"member":"running","value":{"boolean":true}},{"member":"discharge","value":{"reference":{"key":"V-2","population":"ix://example/plant/valves"}}}],"result":"refuted"}
 ```
 <!-- /output -->
 

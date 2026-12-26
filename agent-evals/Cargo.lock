@@ -240,7 +240,7 @@ dependencies = [
 [[package]]
 name = "fsl-cst"
 version = "0.1.0"
-source = "git+https://github.com/agent-ix/filament-spec-language?rev=6d0ed2c8c342e8bf8454cc4e303db363787cdca8#6d0ed2c8c342e8bf8454cc4e303db363787cdca8"
+source = "git+https://github.com/agent-ix/filament-spec-language?rev=c80bfce10cb1cec0f225e877149b1b514de2cb6c#c80bfce10cb1cec0f225e877149b1b514de2cb6c"
 dependencies = [
  "filament-exact",
  "filament-semantic-value",
@@ -253,7 +253,7 @@ dependencies = [
 [[package]]
 name = "fsl-foundation"
 version = "0.1.0"
-source = "git+https://github.com/agent-ix/filament-spec-language?rev=6d0ed2c8c342e8bf8454cc4e303db363787cdca8#6d0ed2c8c342e8bf8454cc4e303db363787cdca8"
+source = "git+https://github.com/agent-ix/filament-spec-language?rev=c80bfce10cb1cec0f225e877149b1b514de2cb6c#c80bfce10cb1cec0f225e877149b1b514de2cb6c"
 dependencies = [
  "filament-canonical",
  "filament-exact",

@@ -153,7 +153,7 @@ test("the real steps file has the documented steps, each with a bash body", () =
   const steps = extractSteps(readFileSync(resolve(REPO, "install-test/steps.md"), "utf8"));
   assert.deepEqual(steps.map((s) => s.id), [
     "prerequisites", "build-tools", "rust", "driver-target", "driver-download", "driver-verify",
-    "driver-install", "driver-source", "clone", "check",
+    "driver-install", "driver-source", "clone", "check-release", "check-source",
   ]);
   for (const s of steps) assert.ok(s.body.trim().length > 0, s.id);
   // The release path and the source path differ only in their driver steps.

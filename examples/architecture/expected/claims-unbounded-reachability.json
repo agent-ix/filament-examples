@@ -20,7 +20,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -573,14 +573,14 @@
               "ComesUp",
               "subject",
               {
-                "node": 36
+                "node": 46
               },
               "scheduler",
               "every",
               "reward",
               "distributions",
               {
-                "node": 32
+                "node": 42
               },
               "delays",
               "form",
@@ -591,7 +591,7 @@
               "eventually",
               "predicate",
               {
-                "node": 25
+                "node": 35
               },
               "bound",
               "direction",
@@ -601,7 +601,7 @@
               "9/10",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

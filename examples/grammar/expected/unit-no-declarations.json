@@ -24,11 +24,6 @@
         "bound": "50000",
         "setting": "s1.nodes",
         "used": "3"
-      },
-      {
-        "bound": "6336",
-        "setting": "s1.work_units",
-        "used": "244"
       }
     ]
   },

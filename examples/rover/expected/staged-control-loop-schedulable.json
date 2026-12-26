@@ -13,7 +13,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -58,22 +58,22 @@
               "period",
               "10/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "10/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "2/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -83,12 +83,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "task",
               "name",
@@ -98,22 +98,22 @@
               "period",
               "50/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "50/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "15/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -123,12 +123,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "task",
               "name",
@@ -138,22 +138,22 @@
               "period",
               "20/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "20/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "3/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -163,12 +163,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               }
             ]
           },
@@ -195,7 +195,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -234,7 +234,7 @@
               "bound",
               "10/1",
               {
-                "node": 5
+                "node": 3
               },
               "tasks",
               "task",
@@ -245,22 +245,22 @@
               "period",
               "10/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "10/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "2/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -270,12 +270,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "task",
               "name",
@@ -285,22 +285,22 @@
               "period",
               "50/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "50/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "15/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -310,12 +310,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "task",
               "name",
@@ -325,22 +325,22 @@
               "period",
               "20/1",
               {
-                "node": 5
+                "node": 3
               },
               "deadline",
               "20/1",
               {
-                "node": 5
+                "node": 3
               },
               "bcet",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet",
               "3/1",
               {
-                "node": 5
+                "node": 3
               },
               "wcet_hi",
               "criticality",
@@ -350,12 +350,12 @@
               "jitter",
               "0/1",
               {
-                "node": 5
+                "node": 3
               },
               "blocking",
               "0/1",
               {
-                "node": 5
+                "node": 3
               }
             ]
           },

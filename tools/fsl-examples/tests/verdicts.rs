@@ -24,6 +24,10 @@ fn repo_root() -> PathBuf {
 
 const PASS: i64 = 0;
 const FAIL: i64 = 10;
+/// The exit of a rule left undecided by a finite observation window.
+const UNDECIDED: i64 = 11;
+/// The exit of a request or rule the tool refuses.
+const REFUSED: i64 = 20;
 /// The exit of an inconclusive answer, such as a sampled claim whose measured value fell in the
 /// indifference region.
 const INCONCLUSIVE: i64 = 22;
@@ -104,11 +108,16 @@ fn request_format(entry: &Entry) -> Result<String, Box<dyn std::error::Error>> {
 }
 
 /// The exit of a record whose outcome category is not a verdict: the tool's defined answer for a
-/// claim it could not decide (inconclusive) or does not support (unsupported).
+/// claim it could not decide (inconclusive or incomplete), does not support (unsupported) or refused (refusal).
 fn non_verdict_exit(record: &Value) -> Option<i64> {
-    match record.get("category").and_then(Value::as_str) {
-        Some("inconclusive") => Some(INCONCLUSIVE),
+    // A monitor stream has no outcome category of its own; its clause summary carries it.
+    let category = record
+        .get("category")
+        .or_else(|| record.pointer("/summary/clauses/0/category"));
+    match category.and_then(Value::as_str) {
+        Some("inconclusive" | "incomplete") => Some(INCONCLUSIVE),
         Some("unsupported") => Some(UNSUPPORTED),
+        Some("refusal") => Some(REFUSED),
         _ => None,
     }
 }
@@ -490,7 +499,7 @@ fn every_running_verdict_case_exits_with_a_verdict() -> TestResult {
             continue;
         }
         assert!(
-            entry.verdict_exit == PASS || entry.verdict_exit == FAIL,
+            [PASS, FAIL, UNDECIDED].contains(&entry.verdict_exit),
             "{}: exit {} is not a verdict",
             entry.label,
             entry.verdict_exit
@@ -606,7 +615,9 @@ fn failing_records_carry_their_witness_or_cause() -> TestResult {
             "model-checking" => found.iter().any(|v| {
                 counterexample(v).is_some_and(|c| {
                     (c.get("kind").and_then(Value::as_str).is_some()
-                        && (non_empty_array(c.get("prefix")) || non_empty_array(c.get("loop"))))
+                        && ["prefix", "loop", "traces"]
+                            .iter()
+                            .any(|member| non_empty_array(c.get(member))))
                         || graph_evidence_is_replayed(v, c)
                 })
             }),
