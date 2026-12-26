@@ -7638,20 +7638,20 @@
     {
       "system": "engines",
       "case": "verb-generate-hybrid-at-most-eight",
-      "status": "staged",
+      "status": "running",
       "rule": "AtMostEight",
-      "statement": "The generate verb reads a native-generate/1 request for a runtime-monitor of the radio claim charge <= 8, but contract lowering marks the temporal clause unsupported, so the item settles unsupported, no artifact is generated and the exit is 21.",
+      "statement": "The runtime-monitor generator refuses the temporal window in the radio claim charge <= 8, names the unsupported construct at the claim and exits 21 without writing an artifact.",
       "rule_file": "examples/engines/rules/hybrid.fsl",
       "data_files": [],
       "request_file": "examples/engines/requests/hybrid-generate-at-most-eight.json",
       "expected_file": "examples/engines/expected/verb-generate-hybrid-at-most-eight.json",
-      "verdict": null,
+      "verdict": "unsupported",
       "exit": 21,
-      "ready_exit": 0,
+      "ready_exit": null,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-4859",
-      "needs": "the QSL-4859 hybrid contract-lowering fix in the next release"
+      "waits_on": null,
+      "needs": null
     },
     {
       "system": "engines",
