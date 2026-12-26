@@ -32,12 +32,12 @@ protocol PartFlow using p over (job: Parts::Job) on origin {
       as (reserved: Boolean) { reserved };
     attempt Processed by Machining on Parts::MachiningStation::process contracts []
       as (processed: Boolean) { processed };
-    effect Machined of Processed as (machined: Parts::EffectView) { machined.ok };
-    send Handed via ToInspect as (handed: Parts::Handoff) { handed.part = job.part };
+    effect Machined of Processed as (machined: Parts::EffectView) { machined.ok and machined.part = job.part };
+    send Handed via ToInspect as (handed: Parts::Handoff) { handed.part = job.part and handed.ok };
     receive Inspected via ToInspect of Handed as (inspected: Parts::Handoff) { inspected.ok };
     choice Verdict by Inspection visible (inspected.pass, inspected.rework) {
       case pass when { inspected.pass } sequence Pass {
-        send ToAssembly via ToAssemble as (onward: Parts::Handoff) { onward.part = job.part };
+        send ToAssembly via ToAssemble as (onward: Parts::Handoff) { onward.part = job.part and onward.ok };
         receive AtAssembly via ToAssemble of ToAssembly as (arrived: Parts::Handoff) { arrived.ok };
         attempt Assembled by Assembly on Parts::AssemblyStation::assemble contracts []
           as (assembled: Boolean) { assembled };

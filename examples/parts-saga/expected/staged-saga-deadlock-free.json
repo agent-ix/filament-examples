@@ -1,6 +1,6 @@
 {
   "category": "incomplete",
-  "last_stage": null,
+  "last_stage": "S6c",
   "result": null,
   "first_diagnostic": null,
   "items": [
@@ -29,11 +29,26 @@
       },
       "category": "incomplete",
       "claim_name": "PartFlow",
+      "exploration": {
+        "automaton_states": "1",
+        "states": "38",
+        "transitions": "47"
+      },
       "record": {
         "backend": "en-1",
         "cause": {
-          "kind": "cancelled",
-          "source": "deadline"
+          "bound": "268435456",
+          "counter": "268436396",
+          "field": "builder_bytes",
+          "kind": "limit-reached",
+          "limit": "builder_bytes",
+          "setting": "storage.builder_bytes",
+          "value": 268435456
+        },
+        "memory_bound": {
+          "bound": "max_messages",
+          "reached": false,
+          "value": 4
         },
         "result": "incomplete",
         "settled_by": "result"
