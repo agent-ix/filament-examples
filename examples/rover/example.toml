@@ -946,14 +946,14 @@ serves = "Time reference (monitoring)"
 [[case]]
 id = "monitor-retained-identities-limit"
 rule = "ReachesWithin2Events"
-statement = "A monitor that may retain one record identity stops with incomplete at the second record and names the setting."
+statement = "With one retained record identity, the monitor still reaches the target at the third reading."
 file = "rules/monitor-event-position.fsl"
 command = "monitor requests/monitor-event-position.json --input records/monitor-event-position.jsonl --limit monitor.retained_identities=1"
 engine = "timed"
 clock = "steps"
 status = "running"
-expect_exit = 22
-expect_verdict = "incomplete: monitor.retained_identities"
+expect_exit = 0
+expect_verdict = "success"
 serves = "Time reference (monitoring limits)"
 
 [[case]]

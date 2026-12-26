@@ -18,9 +18,12 @@
     }
   ],
   "summary": {
+    "checked": 1,
     "clauses": [
       {
         "basis": "unsettled",
+        "breaches": 0,
+        "breaches_complete": true,
         "category": "pending",
         "clause": "Eventually0To2",
         "disposition": {
@@ -38,8 +41,10 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "ledger": null,
     "records": 1,
-    "refused": 0
+    "refused": 0,
+    "violations": 0
   }
 }

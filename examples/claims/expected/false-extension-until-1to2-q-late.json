@@ -126,9 +126,12 @@
     }
   ],
   "summary": {
+    "checked": 4,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 1,
+        "breaches_complete": true,
         "category": "violation",
         "clause": "PUntil1To2Q",
         "disposition": {
@@ -175,7 +178,9 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "records": 5,
-    "refused": 0
+    "refused": 0,
+    "violations": 1
   }
 }

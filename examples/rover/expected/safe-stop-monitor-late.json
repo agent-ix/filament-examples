@@ -81,16 +81,19 @@
       "settlement": {
         "basis": "closed-scope",
         "horizon": "4",
-        "position": "0",
+        "position": "1",
         "step": "5",
         "trigger": "decided"
       }
     }
   ],
   "summary": {
+    "checked": 5,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 1,
+        "breaches_complete": true,
         "category": "violation",
         "clause": "SafeStopWithin3Steps",
         "disposition": {
@@ -151,14 +154,16 @@
         "settlement": {
           "basis": "closed-scope",
           "horizon": "4",
-          "position": "0",
+          "position": "1",
           "step": "5",
           "trigger": "decided"
         }
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "records": 6,
-    "refused": 0
+    "refused": 0,
+    "violations": 1
   }
 }
