@@ -401,7 +401,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.4.0"
+          "version": "0.4.1"
         }
       },
       "axes": {
@@ -907,7 +907,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.4.0"
+          "version": "0.4.1"
         }
       },
       "axes": {

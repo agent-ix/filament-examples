@@ -7,13 +7,13 @@
     {
       "accounting": {
         "limits": {
-          "input_bytes": 1048576
+          "input_bytes": 16777216
         },
         "request_index": 0,
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.4.0"
+          "version": "0.4.1"
         }
       },
       "axes": {
