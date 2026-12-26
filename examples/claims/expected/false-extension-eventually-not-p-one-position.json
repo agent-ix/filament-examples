@@ -19,9 +19,12 @@
     }
   ],
   "summary": {
+    "checked": 1,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 0,
+        "breaches_complete": true,
         "category": "success",
         "clause": "EventuallyNot0To1",
         "disposition": {
@@ -40,7 +43,9 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "records": 2,
-    "refused": 0
+    "refused": 0,
+    "violations": 0
   }
 }

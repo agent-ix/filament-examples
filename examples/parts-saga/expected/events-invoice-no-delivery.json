@@ -66,9 +66,12 @@
     }
   ],
   "summary": {
+    "checked": 2,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 1,
+        "breaches_complete": true,
         "category": "violation",
         "clause": "InvoiceWithinFiveMinutes",
         "disposition": {
@@ -112,6 +115,7 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "ledger": {
       "entries": [
         {
@@ -147,6 +151,7 @@
       "format": "filament.progress-ledger/1"
     },
     "records": 4,
-    "refused": 0
+    "refused": 0,
+    "violations": 1
   }
 }

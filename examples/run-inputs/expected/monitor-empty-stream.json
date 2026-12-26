@@ -1,9 +1,12 @@
 {
   "events": [],
   "summary": {
+    "checked": 0,
     "clauses": [
       {
         "basis": "unsettled",
+        "breaches": 0,
+        "breaches_complete": true,
         "category": "pending",
         "clause": "EventuallyTwo",
         "disposition": {
@@ -21,7 +24,9 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "records": 0,
-    "refused": 0
+    "refused": 0,
+    "violations": 0
   }
 }

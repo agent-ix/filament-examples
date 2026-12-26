@@ -35,12 +35,55 @@
       "position": 0,
       "record": 0,
       "settled": false
+    },
+    {
+      "basis": "closed-scope",
+      "category": "violation",
+      "clause": "Eventually0To2",
+      "disposition": {
+        "category": "violation",
+        "stage": "evaluate",
+        "temporal": {
+          "counterexample": {
+            "fairness": [],
+            "initial_state": null,
+            "interval": {
+              "lower": "0",
+              "upper": "2"
+            },
+            "kind": "formula",
+            "loop": [],
+            "over_binding": null,
+            "prefix": [
+              {
+                "sample": "0"
+              }
+            ],
+            "trace": "observed",
+            "trace_position": 0
+          },
+          "kind": "violated",
+          "position": 0
+        },
+        "truth": false
+      },
+      "format": "filament.monitor-event/1",
+      "position": 0,
+      "record": 1,
+      "settled": true,
+      "settlement": {
+        "step": "1",
+        "trigger": "finish"
+      }
     }
   ],
   "summary": {
+    "checked": 1,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 1,
+        "breaches_complete": true,
         "category": "violation",
         "clause": "Eventually0To2",
         "disposition": {
@@ -78,7 +121,9 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "records": 2,
-    "refused": 0
+    "refused": 0,
+    "violations": 1
   }
 }

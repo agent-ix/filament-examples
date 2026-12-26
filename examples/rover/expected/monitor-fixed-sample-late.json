@@ -69,9 +69,12 @@
     }
   ],
   "summary": {
+    "checked": 3,
     "clauses": [
       {
         "basis": "closed-scope",
+        "breaches": 1,
+        "breaches_complete": true,
         "category": "violation",
         "clause": "ReachesWithin2Samples",
         "disposition": {
@@ -118,6 +121,7 @@
       }
     ],
     "format": "filament.monitor-summary/1",
+    "gaps": 0,
     "ledger": {
       "entries": [
         {
@@ -158,6 +162,7 @@
       "format": "filament.progress-ledger/1"
     },
     "records": 5,
-    "refused": 0
+    "refused": 0,
+    "violations": 1
   }
 }
