@@ -263,8 +263,8 @@ fn check_excludes_only_matching_cases_and_keeps_generated_checks() -> TestResult
     let readme = root.join("README.md");
     let fresh_readme = fs::read_to_string(&readme)?;
     let stale_counts = fresh_readme.replace(
-        "| [library](examples/library) | Shop | 6 | 0 |",
-        "| [library](examples/library) | Shop | 5 | 0 |",
+        "| [library](examples/library) | Shop | 8 | 0 |",
+        "| [library](examples/library) | Shop | 7 | 0 |",
     );
     assert_ne!(
         stale_counts, fresh_readme,
@@ -501,8 +501,8 @@ fn stale_index_or_readme_region_fails() -> TestResult {
     let root_readme = root.join("README.md");
     let fresh_root_readme = fs::read_to_string(&root_readme)?;
     let stale_counts = fresh_root_readme.replace(
-        "| [library](examples/library) | Shop | 6 | 0 |",
-        "| [library](examples/library) | Shop | 5 | 0 |",
+        "| [library](examples/library) | Shop | 8 | 0 |",
+        "| [library](examples/library) | Shop | 7 | 0 |",
     );
     assert_ne!(
         stale_counts, fresh_root_readme,

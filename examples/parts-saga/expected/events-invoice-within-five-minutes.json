@@ -19,6 +19,22 @@
       "settled": false
     },
     {
+      "basis": "unsettled",
+      "category": "pending",
+      "clause": "InvoiceWithinFiveMinutes",
+      "disposition": {
+        "category": "pending",
+        "stage": "evaluate",
+        "temporal": {
+          "kind": "pending"
+        }
+      },
+      "format": "filament.monitor-event/1",
+      "position": 1,
+      "record": 1,
+      "settled": false
+    },
+    {
       "basis": "closed-scope",
       "category": "success",
       "clause": "InvoiceWithinFiveMinutes",
@@ -32,13 +48,13 @@
       },
       "format": "filament.monitor-event/1",
       "position": 1,
-      "record": 1,
+      "record": 2,
       "settled": true,
       "settlement": {
-        "basis": "decisive-witness",
-        "horizon": "1",
+        "basis": "closed-scope",
+        "horizon": "599000",
         "position": "1",
-        "step": "2",
+        "step": "3",
         "trigger": "decided"
       }
     }
@@ -59,10 +75,10 @@
         },
         "settled": true,
         "settlement": {
-          "basis": "decisive-witness",
-          "horizon": "1",
+          "basis": "closed-scope",
+          "horizon": "599000",
           "position": "1",
-          "step": "2",
+          "step": "3",
           "trigger": "decided"
         }
       }
@@ -80,7 +96,7 @@
           },
           "completeness": {
             "complete": {
-              "through": 300000
+              "through": 599000
             }
           },
           "covered": [
@@ -97,7 +113,7 @@
           ],
           "execution": "closed",
           "scope": "closed",
-          "watermark": 300000
+          "watermark": 599000
         }
       ],
       "format": "filament.progress-ledger/1"

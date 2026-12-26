@@ -74,7 +74,7 @@ These cases back the time pages of the FSL docs.
 - `safe-stop-late-without-always` checks the rule written without `always`, in [rules/safe-stop-without-always.fsl](rules/safe-stop-without-always.fsl). It is read only at the first state, where the lidar works, so it holds even on the late run.
 - [rules/time-operators.fsl](rules/time-operators.fsl) holds one rule per temporal operator and interval form, each checked over the in-time trace (`op-*`), and `StopAfterLoss`, read at every position where the lidar is lost (`stop-after-loss-in-time`, `stop-after-loss-late`).
 - `never-stops` checks `EventuallyStopped` over a lasso whose loop is a driving state. The rover never stops, so the rule is violated, and the counterexample is the lasso.
-- `in-time-small-budget` gives the check a work budget of 5 units and stops incomplete.
+- `in-time-small-budget` limits the integers the check reads to 8 bits and stops incomplete.
 - `keeps-sampling` has a fairness constraint. A recorded trace does not say when `sample` was enabled, so the check is unsupported.
 - `timed-safe-stop-compiles` compiles the model-time rule in [rules/timed-safe-stop.fsl](rules/timed-safe-stop.fsl). `safe-stop-200ms` runs it on a timed lasso: lidar loss is at 50 ms and the rover stops at 250 ms, exactly 200 ms later. `safe-stop-late-200ms` uses a separately authored trace with different sensor readings; it stops at 300 ms, 250 ms after lidar loss, and is refuted. Both traces loop on the stopped state so the whole timed rule settles.
 
@@ -125,7 +125,7 @@ exit 10
 
 The remaining staged cases are listed here.
 
-- `staged-vote-probability-missed`: the stricter vote bound still exits 22 on v0.3.1; QSL-3826 #6184 fixes the refusal ordering on main and awaits the next release.
+- `staged-vote-probability-missed`: v0.4.0 refuses the stricter vote bound as `not-markov`, unsupported, exit 21, instead of refuting it.
 
 The step rule also runs on a live feed: `staged-safe-stop-monitor` watches a feed in which the rover stops in time and stays pending, since a rule that must hold always is never settled by a finite feed, and `safe-stop-monitor-late` watches a feed in which the rover is still driving three steps after the lidar was lost, a violation.
 

@@ -844,7 +844,7 @@
       "case": "availability-holds",
       "status": "running",
       "rule": "CheckoutAvailable",
-      "statement": "Checkout stays up through 10 calls in a row with probability at least 0.99: calls that fail 1 time in 1,000 meet it, because ten of them all succeed with probability 0.999^10, about 0.99004; analyze proves the claim with a 2,000,000 work-unit budget.",
+      "statement": "Checkout stays up through 10 calls in a row with probability at least 0.99: calls that fail 1 time in 1,000 meet it, because ten of them all succeed with probability 0.999^10, about 0.99004; analyze proves the claim.",
       "rule_file": "examples/architecture/rules/staged-availability.fsl",
       "data_files": [],
       "request_file": "examples/architecture/requests/availability-holds.json",
@@ -880,7 +880,7 @@
       "case": "recovery-expected-calls",
       "status": "running",
       "rule": "RecoversQuickly",
-      "statement": "A service that starts down is called until it comes up, and each call brings it up with probability 999 in 1,000: the expected number of calls is 1000/999, below the 2 the claim allows; analyze proves the claim with a 2,000,000 work-unit budget.",
+      "statement": "A service that starts down is called until it comes up, and each call brings it up with probability 999 in 1,000: the expected number of calls is 1000/999, below the 2 the claim allows; analyze proves the claim.",
       "rule_file": "examples/architecture/rules/recovery-expected-calls.fsl",
       "data_files": [],
       "request_file": "examples/architecture/requests/recovery-expected-calls.json",
@@ -6652,7 +6652,7 @@
       "case": "qsl-2755-domain-clause-model-admitted",
       "status": "staged",
       "rule": null,
-      "statement": "A hand-authored package uses FR-470's filament-language domain clauses on namespace, invariant, operation pre/postcondition, and state-machine guard rows; v0.3.1 refuses the package schema before clause binding.",
+      "statement": "A hand-authored package uses FR-470's filament-language domain clauses on namespace, invariant, operation pre/postcondition, and state-machine guard rows; v0.4.0 refuses the package schema before clause binding.",
       "rule_file": "examples/declarations-models/rules/qsl-2755-domain-clause-model-admitted.fsl",
       "data_files": [],
       "request_file": "examples/declarations-models/requests/qsl-2755-domain-clause-model-admitted.json",
@@ -6742,7 +6742,7 @@
       "case": "qsl-2755-payload-variant-staged",
       "status": "staged",
       "rule": null,
-      "statement": "A valid Text-payload variant is selected as PaymentMethod::Card(\"card\"); v0.3.1 refuses because the package type environment has no representation for that payload case.",
+      "statement": "A valid Text-payload variant is selected as PaymentMethod::Card(\"card\"); v0.4.0 refuses because the package type environment has no representation for that payload case.",
       "rule_file": "examples/declarations-models/rules/qsl-2755-payload-variant-staged.fsl",
       "data_files": [],
       "request_file": "examples/declarations-models/requests/qsl-2755-payload-variant-staged.json",
@@ -7586,7 +7586,7 @@
       "case": "request-replay-entry",
       "status": "running",
       "rule": null,
-      "statement": "The v0.3.1 replay request is refused because its function observation has no source-bound identity.",
+      "statement": "The replay request is refused because its function observation has no source-bound identity.",
       "rule_file": "examples/engines/rules/replay-entry.fsl",
       "data_files": [],
       "request_file": "examples/engines/requests/replay-entry.json",
@@ -19786,12 +19786,12 @@
       "request_file": "examples/parts-saga/requests/analyze/saga-deadlock-free.json",
       "expected_file": "examples/parts-saga/expected/staged-saga-deadlock-free.json",
       "verdict": null,
-      "exit": 10,
+      "exit": 22,
       "ready_exit": 0,
       "engine": null,
       "clock": null,
       "waits_on": "QSL-4862",
-      "needs": "the QSL-4862 deadlock-checking fix in the next release"
+      "needs": "a deadlock-freedom check that finishes on this protocol"
     },
     {
       "system": "parts-saga",
@@ -21020,7 +21020,7 @@
       ],
       "request_file": "examples/rover/requests/in-time-small-budget.json",
       "expected_file": "examples/rover/expected/in-time-small-budget.json",
-      "verdict": "incomplete: work budget of 5 units",
+      "verdict": "incomplete",
       "exit": 22,
       "ready_exit": null,
       "engine": null,
@@ -22164,7 +22164,7 @@
       "engine": "probability",
       "clock": null,
       "waits_on": "QSL-3826",
-      "needs": "the QSL-3826 refusal-ordering fix in the next release"
+      "needs": "an analysis that can decide this claim over the vote model, which is not Markov"
     },
     {
       "system": "rover",
@@ -24203,7 +24203,7 @@
       "case": "limits-work-units",
       "status": "running",
       "rule": "PaidInFull",
-      "statement": "A work budget of three units runs out before the rule is evaluated.",
+      "statement": "Integers limited to 8 bits cannot hold the order total of 4200, so the check stops before the rule is decided.",
       "rule_file": "examples/shop/rules/paid-in-full.fsl",
       "data_files": [
         "examples/shop/data/paid-in-full.json"
@@ -25855,7 +25855,7 @@
       "case": "fn-work-budget",
       "status": "running",
       "rule": "boxes",
-      "statement": "A call with a work budget of 5 stops before it finishes.",
+      "statement": "A call limited to 1 live frame stops before its recursion finishes.",
       "rule_file": "examples/shop/rules/values/functions/fn-recursion.fsl",
       "data_files": [],
       "request_file": "examples/shop/requests/values/functions/fn-work-budget.json",
@@ -26145,7 +26145,7 @@
       "case": "limits-accounting-flag-overrides",
       "status": "running",
       "rule": "PaidInFull",
-      "statement": "A work limit on the command line replaces the one in the request, even when it is lower.",
+      "statement": "An integer size limit on the command line replaces the one in the request, even when it is lower.",
       "rule_file": "examples/shop/rules/paid-in-full.fsl",
       "data_files": [
         "examples/shop/data/paid-in-full.json"
@@ -26165,7 +26165,7 @@
       "case": "limits-call-work-units",
       "status": "running",
       "rule": "lineTotal",
-      "statement": "A call that runs out of work units names the counter, its bound and the setting.",
+      "statement": "A call whose product passes the integer size limit stops and names the bound and the setting.",
       "rule_file": "examples/shop/rules/values.fsl",
       "data_files": [],
       "request_file": "examples/shop/requests/limits/call-work-units.json",

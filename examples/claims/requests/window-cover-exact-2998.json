@@ -52,10 +52,10 @@
                 }
               ],
               "progress": {
-                "watermark": 2998,
+                "watermark": 5998,
                 "completeness": {
                   "complete": {
-                    "through": 2998
+                    "through": 5998
                   }
                 },
                 "scope": "closed",

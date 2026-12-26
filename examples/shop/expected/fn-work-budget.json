@@ -4,11 +4,11 @@
   "result": {
     "kind": "incomplete",
     "limit": {
-      "bound": "5",
-      "counter": "6",
-      "field": "work_units",
-      "kind": "work_units",
-      "setting": "accounting.work_units"
+      "bound": "1",
+      "counter": "2",
+      "field": "evaluation.live_occurrences",
+      "kind": "live-frames",
+      "setting": "evaluation.live_occurrences"
     }
   },
   "first_diagnostic": null,

@@ -15,7 +15,7 @@
       "declaration": "BatteryPlanSearch",
       "limits": {
         "max_candidates": 2000,
-        "max_work": 10000
+        "max_steps": 10000
       }
     }
   }

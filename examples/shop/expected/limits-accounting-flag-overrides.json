@@ -6,21 +6,21 @@
   "items": [
     {
       "axes": {
-        "activation": "active",
-        "execution": "failed",
+        "activation": "unavailable",
+        "execution": null,
         "settlement": "unavailable",
         "truth": null
       },
       "category": "incomplete",
       "cause": {
-        "bound": "3",
+        "bound": "8",
         "code": "resource_exhausted",
-        "counter": "4",
-        "field": "work_units",
+        "counter": "20",
+        "field": "integer_bits",
         "kind": "resource_exhausted",
-        "limit": "work_units",
-        "setting": "accounting.work_units",
-        "value": 3
+        "limit": "integer_bits",
+        "setting": "value.integer_bits",
+        "value": 8
       },
       "clause": "PaidInFull",
       "request_index": 0,

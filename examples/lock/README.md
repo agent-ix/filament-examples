@@ -32,7 +32,7 @@ Run one with `fsl analyze requests/analyze/served-weak-each.json --format json`,
 
 `model-subjects-two-locks` compiles the rules of the two-lock system. When process 1 holds A and process 2 holds B, each waits for the other's lock, and no operation is enabled.
 
-`staged-two-locks-deadlock` asks `fsl analyze` whether the two-lock system can get stuck. The v0.3.1 result is unsupported overall: six operation-contract items require bounds, while the derived deadlock item is reported separately.
+`staged-two-locks-deadlock` asks `fsl analyze` whether the two-lock system can get stuck. The v0.4.0 result is unsupported overall: six operation-contract items require bounds, while the derived deadlock item is reported separately.
 
 `two-locks-ordered` is the same system with both processes taking lock A first. No state leaves each process holding the lock the other waits for, so `fsl analyze` proves it deadlock-free and exits 0.
 

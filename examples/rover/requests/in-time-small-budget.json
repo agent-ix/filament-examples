@@ -52,8 +52,8 @@
         "t2-braking": "../data/t2-braking.json",
         "t3-stopped": "../data/t3-stopped.json"
       },
-      "accounting": {
-        "work_units": 5
+      "bounds": {
+        "integer_bits": 8
       }
     }
   }

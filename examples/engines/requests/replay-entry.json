@@ -7,7 +7,7 @@
       "revision_namespace": "example",
       "revision": "1"
     },
-    "accounting_limits": {},
+    "evaluation_bounds": {},
     "backend": "fsl-replay-cli",
     "byte_provision": [
       {

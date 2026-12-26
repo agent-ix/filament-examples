@@ -14,6 +14,9 @@
       "category": "incomplete",
       "cause": {
         "code": "incomplete_population",
+        "fields": {
+          "population": "ix://example/shop/orders"
+        },
         "kind": "incomplete-scope",
         "locus": {
           "document": {

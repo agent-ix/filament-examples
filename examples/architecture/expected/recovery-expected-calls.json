@@ -20,7 +20,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -687,19 +687,19 @@
               "RecoversQuickly",
               "subject",
               {
-                "node": 41
+                "node": 51
               },
               "scheduler",
               {
-                "node": 37
+                "node": 47
               },
               "reward",
               {
-                "node": 36
+                "node": 46
               },
               "distributions",
               {
-                "node": 35
+                "node": 45
               },
               "delays",
               "form",
@@ -707,7 +707,7 @@
               "expected_reward",
               "until",
               {
-                "node": 28
+                "node": 38
               },
               "bound",
               "direction",
@@ -717,7 +717,7 @@
               "2",
               "over",
               {
-                "node": 26
+                "node": 36
               },
               "activation",
               "kind",

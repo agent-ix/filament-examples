@@ -5,6 +5,21 @@
   "first_diagnostic": null,
   "items": [
     {
+      "accounting": {
+        "limits": {
+          "max_automaton_states": 1048576,
+          "max_candidates": 1000000,
+          "max_states": 10000000,
+          "max_transitions": 100000000,
+          "max_working_bytes": 1073741824
+        },
+        "request_index": 0,
+        "settled_by": "result",
+        "tool": {
+          "name": "fsl-analyze",
+          "version": "0.4.0"
+        }
+      },
       "category": "unsupported",
       "claim_name": "VoteAlmostNeverWrong",
       "record": {
@@ -27,7 +42,7 @@
             "arguments": [],
             "operation": "ix://example/rover/Rover/brake",
             "receiver": {
-              "identity": "r1",
+              "identity": "7231",
               "object_type": {
                 "original": {
                   "node": "ix://example/rover/Rover",
@@ -69,22 +84,22 @@
               "VoteAlmostNeverWrong",
               "subject",
               {
-                "node": 33
+                "node": 44
               },
               "scheduler",
               {
-                "node": 37
+                "node": 40
               },
               "reward",
               "distributions",
               {
-                "node": 34
+                "node": 37
               },
               {
-                "node": 35
+                "node": 38
               },
               {
-                "node": 36
+                "node": 39
               },
               "delays",
               "form",
@@ -95,7 +110,7 @@
               "formula",
               "formula",
               {
-                "node": 26
+                "node": 29
               },
               "bound",
               "direction",
@@ -105,7 +120,7 @@
               "1/1000000",
               "over",
               {
-                "node": 22
+                "node": 25
               },
               "activation",
               "kind",

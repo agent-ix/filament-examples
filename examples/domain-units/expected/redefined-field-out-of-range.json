@@ -14,6 +14,12 @@
       "category": "refusal",
       "cause": {
         "code": "invalid_runtime_input",
+        "fields": {
+          "field": "weight",
+          "object": "p1",
+          "path": "/populations/0/objects/0/fields/weight",
+          "population": "ix://example/shipping/parcels"
+        },
         "kind": "invalid-value",
         "locus": {
           "document": {

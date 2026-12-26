@@ -14,6 +14,20 @@
       "category": "violation",
       "cause": null,
       "clause": "BrakeAt18",
+      "member_reads": [
+        {
+          "member": "rpm",
+          "value": {
+            "integer": "18"
+          }
+        },
+        {
+          "member": "braking",
+          "value": {
+            "boolean": false
+          }
+        }
+      ],
       "request_index": 0,
       "result": "refuted"
     }

@@ -18,10 +18,8 @@
     "format": "filament.plan-outcome/v1",
     "limits": {
       "plan_search.max_certificate_entries": 16777216,
-      "plan_search.max_check_work": 100000000,
       "plan_search.max_state_key_bytes": 1048576,
-      "plan_search.max_states": 10000000,
-      "plan_search.max_work": 100000000
+      "plan_search.max_states": 10000000
     },
     "objective": {
       "direction": "minimize",

@@ -14,6 +14,14 @@
       "category": "violation",
       "cause": null,
       "clause": "EveryServiceOwned",
+      "member_reads": [
+        {
+          "member": "owner",
+          "value": {
+            "absent": {}
+          }
+        }
+      ],
       "request_index": 0,
       "result": "refuted"
     }

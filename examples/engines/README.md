@@ -16,7 +16,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Cases
 
-- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; the v0.3.1 `generate` case remains staged because it settles unsupported with exit 21 and generates no artifact (QSL-4859).
+- `verb-*` run the routed `prove` and `generate` verbs over the radio claim, `render`, which is an unknown verb, an option a verb does not have, and the `--integer-division` option of `check`. `prove` settles the claim proved; the `generate` case remains staged because it settles unsupported with exit 21 and generates no artifact.
 - `hybrid-*` analyze a radio that harvests, transmits and idles in a six-second cycle. The bounds that hold pass in `hybrid-at-most-eight` and `hybrid-at-least-two`; `hybrid-below-eight` and `hybrid-above-two` refute their bounds, and `hybrid-reach-point-inconclusive` stays inconclusive where the flowpipe cannot prove the equality. `hybrid-rate-one-refused` and `hybrid-initial-mode-missing` show admission refusals; `hybrid-rate-expression-admitted` shows that a rate written `2 - 1` is admitted and proved. The rover's `hybrid-systems-radio-below-capacity` and `hybrid-systems-radio-exceeds-six` provide a second passing/refuted pair.
 - `timed-*` analyze a rover that brakes and halts in 50 to 100 ms each. The deadline is tested at 199, 200 and 201 ms, and the earliest stop at 99 and 150 ms. Two additional cases show unbounded `[0 ms, *]` safety windows: stopped rovers stay in SafeStop, while the claim that the rover never stops is refuted at the halt transition. The event-position false-extension profile refuses a lower-bounded open interval in `claims::refusal-lower-only-under-bounded`.
 - `clock-collection-declaration-compiles` shows a bounded sequence of timer records whose `Clock` members are clock places. This complements `declarations-models`' existing FR-154-AC-26/27 coverage of clock field multiplicities and sequence/map item forms.
@@ -28,7 +28,7 @@ Set `FSL` to the driver binary. Expected records are compared with the output fr
 
 ## Staged
 
-- `verb-generate-hybrid-at-most-eight` waits on the QSL-4859 fix now on main (#6180); v0.3.1 still settles unsupported, exit 21, until the next release.
+- `verb-generate-hybrid-at-most-eight` stays staged: v0.4.0 settles it unsupported, exit 21, because the code generator cannot lower claim `AtMostEight` for target `runtime-monitor`.
 
 ## Coverage
 

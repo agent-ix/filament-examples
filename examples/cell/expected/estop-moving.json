@@ -14,6 +14,20 @@
       "category": "violation",
       "cause": null,
       "clause": "EstopHolds",
+      "member_reads": [
+        {
+          "member": "estop",
+          "value": {
+            "boolean": true
+          }
+        },
+        {
+          "member": "ramMoving",
+          "value": {
+            "boolean": true
+          }
+        }
+      ],
       "request_index": 0,
       "result": "refuted"
     }

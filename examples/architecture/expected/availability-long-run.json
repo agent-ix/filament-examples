@@ -20,7 +20,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.3.1"
+          "version": "0.4.0"
         }
       },
       "category": "success",
@@ -627,16 +627,16 @@
               "Availability",
               "subject",
               {
-                "node": 37
+                "node": 47
               },
               "scheduler",
               {
-                "node": 33
+                "node": 43
               },
               "reward",
               "distributions",
               {
-                "node": 32
+                "node": 42
               },
               "delays",
               "form",
@@ -644,7 +644,7 @@
               "long_run_fraction",
               "predicate",
               {
-                "node": 25
+                "node": 35
               },
               "weighting",
               "kind",
@@ -657,7 +657,7 @@
               "99/100",
               "over",
               {
-                "node": 23
+                "node": 33
               },
               "activation",
               "kind",

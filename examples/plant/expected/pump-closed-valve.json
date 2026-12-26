@@ -14,6 +14,23 @@
       "category": "violation",
       "cause": null,
       "clause": "NoDeadhead",
+      "member_reads": [
+        {
+          "member": "running",
+          "value": {
+            "boolean": true
+          }
+        },
+        {
+          "member": "discharge",
+          "value": {
+            "reference": {
+              "key": "V-2",
+              "population": "ix://example/plant/valves"
+            }
+          }
+        }
+      ],
       "request_index": 0,
       "result": "refuted"
     }
