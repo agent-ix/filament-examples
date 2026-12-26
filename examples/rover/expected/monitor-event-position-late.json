@@ -55,13 +55,13 @@
       },
       "format": "filament.monitor-event/1",
       "position": 2,
-      "record": 3,
+      "record": 2,
       "settled": true,
       "settlement": {
         "basis": "decisive-counterexample",
         "horizon": "2",
         "position": "0",
-        "step": "4",
+        "step": "3",
         "trigger": "decided"
       }
     }
@@ -110,7 +110,7 @@
           "basis": "decisive-counterexample",
           "horizon": "2",
           "position": "0",
-          "step": "4",
+          "step": "3",
           "trigger": "decided"
         }
       }

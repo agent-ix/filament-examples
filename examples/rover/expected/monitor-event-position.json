@@ -30,13 +30,13 @@
       },
       "format": "filament.monitor-event/1",
       "position": 2,
-      "record": 3,
+      "record": 2,
       "settled": true,
       "settlement": {
         "basis": "decisive-witness",
         "horizon": "2",
         "position": "2",
-        "step": "4",
+        "step": "3",
         "trigger": "decided"
       }
     }
@@ -60,7 +60,7 @@
           "basis": "decisive-witness",
           "horizon": "2",
           "position": "2",
-          "step": "4",
+          "step": "3",
           "trigger": "decided"
         }
       }

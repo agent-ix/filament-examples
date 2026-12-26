@@ -61,7 +61,7 @@
       "package": {
         "generator": {
           "identity": "filament-spec-language",
-          "version": "0.4.0"
+          "version": "0.4.1"
         },
         "limits": {
           "export.nodes": 100000,

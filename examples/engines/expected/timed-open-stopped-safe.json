@@ -10,7 +10,7 @@
           "max_automaton_states": 1048576,
           "max_certificate_bytes": 1073741824,
           "max_certificate_edges": 16777216,
-          "max_check_work": 100000,
+          "max_check_work": 10000000,
           "max_symbolic_states": 1048576,
           "max_symbolic_transitions": 16777216,
           "max_zone_bytes": 1073741824
@@ -19,7 +19,7 @@
         "settled_by": "result",
         "tool": {
           "name": "fsl-analyze",
-          "version": "0.4.0"
+          "version": "0.4.1"
         }
       },
       "axes": {
