@@ -19790,7 +19790,7 @@
       "ready_exit": 0,
       "engine": null,
       "clock": null,
-      "waits_on": "QSL-4862",
+      "waits_on": "QSL-5016",
       "needs": "a deadlock-freedom check that finishes on this protocol"
     },
     {

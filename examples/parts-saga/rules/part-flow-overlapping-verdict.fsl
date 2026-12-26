@@ -25,18 +25,18 @@ protocol PartFlow using p over (job: Parts::Job) on origin {
   channel ToAssemble from Inspection to Assembly carries Parts::Handoff
     ordering fifo by (m: Parts::Handoff) { m.part } delivery at-least-once capacity 4 overflow block;
   run sequence Main {
-    send Released via Release as (order: Parts::WorkOrder) { order.part = job.part };
+    send Released via Release as (order: Parts::WorkOrder) { order.part = job.part and order.ok };
     receive Received via Release of Released as (got: Parts::WorkOrder) { got.ok };
     attempt Reserved by Machining on Parts::MachiningStation::reserve contracts [MachineFree]
       as (reserved: Boolean) { reserved };
     attempt Processed by Machining on Parts::MachiningStation::process contracts []
       as (processed: Boolean) { processed };
-    effect Machined of Processed as (machined: Parts::EffectView) { machined.ok };
-    send Handed via ToInspect as (handed: Parts::Handoff) { handed.part = job.part };
+    effect Machined of Processed as (machined: Parts::EffectView) { machined.ok and machined.part = job.part };
+    send Handed via ToInspect as (handed: Parts::Handoff) { handed.part = job.part and handed.ok };
     receive Inspected via ToInspect of Handed as (inspected: Parts::Handoff) { inspected.ok };
     choice Verdict by Inspection visible (inspected.pass, inspected.rework) {
       case pass when { inspected.pass } sequence Pass {
-        send ToAssembly via ToAssemble as (onward: Parts::Handoff) { onward.part = job.part };
+        send ToAssembly via ToAssemble as (onward: Parts::Handoff) { onward.part = job.part and onward.ok };
         receive AtAssembly via ToAssemble of ToAssembly as (arrived: Parts::Handoff) { arrived.ok };
         attempt Assembled by Assembly on Parts::AssemblyStation::assemble contracts []
           as (assembled: Boolean) { assembled };

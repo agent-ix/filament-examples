@@ -82,12 +82,12 @@ id = "staged-saga-deadlock-free"
 rule = ""
 statement = "Every job ends assembled, scrapped or given up."
 file = "rules/part-flow-untimed.fsl"
-command = "analyze requests/analyze/saga-deadlock-free.json --limit evaluation.deadline_ms=60000"
+command = "analyze requests/analyze/saga-deadlock-free.json"
 status = "staged"
 expect_exit = 22
 ready_exit = 0
-waits_on = "QSL-4862"
-why = "v0.4.0 does not finish exploring this protocol: the run is cancelled at its deadline, after 60 seconds here and after the 10-minute default."
+waits_on = "QSL-5016"
+why = "v0.4.0 does not finish exploring this protocol over its full value ranges: it stops at the default storage.builder_bytes limit, after about a minute."
 needs = "a deadlock-freedom check that finishes on this protocol"
 serves = "Learn L5/L6; Guide: check a model exhaustively"
 
