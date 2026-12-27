@@ -125,6 +125,25 @@ exactly one of the allowed refusal conditions above and the covering authority
 must be present. A measured-limit refusal has no proof credit and carries the
 measurement record. No refusal may be inferred from missing infrastructure.
 
+## Materialized cell manifest
+
+`ir-1774-layer-h-cell-manifest.jsonl` contains one record for each of the 442
+shape/rule pairs. Each record has separate, fully populated `kani`, `verus`,
+and `lean` cell tuples, for 1,326 cells total. `shape` and `rule` are the exact
+enum-row names above; each tuple explicitly binds the corresponding
+`SF/<shape>` fixture, `RF/<rule>` obligation, its own full cell ID, a correct
+case ID, a broken-control ID (or one typed refusal), the expected results, and
+the covering authority. The `fixture` object gives that cell's exact positive
+and mutated value. The `obligation` object gives the exact predicate/action
+and its single-fault control. The Kani tuple settles bounded monitor products
+as `BoundReached` and never `Proved`; the refinement tuple also does not
+promote a finite run to a universal refinement proof. Verus refusals name the
+specific missing meaning and covering authority. Lean tuples are explicitly
+model-only; a Lean result is never used as a Rust-code proof. No cell relies on
+“where applicable”, inherits another shape/rule pair's result, or is silently
+omitted. The JSONL is data for the future enum-driven matrix generator; no
+generated row claims an executed test or measurement today.
+
 ## Cross-layer acceptance cases
 
 These are named fixture groups in the same matrix. They do not create separate
