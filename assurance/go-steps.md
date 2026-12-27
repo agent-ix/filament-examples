@@ -2,7 +2,9 @@
 
 These are the commands of the Go version of the [Assurance steps](steps.md). The test runs every fenced block marked `step=<id>`, in order, in one shell, in a fresh copy of [go-project](go-project), and compares the output of each step with [go-expected](go-expected). Run it with `make go-assurance-test`.
 
-The project has one stakeholder requirement, one functional requirement with two acceptance criteria, the function that implements them and two tests. A test names the criteria it verifies with `ixtrace.Verifies`, and code the ones it implements with a `//ix:implements` comment. The steps need Go 1.25 or later, `quire` and `quoin` from npm (`@agent-ix/quire-cli`, `@agent-ix/quoin`), Node.js 22.18 or later, and git.
+The project has one stakeholder requirement, one functional requirement with two acceptance criteria, the function that implements them and two tests. A test names the criteria it verifies with `ixtrace.Verifies`, and code the ones it implements with a `//ix:implements` comment. The steps need Go 1.25 or later, `quire` and `quoin` from npm (`@agent-ix/quire-cli`, `@agent-ix/quoin`), Node.js 22.18 or later, git, and read access to the private `agent-ix/ix-trace-go` repository.
+
+Set up HTTPS authentication for GitHub or configure Git to use your GitHub SSH key. When running `make go-assurance-test`, pass the path to your Git configuration as `GIT_CONFIG_GLOBAL` if it contains the credential helper or URL rewrite you need. The target uses a temporary home directory.
 
 ## Install the tools and the spec modules
 
@@ -17,6 +19,7 @@ quoin module ensure-defaults
 `go mod tidy` fetches the trace library and its test runner, [ix-trace-go](https://github.com/agent-ix/ix-trace-go).
 
 ```bash step=repo output=ignore
+export GOPRIVATE=github.com/agent-ix/ix-trace-go
 go mod tidy
 git init -q
 git add -A
