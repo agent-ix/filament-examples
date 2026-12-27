@@ -42,6 +42,46 @@ provided by the concrete carrier type in that row.
 | `population` | `Population<HObject>`; `{object-A} → {object-B}` | `BTreeSet<ObjectRef>` | `x.clone()` / replace member `A` with `B` |
 | `arbitrary-nesting` | `record HOuter { value: Option<Sequence<HInner>>; }`; `{outer:[Some({x:1})]} → {outer:[Some({x:2})]}` | `HOuter { value: Option<Vec<HInner>> }` | `x.clone()` / mutate only leaf `x` from `1` to `2` |
 
+For each shape row, the FSL model source declares its type (the inline
+declaration in the table when needed), then declares this object with that
+row's concrete `TYPE` substituted:
+
+```fsl
+object HModel identity (value, peer) {
+  value: TYPE;
+  peer: Int[0, 1];
+  operation apply(next: TYPE): TYPE modifies self.value;
+}
+```
+
+The model file is paired with a rule file using the existing two-file form
+(`model M = "..."`) from `examples/real-rust-next`. The Rust binding has the
+same state and operation shape:
+
+```rust
+#[derive(Clone, PartialEq)]
+pub struct HModel<T> {
+    pub value: T,
+    pub peer: i64,
+}
+
+impl<T: Clone> HModel<T> {
+    pub fn apply(&mut self, next: T) -> T {
+        self.value = next.clone();
+        next
+    }
+}
+```
+
+Custom Rust carriers in the shape table are these concrete types: `Rational`
+is `{ numerator: i64, denominator: u64 }`; `Decimal` is `{ coefficient:
+i128, scale: u8 }`; `Quantity` is `{ metres: i64 }`; `JsonObject` is a
+`BTreeMap<String, JsonValue>` where `JsonValue` is a recursive enum; `Timestamp`
+is a newtype over seconds; `ClockRef` and `HValue` are enums; `ObjectRef` is a
+newtype over `u64`; and `HOuter`/`HInner` are records with the fields shown in
+the table. `BTreeSet` and `BTreeMap` use their standard Rust ordering for the
+set, bag, population, and map carriers.
+
 For every row the complete FSL function is
 `function HInput using v(x: TYPE): TYPE pure { x }`. The corresponding Rust
 function is `fn h_input(x: T) -> T { BODY }`. The generic body forms are
