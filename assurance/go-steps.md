@@ -61,6 +61,10 @@ The run is recorded, and no criterion is bound to it.
 quoin evidence record --suite SUITE-001 --tool "ix-trace-go 0.1.0" --adapter junit --results results/junit-failing.xml --timestamp 2026-11-14T12:00:00Z
 ```
 
+```bash step=bindings-failing
+node -e 'require("node:assert/strict").deepEqual(require("./spec/evidence/bindings.json").bindings, [])'
+```
+
 ```bash step=evidence-audit-failing expect-exit=1
 quoin evidence audit --strict
 ```
