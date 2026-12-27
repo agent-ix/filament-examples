@@ -8,8 +8,10 @@ import (
 
 func TestRefundUpToAmountPaidIsAccepted(t *testing.T) {
 	ixtrace.Verifies(t, "FR-001-AC-1")
-	if !Refund(Order{Paid: 500}, 500) {
-		t.Error("a refund of the amount paid was refused")
+	for _, amount := range []int{499, 500} {
+		if !Refund(Order{Paid: 500}, amount) {
+			t.Errorf("a refund of %d against 500 paid was refused", amount)
+		}
 	}
 }
 
