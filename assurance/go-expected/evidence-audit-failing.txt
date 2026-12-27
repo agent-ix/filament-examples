@@ -1,0 +1,10 @@
+[medium] undischarged: FR-001-AC-1 ran and failed, and no passing run is bound: SUITE-001:TestRefundUpToAmountPaidIsAccepted failed in the run of 2026-11-14T12:00:00Z
+[medium] undischarged: FR-001-AC-2 ran and failed, and no passing run is bound: SUITE-001:TestRefundAboveAmountPaidIsRefused failed in the run of 2026-11-14T12:00:00Z
+
+2 finding(s), 0 check(s) not evaluated, 0 healthy
+
+Recorded failures:
+- FR-001-AC-1: SUITE-001:TestRefundUpToAmountPaidIsAccepted failed in the run of 2026-11-14T12:00:00Z
+- FR-001-AC-2: SUITE-001:TestRefundAboveAmountPaidIsRefused failed in the run of 2026-11-14T12:00:00Z
+
+Healthy describes evidence present in this project's current store. Removed suites and their violations may be absent. Verify the expected suite list, source project, revision and collection history independently. Review deletions and check coverage end times before relying on this result.

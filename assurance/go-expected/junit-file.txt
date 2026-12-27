@@ -1,0 +1,4 @@
+    <testcase classname="TestRefundUpToAmountPaidIsAccepted" name="TestRefundUpToAmountPaidIsAccepted" file="refund_test.go">
+      <property name="trace" value="FR-001-AC-1"></property>
+    <testcase classname="TestRefundAboveAmountPaidIsRefused" name="TestRefundAboveAmountPaidIsRefused" file="refund_test.go">
+      <property name="trace" value="FR-001-AC-2"></property>

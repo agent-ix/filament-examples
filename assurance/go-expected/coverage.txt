@@ -1,0 +1,11 @@
+Coverage: 2/4 rows backed (50%)
+go: 2/2/2 bound/tagged/candidates (100% read; 100% authored; forms: go-trace-call)
+spec/evidence/suites.md: 0/1 (0%)
+spec/functional/FR-001-refund-limit.md: 2/2 (100%)
+spec/stakeholder/StR-001-refunds-never-overpay.md: 0/1 (0%)
+1 source file(s) excluded by source_exclude
+coverage.backed: over 4 matrix row(s), examined 2, matched 2
+authoring.tag_rate: over 2 evidence symbol(s), examined 2, matched 2
+coverage.property_shaped: over 3 acceptance criterion(s), examined 3, matched 3
+coverage.specific_shaped: over 3 acceptance criterion(s), examined 3, matched 3
+minting.section_hit_rate: over 3 declared minting document(s), examined 3, matched 3
