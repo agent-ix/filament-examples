@@ -91,7 +91,7 @@ actual selected rule kind and shape in its case id.
 
 | RuleKind enum row | Correct case | Broken case / expected evidence |
 |---|---|---|
-| Value | evaluate the declared expression on the row's correct fixture | change one value or the authored expression so the result is false; carry the exact valuation |
+| Value | bind an actual implementation function, invoke it with the row's exact fixture, and compare its observed return with the FSL evaluator's value for that same input | mutate the bound body to return the row's different value while the FSL evaluator still computes the original value; carry the exact input and both results |
 | Definedness | evaluate defined on every admitted input, separately from truth | hit one actual undefined operand/value; carry its locus and values |
 | Precondition | actual operation is called only where the complete precondition is defined and true | one execution violates the precondition; report the real call inputs, or undefinedness where that is the claim |
 | Postcondition | call the bound body and compare its observed result/post-state with the postcondition | one body mutation breaks the postcondition; replay the call once with captured inputs/result/post-state |
@@ -135,11 +135,13 @@ enum-row names above; each tuple explicitly binds the corresponding
 case ID, a broken-control ID (or one typed refusal), the expected results, and
 the covering authority. The `fixture` object gives that cell's exact positive
 and mutated value. The `obligation` object gives the exact predicate/action
-and its single-fault control. The Kani tuple settles bounded monitor products
-as `BoundReached` and never `Proved`; the refinement tuple also does not
-promote a finite run to a universal refinement proof. Verus refusals name the
-specific missing meaning and covering authority. Lean tuples are explicitly
-model-only; a Lean result is never used as a Rust-code proof. No cell relies on
+and its single-fault control. Finite one-transition Kani operation-contract
+controls use FR-838 `Refuted` with source replay; multi-step and monitor
+controls use the Layer E `Falsified`/`BoundReached` boundary. The Kani
+refinement tuple also does not promote a finite run to a universal refinement
+proof. Verus refusals name the specific missing meaning and covering authority.
+Lean tuples are explicitly model-only; a Lean result is never used as a
+Rust-code proof. No cell relies on
 “where applicable”, inherits another shape/rule pair's result, or is silently
 omitted. The JSONL is data for the future enum-driven matrix generator; no
 generated row claims an executed test or measurement today.
