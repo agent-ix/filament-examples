@@ -9,16 +9,16 @@ importers:
   .:
     devDependencies:
       '@agent-ix/cli-agent-evals':
-        specifier: 0.4.0
-        version: 0.4.0
+        specifier: 0.4.1
+        version: 0.4.1
 
 packages:
 
   '@agent-ix/agent-pty@0.1.1':
     resolution: {integrity: sha512-V14ybnLsKqCtPigqMWhzg4BqrLmx7QFPMcbABqByvCJN4TLSxm3iTxghWTs12Wk3gw2+X/MyiD/W4nnbPLWFaA==}
 
-  '@agent-ix/cli-agent-evals@0.4.0':
-    resolution: {integrity: sha512-1U1ShlKdjCX0osxal2UB9OD2HjmJuCYbxURqAoWCp+5/0zucQ3zNYqRqpRG6F78OTNztuCqCxaLAt5XPSQNnQw==}
+  '@agent-ix/cli-agent-evals@0.4.1':
+    resolution: {integrity: sha512-clepUfRNzdffZolL+v0CpYx7YFeYln5KSyJqCRg2GFWm8WxytJu5V9V29pfuBi/eWnhDJ6o+2qW2qVDh68z5gw==}
     hasBin: true
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
@@ -193,7 +193,7 @@ snapshots:
 
   '@agent-ix/agent-pty@0.1.1': {}
 
-  '@agent-ix/cli-agent-evals@0.4.0':
+  '@agent-ix/cli-agent-evals@0.4.1':
     dependencies:
       '@agent-ix/agent-pty': 0.1.1
       '@oclif/core': 5.1.12
