@@ -31,8 +31,9 @@ routes.
 The rule columns are exhaustive and use the FR-838 / Layer B names. Every
 `L(P/R/B/I)` entry means that the cell has all four checked model outcomes:
 `Proved` for its correct case, `Refuted` for its broken case, `Bounded` for
-an explicitly bounded search/theorem, and `Inconclusive` when checking cannot
-decide. No entry means that the Lean outcome is Rust evidence.
+an incomplete finite search that reaches its declared bound, and
+`Inconclusive` when checking cannot decide or cannot establish the reported
+extent. No entry means that the Lean outcome is Rust evidence.
 
 | Shape | Value | Definedness | Precondition | Postcondition | Frame | Invariant initial | Invariant preserved | State constraint | Function and contract | Temporal | Fairness | State graph | Two-run | Step relation | Timing | Protocol | Refinement |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -82,7 +83,7 @@ measurement. Neither condition is `Bounded`.
 | I-5 | Rule lowering shall preserve FR-838's distinctions. In particular initial and preserved invariants are separate targets; precondition definedness is separate from truth; frame and state constraints retain their selected obligation; function/contract and step relation retain their actual model operation; temporal, fairness, and state-graph rules retain their declared monitor/bound semantics; two-run, timing, protocol, and refinement retain their named relational/transition premises. |
 | I-6 | A positive Lean artifact shall be recompiled in confinement against the emitted module and accepted only when the named theorem has exactly the exported target type. Import allowlist, axiom closure, unsafe/sorry checks, Lean and `lean4checker` identity, staged compilation, copied-olean inspection, and exact module boundary shall remain enforced by the existing checked import. |
 | I-7 | A `Refuted` result shall require a concrete model witness for the negated exported target. The witness shall be checked against the same emitted model and exact cell identity by the existing FSL settlement path. It is model counterexample evidence; it shall not be called Rust replay or a code refutation. Missing, mismatched, or non-decisive witnesses settle `Inconclusive`. |
-| I-8 | A `Bounded` result shall identify the caller's finite bound and the exact bounded model target. It shall be returned only when the bounded scope is fully covered and checked; it shall never imply an unbounded or universal theorem. A search that reaches a limit without complete bounded coverage is `Inconclusive`, and a missing required caller bound uses the existing needs-bound refusal. |
+| I-8 | A `Bounded` result shall identify the caller's finite bound, exact bounded model target, and checked search extent. It denotes an incomplete finite search that reached its declared bound; it shall never imply complete bounded coverage, an unbounded theorem, or a universal theorem. A limit without a checked report of the searched extent is `Inconclusive`, and a missing required caller bound uses the existing needs-bound refusal. |
 | I-9 | `Proved`, `Refuted`, `Bounded`, and `Inconclusive` shall use the existing FSL result vocabulary and single settlement owner. Evidence variants shall remain inside the existing evidence envelope; no new Lean-only result enum, request grammar, exporter, replay path, or result route may be added. |
 | I-10 | Every result shall bind the same Shape/rule identity, model/export key, target, conditions, ordered prepared members, mapper/tool versions, trusted assumptions, and checked extent. A stale artifact, changed target bytes, wrong theorem, added axiom, or evidence from a neighboring cell shall be rejected. |
 | I-11 | Lean shall claim model semantics only. There is no transfer to Rust code without the separate FR-488 correspondence obligation; Lean's result cannot satisfy a Kani or Verus code cell. |
@@ -94,8 +95,9 @@ The implementation phase shall generate and enumerate all 442 cell IDs from
 the shared enum definitions and show no duplicate or omitted cell. For each
 cell it shall exercise a correct target and a one-fault broken target using
 the H fixture/template identity. The released path shall demonstrate a
-checked positive theorem, checked counterexample witness, fully covered
-bounded case, and non-decisive/incomplete case. Altered target bytes, stale
+checked positive theorem, checked counterexample witness, checked incomplete
+finite search that reaches its declared bound with the exact searched extent,
+and a non-decisive case with no checkable extent. Altered target bytes, stale
 descriptor, wrong theorem, added axiom, unchecked artifact, and a witness
 from another cell shall be rejected. These checks do not claim a Rust run.
 
